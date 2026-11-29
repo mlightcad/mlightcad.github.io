@@ -199,7 +199,7 @@ export const zh: Dictionary = {
     lead: 'UI、导出与 AI 模块按产品按需加载 — 构建在驱动 MLightCAD Viewer 的 CAD 引擎之上。',
     imageAlt: '带可插拔 UI、Agent、HTML、PDF、Script 模块的 CAD 核心',
     items: [
-      { name: 'cad-simple-ui-plugin', role: '工具栏与图层管理（框架无关 DOM）' },
+      { name: 'cad-llm-plugin', role: 'CAD 本地/远程大模型工具 — 见 AI + CAD' },
       { name: 'cad-agent-plugin', role: '自然语言 CAD Agent — 详见 AI + CAD' },
       { name: 'cad-html-plugin', role: '导出自包含离线 HTML' },
       { name: 'cad-pdf-plugin', role: '矢量 PDF 导出与 PDF 转 CAD 导入' },

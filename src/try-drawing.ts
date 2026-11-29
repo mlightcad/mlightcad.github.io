@@ -4,7 +4,7 @@ import { locale, setBackgroundWebGLPaused } from './shared'
 /** Lazily loaded CAD simple-viewer module. */
 type ViewerModule = typeof import('./try-drawing/viewer')
 
-/** Lazily loaded full `@mlightcad/cad-viewer` (ribbon) module. */
+/** Lazily loaded full `@mlightcad/cad-editor` (ribbon) module. */
 type CadViewerAppModule = typeof import('./try-drawing/cad-viewer-app')
 
 /** Handle for a mounted full CAD Viewer app. */
@@ -137,7 +137,7 @@ export interface TryDrawingOptions {
   /**
    * CAD stack to mount.
    * - `simple` — `@mlightcad/cad-simple-viewer` + simple-ui toolbar (CAD Viewer page)
-   * - `cad-viewer` — `@mlightcad/cad-viewer` Vue component with ribbon (CAD Editor page)
+   * - `cad-viewer` — `@mlightcad/cad-editor` Vue component with ribbon (CAD Editor page)
    */
   engine?: 'simple' | 'cad-viewer'
   /**
@@ -176,7 +176,7 @@ function scheduleEnginePrefetch(engine: 'simple' | 'cad-viewer'): void {
 
   const warm = (): void => {
     if (engine === 'cad-viewer') {
-      // UI stack (vue / element-plus / cad-viewer) — DWG converter is a nested import.
+      // UI stack (vue / element-plus / cad-editor) — DWG converter is a nested import.
       void import('./try-drawing/cad-viewer-app')
       // Warm RealDWG in parallel so the first open does not wait on it serially.
       void import('./try-drawing/dwgConverter')
@@ -323,17 +323,27 @@ export function setupTryDrawing(options: TryDrawingOptions = {}): void {
   }
 
   /**
+   * Ask CAD UI to remeasure viewport-fixed chrome (palettes, ribbon offsets).
+   * Safe no-op when the editor has not mounted yet.
+   */
+  const notifyCadLayout = (): void => {
+    window.dispatchEvent(new Event('resize'))
+  }
+
+  /**
    * Enter or leave fullscreen, optionally animating with FLIP.
+   * Resolves after transform styles are cleared so CAD `position: fixed`
+   * palettes are not measured against a transformed ancestor.
    *
    * @param on - Target fullscreen state.
    */
-  const setFullscreen = (on: boolean): void => {
+  const setFullscreen = (on: boolean): Promise<void> => {
     const already = els.chrome.classList.contains('is-fullscreen')
     if (already === on) {
       // Sync chrome if the viewer finished init after fullscreen entered during load.
       viewerMod?.setViewerChromeVisible(on)
       setBackgroundWebGLPaused(on)
-      return
+      return Promise.resolve()
     }
 
     const animGen = ++fullscreenAnimGen
@@ -341,14 +351,16 @@ export function setupTryDrawing(options: TryDrawingOptions = {}): void {
 
     if (prefersReducedMotion()) {
       applyFullscreenState(on)
-      return
+      return Promise.resolve()
     }
 
     const first = els.chrome.getBoundingClientRect()
     applyFullscreenState(on)
     const last = els.chrome.getBoundingClientRect()
 
-    if (first.width < 1 || first.height < 1 || last.width < 1 || last.height < 1) return
+    if (first.width < 1 || first.height < 1 || last.width < 1 || last.height < 1) {
+      return Promise.resolve()
+    }
 
     const dx = first.left - last.left
     const dy = first.top - last.top
@@ -356,7 +368,7 @@ export function setupTryDrawing(options: TryDrawingOptions = {}): void {
     const sy = first.height / last.height
 
     if (Math.abs(dx) < 0.5 && Math.abs(dy) < 0.5 && Math.abs(sx - 1) < 0.01 && Math.abs(sy - 1) < 0.01) {
-      return
+      return Promise.resolve()
     }
 
     els.chrome.classList.add('is-fullscreen-animating')
@@ -369,22 +381,29 @@ export function setupTryDrawing(options: TryDrawingOptions = {}): void {
     els.chrome.style.transition = `transform ${FULLSCREEN_MS}ms var(--ease)`
     els.chrome.style.transform = 'translate(0px, 0px) scale(1)'
 
-    /**
-     * Drop leftover FLIP styles after the transition ends or times out.
-     */
-    const finish = (): void => {
-      if (animGen !== fullscreenAnimGen) return
-      clearFullscreenAnimStyles()
-    }
+    return new Promise((resolve) => {
+      let settled = false
+      /**
+       * Drop leftover FLIP styles after the transition ends or times out.
+       * Always resolve — a superseded animation (newer `fullscreenAnimGen`)
+       * must not leave callers blocked on `await setFullscreen(...)`.
+       */
+      const finish = (): void => {
+        if (settled) return
+        settled = true
+        if (animGen === fullscreenAnimGen) clearFullscreenAnimStyles()
+        resolve()
+      }
 
-    els.chrome.addEventListener(
-      'transitionend',
-      (e) => {
-        if (e.target === els.chrome && e.propertyName === 'transform') finish()
-      },
-      { once: true },
-    )
-    window.setTimeout(finish, FULLSCREEN_MS + 80)
+      els.chrome.addEventListener(
+        'transitionend',
+        (e) => {
+          if (e.target === els.chrome && e.propertyName === 'transform') finish()
+        },
+        { once: true },
+      )
+      window.setTimeout(finish, FULLSCREEN_MS + 80)
+    })
   }
 
   /** Open the hidden file picker unless a load is already in progress. */
@@ -402,7 +421,7 @@ export function setupTryDrawing(options: TryDrawingOptions = {}): void {
   const failOpen = (gen: number, message: string): void => {
     if (gen !== loadGen) return
     els.errorMsg.textContent = message
-    setFullscreen(false)
+    void setFullscreen(false)
     setState('error')
   }
 
@@ -424,8 +443,10 @@ export function setupTryDrawing(options: TryDrawingOptions = {}): void {
     currentFileName = file.name
     els.status.textContent = copy().statusLoading
     setState('loading')
-    // Expand while the file is still opening so the loading UI fills the screen.
-    setFullscreen(true)
+    // Expand first and wait until FLIP transform is cleared — CAD palettes are
+    // position:fixed and must not measure against a transformed ancestor.
+    await setFullscreen(true)
+    if (gen !== loadGen) return
 
     try {
       if (engine === 'cad-viewer') {
@@ -452,7 +473,12 @@ export function setupTryDrawing(options: TryDrawingOptions = {}): void {
           .replace('{name}', file.name)
           .replace('{size}', formatSize(file.size))
         setState('viewing')
-        setFullscreen(els.chrome.classList.contains('is-fullscreen'))
+        await setFullscreen(els.chrome.classList.contains('is-fullscreen'))
+        // Palette drag bounds subscribe to window resize / host rect.
+        requestAnimationFrame(() => {
+          notifyCadLayout()
+          window.setTimeout(notifyCadLayout, 50)
+        })
         return
       }
 
@@ -491,7 +517,8 @@ export function setupTryDrawing(options: TryDrawingOptions = {}): void {
         .replace('{size}', formatSize(file.size))
       setState('viewing')
       // Sync CAD chrome with current fullscreen (user may have exited during load).
-      setFullscreen(els.chrome.classList.contains('is-fullscreen'))
+      await setFullscreen(els.chrome.classList.contains('is-fullscreen'))
+      requestAnimationFrame(() => notifyCadLayout())
     } catch (error) {
       console.error('Failed to open drawing:', error)
       failOpen(gen, openFailureMessage(file.name))
@@ -547,7 +574,7 @@ export function setupTryDrawing(options: TryDrawingOptions = {}): void {
   /** Close the drawing and restore the marketing page / idle dropzone. */
   const closeDrawing = (): void => {
     loadGen += 1
-    setFullscreen(false)
+    void setFullscreen(false)
     setState('idle')
   }
 

@@ -364,7 +364,7 @@ export const pt: Dictionary = {
     lead: 'Módulos de UI, exportação e IA carregam só o que cada produto precisa — no motor CAD que impulsiona o MLightCAD Viewer.',
     imageAlt: 'Núcleo CAD com módulos plug-in de UI, agente, HTML, PDF e script',
     items: [
-      { name: 'cad-simple-ui-plugin', role: 'Barra de ferramentas e gerenciador de camadas (DOM agnóstico ao framework)' },
+      { name: 'cad-llm-plugin', role: 'Ferramentas LLM locais/remotas para CAD — ver AI + CAD' },
       { name: 'cad-agent-plugin', role: 'Agente CAD em linguagem natural — ver AI + CAD' },
       { name: 'cad-html-plugin', role: 'Exportar HTML offline autocontido' },
       { name: 'cad-pdf-plugin', role: 'Exportação PDF vetorial e importação PDF para CAD' },

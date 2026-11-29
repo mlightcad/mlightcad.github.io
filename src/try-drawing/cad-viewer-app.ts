@@ -1,7 +1,7 @@
 /**
- * Full `@mlightcad/cad-viewer` (Vue + ribbon) mount for the CAD Editor demo.
+ * Full `@mlightcad/cad-editor` (Vue + ribbon) mount for the CAD Editor demo.
  * Loaded only via dynamic import — keep out of the marketing homepage / Viewer path.
- * CSS is pulled in by `@mlightcad/cad-viewer` itself (`element-plus` + `cad-viewer.css`).
+ * CSS is pulled in by `@mlightcad/cad-editor` itself (`element-plus` + `cad-editor.css`).
  *
  * Heavy DWG converter stays behind a nested dynamic import so idle prefetch of this
  * module can warm the UI stack without immediately fetching RealDWG (~2MB).
@@ -11,7 +11,7 @@ import {
   AcEdOpenMode,
   type AcApLocale,
 } from '@mlightcad/cad-simple-viewer'
-import { i18n, MlCadViewer } from '@mlightcad/cad-viewer'
+import { i18n, MlCadViewer } from '@mlightcad/cad-editor'
 import ElementPlus from 'element-plus'
 import { createApp, h, ref, type App, type Ref } from 'vue'
 
@@ -133,6 +133,13 @@ export async function mountCadViewerApp(
   app.use(ElementPlus)
   app.use(i18n)
   app.mount(host)
+
+  // Palette drag bounds come from the canvas getBoundingClientRect + window
+  // resize listeners inside cad-editor. Nudge after mount so the first open
+  // does not keep a stale mid-page rect from before fullscreen settled.
+  requestAnimationFrame(() => {
+    window.dispatchEvent(new Event('resize'))
+  })
 
   return {
     openLocalFile(file: File) {

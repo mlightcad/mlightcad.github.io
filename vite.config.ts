@@ -1,7 +1,21 @@
+import { existsSync } from 'node:fs'
 import { resolve } from 'node:path'
 import type { Plugin } from 'vite'
 import { defineConfig } from 'vite'
 import { viteStaticCopy } from 'vite-plugin-static-copy'
+
+/** Inlined into HTML exports; cad-editor defaults to `./assets/viewer-runtime.iife.js`. */
+const VIEWER_RUNTIME_SRC = resolve(
+  __dirname,
+  'node_modules/@mlightcad/cad-html-plugin/dist/viewer-runtime.iife.js',
+)
+const hasViewerRuntime = existsSync(VIEWER_RUNTIME_SRC)
+if (!hasViewerRuntime) {
+  console.warn(
+    '[mlightcad.github.io] viewer-runtime.iife.js not found — HTML export will embed a broken runtime. ' +
+      'Ensure @mlightcad/cad-html-plugin is installed.',
+  )
+}
 
 /** Serve unhashed /site-chrome.js in `vite dev` for satellite apps. */
 function siteChromeDevAlias(): Plugin {
@@ -97,7 +111,7 @@ function insertAfterModuleImports(code: string, snippet: string): string {
 /**
  * Resolve Vite's `__vite-optional-peer-dep:…` placeholders for peers we do not
  * install (e.g. OneDrive / Google Drive). Without this, import-analysis fails
- * the Cad Editor page when prebundled `@mlightcad/cad-viewer` hits a missing
+ * the Cad Editor page when prebundled `@mlightcad/cad-editor` hits a missing
  * optional peer.
  */
 function stubOptionalPeerDeps(): Plugin {
@@ -129,6 +143,14 @@ function stubOptionalPeerDeps(): Plugin {
  */
 export default defineConfig({
   base: '/',
+  /**
+   * Prefer onnxruntime-web's non-bundle entry (`ort.min.mjs`) so the ~10MB
+   * WASM is loaded from `vendor/onnxruntime/` via `wasmPaths`, not inlined
+   * into a JS chunk as a base64 data URL (`ort.bundle.min.mjs`).
+   */
+  resolve: {
+    conditions: ['onnxruntime-web-use-extern-wasm'],
+  },
   build: {
     target: 'es2022',
     cssCodeSplit: true,
@@ -208,12 +230,18 @@ export default defineConfig({
     // `import(new URL('./dwg-parser-main.js', import.meta.url))` resolves to a
     // missing file. Serve the package from node_modules instead (prod build OK).
     exclude: ['@mlightcad/dwg-converter'],
-    // Keep cad-viewer peers discoverable so optional CSS/JS imports resolve
+    esbuildOptions: {
+      // Match `resolve.conditions` so dep prebundling also picks ort.min.mjs.
+      conditions: ['onnxruntime-web-use-extern-wasm'],
+    },
+    // Keep cad-editor peers discoverable so optional CSS/JS imports resolve
     // instead of becoming broken `__vite-optional-peer-dep:` placeholders.
     include: [
-      '@mlightcad/cad-viewer',
+      '@mlightcad/cad-editor',
       '@mlightcad/cad-agent-plugin',
       '@mlightcad/cad-html-plugin',
+      '@mlightcad/cad-llm-plugin',
+      '@mlightcad/cad-paddleocr-plugin',
       '@mlightcad/cad-pdf-plugin',
       '@mlightcad/cad-svg-plugin',
     ],
@@ -235,6 +263,22 @@ export default defineConfig({
           src: './node_modules/@mlightcad/dwg-converter/dist/dwg-codepage-*.bin',
           dest: 'assets',
         },
+        {
+          // ONNX Runtime wasm for local PaddleOCR (`wasmPaths: ./vendor/onnxruntime/`).
+          src: './node_modules/onnxruntime-web/dist/ort-wasm*',
+          dest: 'vendor/onnxruntime',
+        },
+        // Required for CAD Editor / Viewer HTML export (`chtml`). Without this,
+        // fetch falls through to the SPA index.html and the export embeds HTML
+        // as JS → Uncaught SyntaxError: Unexpected token '<'.
+        ...(hasViewerRuntime
+          ? [
+              {
+                src: VIEWER_RUNTIME_SRC,
+                dest: 'assets',
+              },
+            ]
+          : []),
       ],
     }),
   ],

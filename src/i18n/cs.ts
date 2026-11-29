@@ -364,7 +364,7 @@ export const cs: Dictionary = {
     lead: 'Moduly UI, exportu a AI načítají jen to, co produkt potřebuje — na CAD enginu MLightCAD Viewer.',
     imageAlt: 'CAD jádro s plug-in moduly UI, agent, HTML, PDF a script',
     items: [
-      { name: 'cad-simple-ui-plugin', role: 'Toolbar a správce vrstev (framework-agnostic DOM)' },
+      { name: 'cad-llm-plugin', role: 'Lokální / vzdálené LLM nástroje pro CAD — viz AI + CAD' },
       { name: 'cad-agent-plugin', role: 'CAD agent v přirozeném jazyce — viz AI + CAD' },
       { name: 'cad-html-plugin', role: 'Export samostatného offline HTML' },
       { name: 'cad-pdf-plugin', role: 'Vektorový PDF export a import PDF do CAD' },

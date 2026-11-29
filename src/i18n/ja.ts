@@ -364,7 +364,7 @@ export const ja: Dictionary = {
     lead: 'UI・エクスポート・AI モジュールは製品ごとに必要なものだけ読み込み — MLightCAD Viewer を支える CAD エンジン上に構築。',
     imageAlt: 'UI、Agent、HTML、PDF、Script モジュールを持つ CAD コア',
     items: [
-      { name: 'cad-simple-ui-plugin', role: 'ツールバー & レイヤー管理（フレームワーク非依存 DOM）' },
+      { name: 'cad-llm-plugin', role: 'CAD 向けローカル/リモート LLM ツール — AI + CAD を参照' },
       { name: 'cad-agent-plugin', role: '自然言語 CAD エージェント — AI + CAD を参照' },
       { name: 'cad-html-plugin', role: '自己完結オフライン HTML エクスポート' },
       { name: 'cad-pdf-plugin', role: 'ベクター PDF エクスポートと PDF→CAD インポート' },
