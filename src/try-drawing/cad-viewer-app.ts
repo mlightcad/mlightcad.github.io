@@ -30,10 +30,16 @@ export interface MountCadViewerAppOptions {
   theme?: 'light' | 'dark'
 }
 
+/** Optional props that can change on an in-place reopen. */
+export interface OpenLocalFileOptions {
+  /** CAD UI locale for the ribbon / dialogs. */
+  locale?: AcApLocale | 'default'
+}
+
 /** Handle returned by {@link mountCadViewerApp}. */
 export interface CadViewerAppHandle {
-  /** Replace the open drawing with another local file. */
-  openLocalFile(file: File): void
+  /** Replace the open drawing with another local file (keeps the Vue app mounted). */
+  openLocalFile(file: File, options?: OpenLocalFileOptions): void
   /** Show or hide the command ribbon (session-only). */
   setRibbonVisible(visible: boolean): void
   /** Tear down the Vue app and clear the host. */
@@ -108,7 +114,7 @@ export async function mountCadViewerApp(
 
   const localFile: Ref<File | undefined> = ref(options.localFile)
   const mode = toOpenMode(options.mode)
-  const locale = options.locale ?? 'en'
+  const locale: Ref<AcApLocale | 'default'> = ref(options.locale ?? 'en')
   const theme = options.theme ?? 'dark'
 
   const app: App = createApp({
@@ -117,7 +123,7 @@ export async function mountCadViewerApp(
         h(MlCadViewer, {
           localFile: localFile.value,
           mode,
-          locale,
+          locale: locale.value,
           theme,
           useMainThreadDraw: true,
           baseUrl: 'https://cdn.jsdelivr.net/gh/mlightcad/cad-data@main/',
@@ -142,7 +148,10 @@ export async function mountCadViewerApp(
   })
 
   return {
-    openLocalFile(file: File) {
+    openLocalFile(file: File, reopenOptions?: OpenLocalFileOptions) {
+      if (reopenOptions?.locale !== undefined) {
+        locale.value = reopenOptions.locale
+      }
       localFile.value = file
     },
     setRibbonVisible(visible: boolean) {

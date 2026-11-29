@@ -244,12 +244,6 @@ export function setupTryDrawing(options: TryDrawingOptions = {}): void {
   let loadGen = 0
   let fullscreenAnimGen = 0
 
-  /** Tear down a mounted full CAD Viewer app (ribbon engine). */
-  const destroyCadViewerApp = (): void => {
-    cadViewerApp?.destroy()
-    cadViewerApp = null
-  }
-
   /**
    * Apply widget UI for the given state.
    *
@@ -271,7 +265,10 @@ export function setupTryDrawing(options: TryDrawingOptions = {}): void {
     els.chrome.classList.toggle('is-viewing', next === 'viewing' || next === 'loading')
 
     if (next === 'idle') {
-      destroyCadViewerApp()
+      // Keep the cad-viewer engine mounted. `@mlightcad/cad-editor` registers
+      // lazy plugins (e.g. `cpdf`) behind a module-level once-flag that is not
+      // reset when AcApDocManager.destroy() runs, so remounting after Esc leaves
+      // Export PDF broken. Reuse the instance and open the next file in place.
       els.title.textContent = c.barIdle
       els.caption.textContent = c.caption
       currentFileName = ''
@@ -455,18 +452,23 @@ export function setupTryDrawing(options: TryDrawingOptions = {}): void {
         if (gen !== loadGen) return
 
         els.status.textContent = copy().statusInit
-        // Remount so `localFile` is applied on create (prop watch is not guaranteed).
-        destroyCadViewerApp()
-        cadViewerApp = await appMod.mountCadViewerApp(els.canvasHost, {
-          localFile: file,
-          mode: openMode,
-          locale: cadUiLocale(locale),
-          theme: 'dark',
-        })
-        if (gen !== loadGen) {
-          destroyCadViewerApp()
-          return
+        if (cadViewerApp) {
+          // Prefer in-place open: remounting after destroy drops lazy commands
+          // such as `cpdf` (see idle-state comment above).
+          cadViewerApp.openLocalFile(file, { locale: cadUiLocale(locale) })
+        } else {
+          cadViewerApp = await appMod.mountCadViewerApp(els.canvasHost, {
+            localFile: file,
+            mode: openMode,
+            locale: cadUiLocale(locale),
+            theme: 'dark',
+          })
+          // Keep the instance even if this load was cancelled — destroying and
+          // remounting later would drop lazy plugins (same cpdf once-flag issue).
+          if (gen !== loadGen) return
         }
+
+        if (gen !== loadGen) return
 
         els.loading.hidden = true
         els.caption.textContent = copy().captionOpen
@@ -474,6 +476,7 @@ export function setupTryDrawing(options: TryDrawingOptions = {}): void {
           .replace('{size}', formatSize(file.size))
         setState('viewing')
         await setFullscreen(els.chrome.classList.contains('is-fullscreen'))
+        if (gen !== loadGen) return
         // Palette drag bounds subscribe to window resize / host rect.
         requestAnimationFrame(() => {
           notifyCadLayout()
