@@ -364,7 +364,7 @@ export const ru: Dictionary = {
     lead: 'Модули UI, экспорта и ИИ подгружают только нужное продукту — на CAD-движке MLightCAD Viewer.',
     imageAlt: 'CAD-ядро с plug-in модулями UI, agent, HTML, PDF и script',
     items: [
-      { name: 'cad-simple-ui-plugin', role: 'Панель инструментов и менеджер слоёв (framework-agnostic DOM)' },
+      { name: 'cad-llm-plugin', role: 'Локальные / удалённые LLM-инструменты для CAD — см. AI + CAD' },
       { name: 'cad-agent-plugin', role: 'CAD-агент на естественном языке — см. AI + CAD' },
       { name: 'cad-html-plugin', role: 'Экспорт самодостаточного офлайн HTML' },
       { name: 'cad-pdf-plugin', role: 'Векторный PDF-экспорт и импорт PDF в CAD' },

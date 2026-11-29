@@ -364,7 +364,7 @@ export const ko: Dictionary = {
     lead: 'UI·보내기·AI 모듈은 제품이 필요한 것만 로드 — MLightCAD Viewer를 구동하는 CAD 엔진 위에 구축.',
     imageAlt: 'UI, Agent, HTML, PDF, Script 모듈이 있는 CAD 코어',
     items: [
-      { name: 'cad-simple-ui-plugin', role: '툴바 & 레이어 관리 (프레임워크 무관 DOM)' },
+      { name: 'cad-llm-plugin', role: 'CAD용 로컬/원격 LLM 도구 — AI + CAD 참고' },
       { name: 'cad-agent-plugin', role: '자연어 CAD 에이전트 — AI + CAD 참고' },
       { name: 'cad-html-plugin', role: '자체 완결 오프라인 HTML 내보내기' },
       { name: 'cad-pdf-plugin', role: '벡터 PDF 내보내기 및 PDF→CAD 가져오기' },

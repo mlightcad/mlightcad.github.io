@@ -1,32 +1,18 @@
-import { acuiRegisterSimpleUiPlugin } from '@mlightcad/cad-simple-ui-plugin/register'
-import { AcApDocManager } from '@mlightcad/cad-simple-viewer'
+import {
+  AcApDocManager,
+  type AcApSimpleUiChrome,
+  type AcUiSimpleUiOptions,
+} from '@mlightcad/cad-simple-viewer'
 
-const SIMPLE_UI_PLUGIN_NAME = 'SimpleUiPlugin'
-
-/** Toolbar controls exposed by the simple-UI plugin. */
-interface SimpleUiChrome {
-  /**
-   * Show or hide the toolbar.
-   *
-   * @param visible - Whether the toolbar should be shown.
-   * @returns Whether the plugin applied the change.
-   */
-  setToolbarVisible(visible: boolean): boolean
-  /**
-   * Collapse or expand the toolbar.
-   *
-   * @param collapsed - Whether the toolbar should be collapsed.
-   * @returns Whether the plugin applied the change.
-   */
-  setToolbarCollapsed(collapsed: boolean): boolean
-}
-
-let simpleUiRegistered = false
-
-export async function registerSimpleUi(host: HTMLElement): Promise<void> {
-  if (simpleUiRegistered) return
-
-  await acuiRegisterSimpleUiPlugin(AcApDocManager.instance.pluginManager, {
+/**
+ * Built-in simple-UI options for the marketing embed (formerly
+ * `@mlightcad/cad-simple-ui-plugin`).
+ *
+ * @param host - Element that hosts toolbar / dock chrome.
+ * @returns Options passed to {@link AcApDocManager.createInstance} `simpleUi`.
+ */
+export function createSimpleUiOptions(host: HTMLElement): AcUiSimpleUiOptions {
+  return {
     host,
     dockPanel: {
       defaultOpen: false,
@@ -41,16 +27,22 @@ export async function registerSimpleUi(host: HTMLElement): Promise<void> {
       // Embedded preview starts chrome-free; fullscreen reveals tools.
       defaultCollapsed: true,
     },
-  })
-  simpleUiRegistered = true
+  }
 }
+
+/** Toolbar controls exposed by built-in simple UI chrome. */
+export type SimpleUiChrome = Pick<
+  AcApSimpleUiChrome,
+  'setToolbarVisible' | 'setToolbarCollapsed'
+>
 
 export function getSimpleUiPlugin(): SimpleUiChrome | undefined {
-  return AcApDocManager.instance.pluginManager.getPlugin(
-    SIMPLE_UI_PLUGIN_NAME,
-  ) as SimpleUiChrome | undefined
+  return AcApDocManager.instance.simpleUi
 }
 
-export async function registerPlugins(host: HTMLElement): Promise<void> {
-  await registerSimpleUi(host)
+/**
+ * Wait until built-in simple UI chrome has finished loading (if enabled).
+ */
+export async function awaitSimpleUi(): Promise<void> {
+  await AcApDocManager.instance.simpleUiReady
 }

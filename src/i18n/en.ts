@@ -209,7 +209,7 @@ export const en: Dictionary = {
     lead: 'UI, export, and AI modules load only what each product needs — built on the CAD engine that powers MLightCAD Viewer.',
     imageAlt: 'CAD core with pluggable UI, agent, HTML, PDF, and script modules',
     items: [
-      { name: 'cad-simple-ui-plugin', role: 'Toolbar & layer manager (framework-agnostic DOM)' },
+      { name: 'cad-llm-plugin', role: 'Local / remote LLM tools for CAD — see AI + CAD' },
       { name: 'cad-agent-plugin', role: 'Natural-language CAD agent — see AI + CAD' },
       { name: 'cad-html-plugin', role: 'Export self-contained offline HTML' },
       { name: 'cad-pdf-plugin', role: 'Vector PDF export and PDF-to-CAD import' },

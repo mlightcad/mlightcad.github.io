@@ -15,7 +15,11 @@ import {
 } from '@mlightcad/cad-simple-viewer'
 import type { AcDbOpenDatabaseError, AcDbOpenDatabaseErrorCode } from '@mlightcad/data-model'
 import { registerPrivateDwgConverter } from './dwgConverter'
-import { getSimpleUiPlugin, registerPlugins } from './register'
+import {
+  awaitSimpleUi,
+  createSimpleUiOptions,
+  getSimpleUiPlugin,
+} from './register'
 
 let initialized = false
 
@@ -183,12 +187,14 @@ export async function ensureViewer(
       // DWG/DXF parse + MTEXT render all run on the main thread (no workers).
       checkWorkersOnInit: false,
       useMainThreadDraw: true,
+      // Built-in toolbar + dock (replaces removed cad-simple-ui-plugin).
+      simpleUi: createSimpleUiOptions(host),
     })
 
     // Override LibreDWG with the private RealDWG-Web converter (main thread).
     registerPrivateDwgConverter()
 
-    await registerPlugins(host)
+    await awaitSimpleUi()
     applyChromeVisibility(commandLine, toolbar)
     initialized = true
     return true
