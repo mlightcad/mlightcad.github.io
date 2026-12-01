@@ -274,7 +274,9 @@ export default defineConfig({
         ...(hasViewerRuntime
           ? [
               {
-                src: VIEWER_RUNTIME_SRC,
+                // vite-plugin-static-copy globs with tinyglobby, which treats
+                // `\` as an escape char — pass a POSIX-style absolute path.
+                src: VIEWER_RUNTIME_SRC.replaceAll('\\', '/'),
                 dest: 'assets',
               },
             ]
