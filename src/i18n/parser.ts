@@ -247,7 +247,7 @@ export const parserEn: ParserCopy = {
     {
       name: 'Full product documentation',
       desc: 'Complete commercial guide covering scope, licensing, pricing, trial, and integration.',
-      href: 'https://github.com/mlightcad/cad-viewer/blob/main/PROPRIETARY-PARSER.md',
+      href: 'https://github.com/mlightcad/mlightcad/blob/main/PROPRIETARY-PARSER.md',
     },
     {
       name: 'API Docs',
@@ -257,7 +257,7 @@ export const parserEn: ParserCopy = {
     {
       name: 'Installation & Usage',
       desc: 'Install and register the proprietary DWG converter with the cad-viewer data model.',
-      href: 'https://github.com/mlightcad/cad-viewer/wiki/Install-and-Use-Proprietary-DWG-Converter',
+      href: 'https://github.com/mlightcad/mlightcad/wiki/Install-and-Use-Proprietary-DWG-Converter',
     },
     {
       name: 'Example App',
@@ -407,7 +407,7 @@ export const parserZh: ParserCopy = {
     {
       name: '完整介绍文档',
       desc: '覆盖范围、授权、定价、试用与集成的完整商业说明。',
-      href: 'https://github.com/mlightcad/cad-viewer/blob/main/PROPRIETARY-PARSER.zh-CN.md',
+      href: 'https://github.com/mlightcad/mlightcad/blob/main/PROPRIETARY-PARSER.zh-CN.md',
     },
     {
       name: 'API 文档',
@@ -417,7 +417,7 @@ export const parserZh: ParserCopy = {
     {
       name: '安装与使用',
       desc: '安装并注册专有 DWG 转换器到 cad-viewer 数据模型。',
-      href: 'https://github.com/mlightcad/cad-viewer/wiki/Install-and-Use-Proprietary-DWG-Converter',
+      href: 'https://github.com/mlightcad/mlightcad/wiki/Install-and-Use-Proprietary-DWG-Converter',
     },
     {
       name: '示例程序',

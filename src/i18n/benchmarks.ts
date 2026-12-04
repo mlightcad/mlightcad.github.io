@@ -98,7 +98,7 @@ export const benchmarksEn: BenchmarksCopy = {
   ctaTitle: 'Measure on your files',
   ctaLead: 'Open a drawing in the browser, or apply for a DWG Engine trial with the drawings that matter to your product.',
   primaryCta: 'Try CAD Viewer',
-  primaryHref: 'https://mlightcad.github.io/cad-viewer/',
+  primaryHref: 'https://mlightcad.github.io/mlightcad/',
   secondaryCta: 'DWG Engine trial',
   secondaryHref: 'mailto:support@mlightcad.com?subject=Trial%20License%20Application',
 }

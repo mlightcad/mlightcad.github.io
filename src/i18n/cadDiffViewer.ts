@@ -37,9 +37,9 @@ export interface CadDiffViewerCopy {
   ctaLead: string
 }
 
-const DEMO_HREF = 'https://mlightcad.com/cad-viewer/cad-diff-viewer/'
+const DEMO_HREF = 'https://mlightcad.com/mlightcad/cad-diff-viewer/'
 const GITHUB_HREF =
-  'https://github.com/mlightcad/cad-viewer/tree/main/packages/cad-diff-viewer'
+  'https://github.com/mlightcad/mlightcad/tree/main/packages/cad-diff-viewer'
 
 const FEATURE_IMAGES = {
   visualDiff: '/assets/diff-viewer/visual-diff.svg',

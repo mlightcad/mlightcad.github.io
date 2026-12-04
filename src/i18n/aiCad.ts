@@ -36,7 +36,7 @@ export interface AiCadCopy {
   ctaDevHref: string
 }
 
-const VIEWER_DEMO = 'https://mlightcad.github.io/cad-viewer/'
+const VIEWER_DEMO = 'https://mlightcad.github.io/mlightcad/'
 const DEV_ARTICLE =
   'https://dev.to/mlightcad/letting-ai-write-code-against-your-drawings-the-mlightcad-mcp-server-3e6e'
 

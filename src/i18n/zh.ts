@@ -137,7 +137,7 @@ export const zh: Dictionary = {
         actions: [
           {
             label: '架构概览',
-            href: 'https://github.com/mlightcad/cad-viewer/wiki/architecture-overview',
+            href: 'https://github.com/mlightcad/mlightcad/wiki/architecture-overview',
             variant: 'primary',
           },
         ],
@@ -162,12 +162,12 @@ export const zh: Dictionary = {
         actions: [
           {
             label: '转换为 HTML',
-            href: '/cad-viewer/cad-simple-viewer/html-converter.html',
+            href: '/mlightcad/cad-simple-viewer/html-converter.html',
             variant: 'primary',
           },
           {
             label: '打开演示 HTML',
-            href: 'https://mlightcad.github.io/cad-viewer/self-contained-html/canteen.html',
+            href: 'https://mlightcad.github.io/mlightcad/self-contained-html/canteen.html',
             variant: 'ghost',
           },
         ],
@@ -185,7 +185,7 @@ export const zh: Dictionary = {
     eyebrow: '演示图纸',
     title: '图纸库',
     leadHtml:
-      '由 <a href="https://github.com/mlightcad/cad-viewer" target="_blank" rel="noopener noreferrer">cad-viewer</a> / <a href="https://github.com/mlightcad/cad-viewer/tree/main/packages/cad-html-plugin" target="_blank" rel="noopener noreferrer">cad-html-plugin</a> 导出的预渲染 CAD 图纸 — 可在查看器中打开预览，或下载原始 DWG。图纸来源 <a href="https://dwgmodels.com/" target="_blank" rel="noopener noreferrer">dwgmodels.com</a>。',
+      '由 <a href="https://github.com/mlightcad/mlightcad" target="_blank" rel="noopener noreferrer">cad-viewer</a> / <a href="https://github.com/mlightcad/mlightcad/tree/main/packages/cad-html-plugin" target="_blank" rel="noopener noreferrer">cad-html-plugin</a> 导出的预渲染 CAD 图纸 — 可在查看器中打开预览，或下载原始 DWG。图纸来源 <a href="https://dwgmodels.com/" target="_blank" rel="noopener noreferrer">dwgmodels.com</a>。',
     download: '下载',
     loading: '正在加载图纸…',
     empty: '未找到图纸。',
@@ -251,7 +251,7 @@ export const zh: Dictionary = {
         id: 'dwg-to-html',
         name: 'DWG 转 HTML',
         desc: '导出自包含离线 HTML',
-        href: '/cad-viewer/cad-simple-viewer/html-converter.html',
+        href: '/mlightcad/cad-simple-viewer/html-converter.html',
       }
     ],
   },
@@ -264,7 +264,7 @@ export const zh: Dictionary = {
         id: 'live-demo',
         name: '在线演示',
         desc: '功能完整的浏览器查看器',
-        href: 'https://mlightcad.github.io/cad-viewer/',
+        href: 'https://mlightcad.github.io/mlightcad/',
       },
       {
         id: 'benchmarks',
@@ -282,25 +282,25 @@ export const zh: Dictionary = {
         id: 'user-guide',
         name: '用户指南',
         desc: '查看器用法、交互与快捷键',
-        href: 'https://mlightcad.com/cad-viewer/docs/',
+        href: 'https://mlightcad.com/mlightcad/docs/',
       },
       {
         id: 'development-guide',
         name: '开发指南',
         desc: '构建与扩展 CAD Viewer 技术栈',
-        href: 'https://mlightcad.com/cad-viewer/docs/development/',
+        href: 'https://mlightcad.com/mlightcad/docs/development/',
       },
       {
         id: 'wiki',
         name: 'Wiki',
         desc: '指南与架构说明',
-        href: 'https://github.com/mlightcad/cad-viewer/wiki',
+        href: 'https://github.com/mlightcad/mlightcad/wiki',
       },
       {
         id: 'github',
         name: 'GitHub',
-        desc: 'mlightcad/cad-viewer',
-        href: 'https://github.com/mlightcad/cad-viewer',
+        desc: 'mlightcad/mlightcad',
+        href: 'https://github.com/mlightcad/mlightcad',
       },
       {
         id: 'x',

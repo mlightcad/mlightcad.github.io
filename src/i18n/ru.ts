@@ -140,7 +140,7 @@ const parserRu: ParserCopy = {
     {
       name: 'Полная документация продукта',
       desc: 'Полное коммерческое руководство: область, лицензирование, цены, пробная лицензия и интеграция.',
-      href: 'https://github.com/mlightcad/cad-viewer/blob/main/PROPRIETARY-PARSER.md',
+      href: 'https://github.com/mlightcad/mlightcad/blob/main/PROPRIETARY-PARSER.md',
     },
     {
       name: 'Документация API',
@@ -150,7 +150,7 @@ const parserRu: ParserCopy = {
     {
       name: 'Установка и использование',
       desc: 'Установка и регистрация проприетарного DWG-конвертера в data-model cad-viewer.',
-      href: 'https://github.com/mlightcad/cad-viewer/wiki/Install-and-Use-Proprietary-DWG-Converter',
+      href: 'https://github.com/mlightcad/mlightcad/wiki/Install-and-Use-Proprietary-DWG-Converter',
     },
     {
       name: 'Пример приложения',
@@ -299,7 +299,7 @@ export const ru: Dictionary = {
         actions: [
           {
             label: 'Обзор архитектуры',
-            href: 'https://github.com/mlightcad/cad-viewer/wiki/architecture-overview',
+            href: 'https://github.com/mlightcad/mlightcad/wiki/architecture-overview',
             variant: 'primary',
           },
         ],
@@ -327,12 +327,12 @@ export const ru: Dictionary = {
         actions: [
           {
             label: 'Конвертировать в HTML',
-            href: '/cad-viewer/cad-simple-viewer/html-converter.html',
+            href: '/mlightcad/cad-simple-viewer/html-converter.html',
             variant: 'primary',
           },
           {
             label: 'Открыть demo HTML',
-            href: 'https://mlightcad.github.io/cad-viewer/self-contained-html/canteen.html',
+            href: 'https://mlightcad.github.io/mlightcad/self-contained-html/canteen.html',
             variant: 'ghost',
           },
         ],
@@ -350,7 +350,7 @@ export const ru: Dictionary = {
     eyebrow: 'Демо-чертежи',
     title: 'Галерея чертежей',
     leadHtml:
-      'Предварительно отрисованные CAD-чертежи, экспортированные через <a href="https://github.com/mlightcad/cad-viewer" target="_blank" rel="noopener noreferrer">cad-viewer</a> / <a href="https://github.com/mlightcad/cad-viewer/tree/main/packages/cad-html-plugin" target="_blank" rel="noopener noreferrer">cad-html-plugin</a> — откройте превью во вьюере или скачайте исходный DWG. Источник чертежей: <a href="https://dwgmodels.com/" target="_blank" rel="noopener noreferrer">dwgmodels.com</a>.',
+      'Предварительно отрисованные CAD-чертежи, экспортированные через <a href="https://github.com/mlightcad/mlightcad" target="_blank" rel="noopener noreferrer">cad-viewer</a> / <a href="https://github.com/mlightcad/mlightcad/tree/main/packages/cad-html-plugin" target="_blank" rel="noopener noreferrer">cad-html-plugin</a> — откройте превью во вьюере или скачайте исходный DWG. Источник чертежей: <a href="https://dwgmodels.com/" target="_blank" rel="noopener noreferrer">dwgmodels.com</a>.',
     download: 'Скачать',
     loading: 'Загрузка чертежей…',
     empty: 'Чертежи не найдены.',
@@ -382,7 +382,7 @@ export const ru: Dictionary = {
       { id: 'cad-sdk', name: 'CAD SDK', desc: 'Встраивание DWG/DXF в ваш продукт', href: '/cad-sdk.html' },
       { id: 'ai-cad', name: 'AI + CAD', desc: 'Понимание, извлечение, правки и проверка чертежей с ИИ', href: '/ai-cad.html' },
       { id: 'dwg-engine', name: 'DWG Engine', desc: 'Коммерческий production DWG', href: '/dwg-engine.html' },
-      { id: 'dwg-to-html', name: 'DWG to HTML', desc: 'Экспорт автономного offline HTML', href: '/cad-viewer/cad-simple-viewer/html-converter.html' },
+      { id: 'dwg-to-html', name: 'DWG to HTML', desc: 'Экспорт автономного offline HTML', href: '/mlightcad/cad-simple-viewer/html-converter.html' },
     ],
   },
   resources: {
@@ -390,13 +390,13 @@ export const ru: Dictionary = {
     title: 'Документация, демо и сообщество',
     lead: 'Начните с живого viewer, затем документация, бенчмарки и сообщество.',
     links: [
-      { id: 'live-demo', name: 'Живое демо', desc: 'Полнофункциональный просмотрщик в браузере', href: 'https://mlightcad.github.io/cad-viewer/' },
+      { id: 'live-demo', name: 'Живое демо', desc: 'Полнофункциональный просмотрщик в браузере', href: 'https://mlightcad.github.io/mlightcad/' },
       { id: 'benchmarks', name: 'Бенчмарки', desc: 'Архитектура и опубликованные доказательства', href: '/benchmarks.html' },
       { id: 'api-reference', name: 'Справка API', desc: 'Версионированная документация на Read the Docs', href: 'https://cad-viewer.readthedocs.io/en/latest/' },
-      { id: 'user-guide', name: 'Руководство пользователя', desc: 'Как пользоваться просмотрщиком, взаимодействия и сочетания клавиш', href: 'https://mlightcad.com/cad-viewer/docs/' },
-      { id: 'development-guide', name: 'Руководство разработчика', desc: 'Сборка и расширение стека CAD Viewer', href: 'https://mlightcad.com/cad-viewer/docs/development/' },
-      { id: 'wiki', name: 'Wiki', desc: 'Руководства и заметки об архитектуре', href: 'https://github.com/mlightcad/cad-viewer/wiki' },
-      { id: 'github', name: 'GitHub', desc: 'mlightcad/cad-viewer', href: 'https://github.com/mlightcad/cad-viewer' },
+      { id: 'user-guide', name: 'Руководство пользователя', desc: 'Как пользоваться просмотрщиком, взаимодействия и сочетания клавиш', href: 'https://mlightcad.com/mlightcad/docs/' },
+      { id: 'development-guide', name: 'Руководство разработчика', desc: 'Сборка и расширение стека CAD Viewer', href: 'https://mlightcad.com/mlightcad/docs/development/' },
+      { id: 'wiki', name: 'Wiki', desc: 'Руководства и заметки об архитектуре', href: 'https://github.com/mlightcad/mlightcad/wiki' },
+      { id: 'github', name: 'GitHub', desc: 'mlightcad/mlightcad', href: 'https://github.com/mlightcad/mlightcad' },
       { id: 'x', name: 'X', desc: '@mlightcad', href: 'https://x.com/mlightcad' },
       { id: 'youtube', name: 'YouTube', desc: '@mlightcad', href: 'https://www.youtube.com/@mlightcad' },
       { id: 'medium', name: 'Medium', desc: '@mlightcad', href: 'https://medium.com/@mlightcad' },

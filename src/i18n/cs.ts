@@ -140,7 +140,7 @@ const parserCs: ParserCopy = {
     {
       name: 'Úplná produktová dokumentace',
       desc: 'Kompletní komerční průvodce pokrývající rozsah, licenci, ceny, zkušební licenci a integraci.',
-      href: 'https://github.com/mlightcad/cad-viewer/blob/main/PROPRIETARY-PARSER.md',
+      href: 'https://github.com/mlightcad/mlightcad/blob/main/PROPRIETARY-PARSER.md',
     },
     {
       name: 'Dokumentace API',
@@ -150,7 +150,7 @@ const parserCs: ParserCopy = {
     {
       name: 'Instalace a použití',
       desc: 'Instalace a registrace proprietárního převodníku DWG do data-model cad-viewer.',
-      href: 'https://github.com/mlightcad/cad-viewer/wiki/Install-and-Use-Proprietary-DWG-Converter',
+      href: 'https://github.com/mlightcad/mlightcad/wiki/Install-and-Use-Proprietary-DWG-Converter',
     },
     {
       name: 'Ukázková aplikace',
@@ -299,7 +299,7 @@ export const cs: Dictionary = {
         actions: [
           {
             label: 'Přehled architektury',
-            href: 'https://github.com/mlightcad/cad-viewer/wiki/architecture-overview',
+            href: 'https://github.com/mlightcad/mlightcad/wiki/architecture-overview',
             variant: 'primary',
           },
         ],
@@ -327,12 +327,12 @@ export const cs: Dictionary = {
         actions: [
           {
             label: 'Převést do HTML',
-            href: '/cad-viewer/cad-simple-viewer/html-converter.html',
+            href: '/mlightcad/cad-simple-viewer/html-converter.html',
             variant: 'primary',
           },
           {
             label: 'Otevřít demo HTML',
-            href: 'https://mlightcad.github.io/cad-viewer/self-contained-html/canteen.html',
+            href: 'https://mlightcad.github.io/mlightcad/self-contained-html/canteen.html',
             variant: 'ghost',
           },
         ],
@@ -350,7 +350,7 @@ export const cs: Dictionary = {
     eyebrow: 'Ukázkové výkresy',
     title: 'Galerie výkresů',
     leadHtml:
-      'Předrenderované CAD výkresy exportované pomocí <a href="https://github.com/mlightcad/cad-viewer" target="_blank" rel="noopener noreferrer">cad-viewer</a> / <a href="https://github.com/mlightcad/cad-viewer/tree/main/packages/cad-html-plugin" target="_blank" rel="noopener noreferrer">cad-html-plugin</a> — otevřete náhled ve vieweru nebo stáhněte původní DWG. Zdroj výkresů: <a href="https://dwgmodels.com/" target="_blank" rel="noopener noreferrer">dwgmodels.com</a>.',
+      'Předrenderované CAD výkresy exportované pomocí <a href="https://github.com/mlightcad/mlightcad" target="_blank" rel="noopener noreferrer">cad-viewer</a> / <a href="https://github.com/mlightcad/mlightcad/tree/main/packages/cad-html-plugin" target="_blank" rel="noopener noreferrer">cad-html-plugin</a> — otevřete náhled ve vieweru nebo stáhněte původní DWG. Zdroj výkresů: <a href="https://dwgmodels.com/" target="_blank" rel="noopener noreferrer">dwgmodels.com</a>.',
     download: 'Stáhnout',
     loading: 'Načítání výkresů…',
     empty: 'Nebyly nalezeny žádné výkresy.',
@@ -382,7 +382,7 @@ export const cs: Dictionary = {
       { id: 'cad-sdk', name: 'CAD SDK', desc: 'Vložení DWG/DXF do vašeho produktu', href: '/cad-sdk.html' },
       { id: 'ai-cad', name: 'AI + CAD', desc: 'Porozumění, extrakce, úpravy a kontrola výkresů s AI', href: '/ai-cad.html' },
       { id: 'dwg-engine', name: 'DWG Engine', desc: 'Komerční produkční DWG', href: '/dwg-engine.html' },
-      { id: 'dwg-to-html', name: 'DWG to HTML', desc: 'Export samostatného offline HTML', href: '/cad-viewer/cad-simple-viewer/html-converter.html' },
+      { id: 'dwg-to-html', name: 'DWG to HTML', desc: 'Export samostatného offline HTML', href: '/mlightcad/cad-simple-viewer/html-converter.html' },
     ],
   },
   resources: {
@@ -390,13 +390,13 @@ export const cs: Dictionary = {
     title: 'Dokumentace, demo a komunita',
     lead: 'Začněte živým viewerem, pak dokumentace, benchmarks a komunita.',
     links: [
-      { id: 'live-demo', name: 'Živé demo', desc: 'Plně vybavený prohlížeč v prohlížeči', href: 'https://mlightcad.github.io/cad-viewer/' },
+      { id: 'live-demo', name: 'Živé demo', desc: 'Plně vybavený prohlížeč v prohlížeči', href: 'https://mlightcad.github.io/mlightcad/' },
       { id: 'benchmarks', name: 'Benchmarks', desc: 'Architektura a zveřejněné důkazy', href: '/benchmarks.html' },
       { id: 'api-reference', name: 'Referenční API', desc: 'Verzovaná dokumentace na Read the Docs', href: 'https://cad-viewer.readthedocs.io/en/latest/' },
-      { id: 'user-guide', name: 'Uživatelská příručka', desc: 'Jak používat prohlížeč, interakce a zkratky', href: 'https://mlightcad.com/cad-viewer/docs/' },
-      { id: 'development-guide', name: 'Průvodce vývojem', desc: 'Stavba a rozšíření stacku CAD Viewer', href: 'https://mlightcad.com/cad-viewer/docs/development/' },
-      { id: 'wiki', name: 'Wiki', desc: 'Průvodce a poznámky k architektuře', href: 'https://github.com/mlightcad/cad-viewer/wiki' },
-      { id: 'github', name: 'GitHub', desc: 'mlightcad/cad-viewer', href: 'https://github.com/mlightcad/cad-viewer' },
+      { id: 'user-guide', name: 'Uživatelská příručka', desc: 'Jak používat prohlížeč, interakce a zkratky', href: 'https://mlightcad.com/mlightcad/docs/' },
+      { id: 'development-guide', name: 'Průvodce vývojem', desc: 'Stavba a rozšíření stacku CAD Viewer', href: 'https://mlightcad.com/mlightcad/docs/development/' },
+      { id: 'wiki', name: 'Wiki', desc: 'Průvodce a poznámky k architektuře', href: 'https://github.com/mlightcad/mlightcad/wiki' },
+      { id: 'github', name: 'GitHub', desc: 'mlightcad/mlightcad', href: 'https://github.com/mlightcad/mlightcad' },
       { id: 'x', name: 'X', desc: '@mlightcad', href: 'https://x.com/mlightcad' },
       { id: 'youtube', name: 'YouTube', desc: '@mlightcad', href: 'https://www.youtube.com/@mlightcad' },
       { id: 'medium', name: 'Medium', desc: '@mlightcad', href: 'https://medium.com/@mlightcad' },

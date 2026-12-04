@@ -140,7 +140,7 @@ const parserEs: ParserCopy = {
     {
       name: 'Documentación completa del producto',
       desc: 'Guía comercial completa que cubre alcance, licencia, precios, prueba e integración.',
-      href: 'https://github.com/mlightcad/cad-viewer/blob/main/PROPRIETARY-PARSER.md',
+      href: 'https://github.com/mlightcad/mlightcad/blob/main/PROPRIETARY-PARSER.md',
     },
     {
       name: 'Documentación de la API',
@@ -150,7 +150,7 @@ const parserEs: ParserCopy = {
     {
       name: 'Instalación y uso',
       desc: 'Instalar y registrar el convertidor DWG propietario con el data-model de cad-viewer.',
-      href: 'https://github.com/mlightcad/cad-viewer/wiki/Install-and-Use-Proprietary-DWG-Converter',
+      href: 'https://github.com/mlightcad/mlightcad/wiki/Install-and-Use-Proprietary-DWG-Converter',
     },
     {
       name: 'Aplicación de ejemplo',
@@ -299,7 +299,7 @@ export const es: Dictionary = {
         actions: [
           {
             label: 'Descripción de la arquitectura',
-            href: 'https://github.com/mlightcad/cad-viewer/wiki/architecture-overview',
+            href: 'https://github.com/mlightcad/mlightcad/wiki/architecture-overview',
             variant: 'primary',
           },
         ],
@@ -327,12 +327,12 @@ export const es: Dictionary = {
         actions: [
           {
             label: 'Convertir a HTML',
-            href: '/cad-viewer/cad-simple-viewer/html-converter.html',
+            href: '/mlightcad/cad-simple-viewer/html-converter.html',
             variant: 'primary',
           },
           {
             label: 'Abrir HTML de demo',
-            href: 'https://mlightcad.github.io/cad-viewer/self-contained-html/canteen.html',
+            href: 'https://mlightcad.github.io/mlightcad/self-contained-html/canteen.html',
             variant: 'ghost',
           },
         ],
@@ -350,7 +350,7 @@ export const es: Dictionary = {
     eyebrow: 'Dibujos demo',
     title: 'Galería de dibujos',
     leadHtml:
-      'Dibujos CAD prerenderizados exportados con <a href="https://github.com/mlightcad/cad-viewer" target="_blank" rel="noopener noreferrer">cad-viewer</a> / <a href="https://github.com/mlightcad/cad-viewer/tree/main/packages/cad-html-plugin" target="_blank" rel="noopener noreferrer">cad-html-plugin</a> — abra una vista previa en el visor o descargue el DWG original. Dibujos de <a href="https://dwgmodels.com/" target="_blank" rel="noopener noreferrer">dwgmodels.com</a>.',
+      'Dibujos CAD prerenderizados exportados con <a href="https://github.com/mlightcad/mlightcad" target="_blank" rel="noopener noreferrer">cad-viewer</a> / <a href="https://github.com/mlightcad/mlightcad/tree/main/packages/cad-html-plugin" target="_blank" rel="noopener noreferrer">cad-html-plugin</a> — abra una vista previa en el visor o descargue el DWG original. Dibujos de <a href="https://dwgmodels.com/" target="_blank" rel="noopener noreferrer">dwgmodels.com</a>.',
     download: 'Descargar',
     loading: 'Cargando dibujos…',
     empty: 'No se encontraron dibujos.',
@@ -382,7 +382,7 @@ export const es: Dictionary = {
       { id: 'cad-sdk', name: 'CAD SDK', desc: 'Incruste DWG/DXF en su producto', href: '/cad-sdk.html' },
       { id: 'ai-cad', name: 'AI + CAD', desc: 'Entienda, extraiga, edite y revise planos con IA', href: '/ai-cad.html' },
       { id: 'dwg-engine', name: 'DWG Engine', desc: 'DWG comercial de producción', href: '/dwg-engine.html' },
-      { id: 'dwg-to-html', name: 'DWG to HTML', desc: 'Exporte HTML offline autocontenido', href: '/cad-viewer/cad-simple-viewer/html-converter.html' },
+      { id: 'dwg-to-html', name: 'DWG to HTML', desc: 'Exporte HTML offline autocontenido', href: '/mlightcad/cad-simple-viewer/html-converter.html' },
     ],
   },
   resources: {
@@ -390,13 +390,13 @@ export const es: Dictionary = {
     title: 'Documentación, demo y comunidad',
     lead: 'Empiece por el viewer en vivo, luego documentación, benchmarks y comunidad.',
     links: [
-      { id: 'live-demo', name: 'Demo en vivo', desc: 'Visor completo en el navegador', href: 'https://mlightcad.github.io/cad-viewer/' },
+      { id: 'live-demo', name: 'Demo en vivo', desc: 'Visor completo en el navegador', href: 'https://mlightcad.github.io/mlightcad/' },
       { id: 'benchmarks', name: 'Benchmarks', desc: 'Arquitectura y evidencia publicada', href: '/benchmarks.html' },
       { id: 'api-reference', name: 'Referencia de API', desc: 'Documentación versionada en Read the Docs', href: 'https://cad-viewer.readthedocs.io/en/latest/' },
-      { id: 'user-guide', name: 'Guía del usuario', desc: 'Cómo usar el visor, interacciones y atajos', href: 'https://mlightcad.com/cad-viewer/docs/' },
-      { id: 'development-guide', name: 'Guía de desarrollo', desc: 'Construya y amplíe el stack de CAD Viewer', href: 'https://mlightcad.com/cad-viewer/docs/development/' },
-      { id: 'wiki', name: 'Wiki', desc: 'Guías y notas de arquitectura', href: 'https://github.com/mlightcad/cad-viewer/wiki' },
-      { id: 'github', name: 'GitHub', desc: 'mlightcad/cad-viewer', href: 'https://github.com/mlightcad/cad-viewer' },
+      { id: 'user-guide', name: 'Guía del usuario', desc: 'Cómo usar el visor, interacciones y atajos', href: 'https://mlightcad.com/mlightcad/docs/' },
+      { id: 'development-guide', name: 'Guía de desarrollo', desc: 'Construya y amplíe el stack de CAD Viewer', href: 'https://mlightcad.com/mlightcad/docs/development/' },
+      { id: 'wiki', name: 'Wiki', desc: 'Guías y notas de arquitectura', href: 'https://github.com/mlightcad/mlightcad/wiki' },
+      { id: 'github', name: 'GitHub', desc: 'mlightcad/mlightcad', href: 'https://github.com/mlightcad/mlightcad' },
       { id: 'x', name: 'X', desc: '@mlightcad', href: 'https://x.com/mlightcad' },
       { id: 'youtube', name: 'YouTube', desc: '@mlightcad', href: 'https://www.youtube.com/@mlightcad' },
       { id: 'medium', name: 'Medium', desc: '@mlightcad', href: 'https://medium.com/@mlightcad' },

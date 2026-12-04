@@ -51,8 +51,8 @@ export interface CadEditorCopy {
   ctaLead: string
 }
 
-const DEMO_HREF = 'https://mlightcad.github.io/cad-viewer/'
-const GITHUB_HREF = 'https://github.com/mlightcad/cad-viewer'
+const DEMO_HREF = 'https://mlightcad.github.io/mlightcad/'
+const GITHUB_HREF = 'https://github.com/mlightcad/mlightcad'
 
 const FEATURE_IMAGES = {
   geometryEdit: '/assets/cad-editor/geometry-edit.svg',

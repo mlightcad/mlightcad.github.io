@@ -37,7 +37,7 @@ export const commercialEn: CommercialCopy = {
   title: 'Open Source & Commercial',
   lead: 'The infrastructure stays open. The production DWG engine and redistribution rights are commercial — so the community grows while product teams can ship closed-source software.',
   openCta: 'Try CAD Viewer',
-  openHref: 'https://mlightcad.github.io/cad-viewer/',
+  openHref: 'https://mlightcad.github.io/mlightcad/',
   commercialCta: 'DWG Engine',
   commercialHref: '/dwg-engine.html',
   tableTitle: 'What is free vs licensed',

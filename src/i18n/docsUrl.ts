@@ -1,10 +1,10 @@
 import type { Locale } from './types'
 
 /** Base URL for the published CAD Viewer VitePress docs. */
-export const CAD_VIEWER_DOCS_BASE = 'https://mlightcad.com/cad-viewer/docs'
+export const CAD_VIEWER_DOCS_BASE = 'https://mlightcad.com/mlightcad/docs'
 
 /**
- * Locale roots published under `/cad-viewer/docs/{locale}/`.
+ * Locale roots published under `/mlightcad/docs/{locale}/`.
  * English is the default root (no locale segment). Site locales without a
  * docs root fall back to English.
  */

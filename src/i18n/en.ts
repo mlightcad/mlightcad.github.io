@@ -139,7 +139,7 @@ export const en: Dictionary = {
         actions: [
           {
             label: 'Architecture overview',
-            href: 'https://github.com/mlightcad/cad-viewer/wiki/architecture-overview',
+            href: 'https://github.com/mlightcad/mlightcad/wiki/architecture-overview',
             variant: 'primary',
           },
         ],
@@ -172,12 +172,12 @@ export const en: Dictionary = {
         actions: [
           {
             label: 'Convert to HTML',
-            href: '/cad-viewer/cad-simple-viewer/html-converter.html',
+            href: '/mlightcad/cad-simple-viewer/html-converter.html',
             variant: 'primary',
           },
           {
             label: 'Open demo HTML',
-            href: 'https://mlightcad.github.io/cad-viewer/self-contained-html/canteen.html',
+            href: 'https://mlightcad.github.io/mlightcad/self-contained-html/canteen.html',
             variant: 'ghost',
           },
         ],
@@ -195,7 +195,7 @@ export const en: Dictionary = {
     eyebrow: 'Demo Drawings',
     title: 'Drawing Gallery',
     leadHtml:
-      'Pre-rendered CAD drawings exported with <a href="https://github.com/mlightcad/cad-viewer" target="_blank" rel="noopener noreferrer">cad-viewer</a> / <a href="https://github.com/mlightcad/cad-viewer/tree/main/packages/cad-html-plugin" target="_blank" rel="noopener noreferrer">cad-html-plugin</a> — open a preview in the viewer, or download the original DWG. Source drawings from <a href="https://dwgmodels.com/" target="_blank" rel="noopener noreferrer">dwgmodels.com</a>.',
+      'Pre-rendered CAD drawings exported with <a href="https://github.com/mlightcad/mlightcad" target="_blank" rel="noopener noreferrer">cad-viewer</a> / <a href="https://github.com/mlightcad/mlightcad/tree/main/packages/cad-html-plugin" target="_blank" rel="noopener noreferrer">cad-html-plugin</a> — open a preview in the viewer, or download the original DWG. Source drawings from <a href="https://dwgmodels.com/" target="_blank" rel="noopener noreferrer">dwgmodels.com</a>.',
     download: 'Download',
     loading: 'Loading drawings…',
     empty: 'No drawings found.',
@@ -261,7 +261,7 @@ export const en: Dictionary = {
         id: 'dwg-to-html',
         name: 'DWG to HTML',
         desc: 'Export self-contained offline HTML',
-        href: '/cad-viewer/cad-simple-viewer/html-converter.html',
+        href: '/mlightcad/cad-simple-viewer/html-converter.html',
       }
     ],
   },
@@ -274,7 +274,7 @@ export const en: Dictionary = {
         id: 'live-demo',
         name: 'Live Demo',
         desc: 'Full-featured viewer in the browser',
-        href: 'https://mlightcad.github.io/cad-viewer/',
+        href: 'https://mlightcad.github.io/mlightcad/',
       },
       {
         id: 'benchmarks',
@@ -292,25 +292,25 @@ export const en: Dictionary = {
         id: 'user-guide',
         name: 'User Guide',
         desc: 'How to use the viewer, interactions, and shortcuts',
-        href: 'https://mlightcad.com/cad-viewer/docs/',
+        href: 'https://mlightcad.com/mlightcad/docs/',
       },
       {
         id: 'development-guide',
         name: 'Development Guide',
         desc: 'Build and extend the CAD Viewer stack',
-        href: 'https://mlightcad.com/cad-viewer/docs/development/',
+        href: 'https://mlightcad.com/mlightcad/docs/development/',
       },
       {
         id: 'wiki',
         name: 'Wiki',
         desc: 'Guides and architecture notes',
-        href: 'https://github.com/mlightcad/cad-viewer/wiki',
+        href: 'https://github.com/mlightcad/mlightcad/wiki',
       },
       {
         id: 'github',
         name: 'GitHub',
-        desc: 'mlightcad/cad-viewer',
-        href: 'https://github.com/mlightcad/cad-viewer',
+        desc: 'mlightcad/mlightcad',
+        href: 'https://github.com/mlightcad/mlightcad',
       },
       {
         id: 'x',

@@ -45,7 +45,7 @@ export const useCasesEn: UseCasesCopy = {
   primaryCta: 'Build with CAD SDK',
   primaryHref: '/cad-sdk.html',
   secondaryCta: 'Try CAD Viewer',
-  secondaryHref: 'https://mlightcad.github.io/cad-viewer/',
+  secondaryHref: 'https://mlightcad.github.io/mlightcad/',
   cases: [
     {
       id: 'construction',

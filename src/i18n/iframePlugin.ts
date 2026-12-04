@@ -82,9 +82,9 @@ function related(
   github: { name: string; desc: string },
 ): IframePluginCopy['related'] {
   return [
-    { ...live, href: 'https://mlightcad.github.io/cad-viewer/' },
+    { ...live, href: 'https://mlightcad.github.io/mlightcad/' },
     { ...docs, href: 'https://cad-viewer.readthedocs.io/en/latest/' },
-    { ...github, href: 'https://github.com/mlightcad/cad-viewer' },
+    { ...github, href: 'https://github.com/mlightcad/mlightcad' },
   ]
 }
 
@@ -174,7 +174,7 @@ export const iframePluginEn: IframePluginCopy = {
   related: related(
     { name: 'Live Demo', desc: 'Full-featured browser CAD' },
     { name: 'API Docs', desc: 'cad-viewer on Read the Docs' },
-    { name: 'GitHub', desc: 'mlightcad/cad-viewer' },
+    { name: 'GitHub', desc: 'mlightcad/mlightcad' },
   ),
 }
 
@@ -240,7 +240,7 @@ export const iframePluginZh: IframePluginCopy = {
   related: related(
     { name: '在线演示', desc: '功能完整的浏览器 CAD' },
     { name: 'API 文档', desc: 'Read the Docs 上的 cad-viewer' },
-    { name: 'GitHub', desc: 'mlightcad/cad-viewer' },
+    { name: 'GitHub', desc: 'mlightcad/mlightcad' },
   ),
 }
 
@@ -306,7 +306,7 @@ export const iframePluginJa: IframePluginCopy = {
   related: related(
     { name: 'ライブデモ', desc: 'フル機能のブラウザ CAD' },
     { name: 'API ドキュメント', desc: 'Read the Docs の cad-viewer' },
-    { name: 'GitHub', desc: 'mlightcad/cad-viewer' },
+    { name: 'GitHub', desc: 'mlightcad/mlightcad' },
   ),
 }
 
@@ -372,7 +372,7 @@ export const iframePluginKo: IframePluginCopy = {
   related: related(
     { name: '라이브 데모', desc: '전체 기능 브라우저 CAD' },
     { name: 'API 문서', desc: 'Read the Docs의 cad-viewer' },
-    { name: 'GitHub', desc: 'mlightcad/cad-viewer' },
+    { name: 'GitHub', desc: 'mlightcad/mlightcad' },
   ),
 }
 
@@ -441,7 +441,7 @@ export const iframePluginEs: IframePluginCopy = {
   related: related(
     { name: 'Demo en vivo', desc: 'CAD completo en el navegador' },
     { name: 'Docs API', desc: 'cad-viewer en Read the Docs' },
-    { name: 'GitHub', desc: 'mlightcad/cad-viewer' },
+    { name: 'GitHub', desc: 'mlightcad/mlightcad' },
   ),
 }
 
@@ -510,7 +510,7 @@ export const iframePluginPt: IframePluginCopy = {
   related: related(
     { name: 'Demo ao vivo', desc: 'CAD completo no navegador' },
     { name: 'Docs da API', desc: 'cad-viewer no Read the Docs' },
-    { name: 'GitHub', desc: 'mlightcad/cad-viewer' },
+    { name: 'GitHub', desc: 'mlightcad/mlightcad' },
   ),
 }
 
@@ -579,7 +579,7 @@ export const iframePluginRu: IframePluginCopy = {
   related: related(
     { name: 'Живое демо', desc: 'Полнофункциональный CAD в браузере' },
     { name: 'API Docs', desc: 'cad-viewer на Read the Docs' },
-    { name: 'GitHub', desc: 'mlightcad/cad-viewer' },
+    { name: 'GitHub', desc: 'mlightcad/mlightcad' },
   ),
 }
 
@@ -648,6 +648,6 @@ export const iframePluginCs: IframePluginCopy = {
   related: related(
     { name: 'Živé demo', desc: 'Plně vybavený CAD v prohlížeči' },
     { name: 'API docs', desc: 'cad-viewer na Read the Docs' },
-    { name: 'GitHub', desc: 'mlightcad/cad-viewer' },
+    { name: 'GitHub', desc: 'mlightcad/mlightcad' },
   ),
 }

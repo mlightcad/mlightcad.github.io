@@ -140,7 +140,7 @@ const parserJa: ParserCopy = {
     {
       name: '製品ドキュメント全文',
       desc: '範囲、ライセンス、価格、トライアル、統合を網羅した商用ガイド。',
-      href: 'https://github.com/mlightcad/cad-viewer/blob/main/PROPRIETARY-PARSER.md',
+      href: 'https://github.com/mlightcad/mlightcad/blob/main/PROPRIETARY-PARSER.md',
     },
     {
       name: 'API ドキュメント',
@@ -150,7 +150,7 @@ const parserJa: ParserCopy = {
     {
       name: 'インストールと使い方',
       desc: 'プロプライエタリ DWG コンバーターのインストールと cad-viewer data-model への登録。',
-      href: 'https://github.com/mlightcad/cad-viewer/wiki/Install-and-Use-Proprietary-DWG-Converter',
+      href: 'https://github.com/mlightcad/mlightcad/wiki/Install-and-Use-Proprietary-DWG-Converter',
     },
     {
       name: 'サンプルアプリ',
@@ -299,7 +299,7 @@ export const ja: Dictionary = {
         actions: [
           {
             label: 'アーキテクチャ概要',
-            href: 'https://github.com/mlightcad/cad-viewer/wiki/architecture-overview',
+            href: 'https://github.com/mlightcad/mlightcad/wiki/architecture-overview',
             variant: 'primary',
           },
         ],
@@ -327,12 +327,12 @@ export const ja: Dictionary = {
         actions: [
           {
             label: '図面を変換',
-            href: '/cad-viewer/cad-simple-viewer/html-converter.html',
+            href: '/mlightcad/cad-simple-viewer/html-converter.html',
             variant: 'primary',
           },
           {
             label: 'デモ HTML を開く',
-            href: 'https://mlightcad.github.io/cad-viewer/self-contained-html/canteen.html',
+            href: 'https://mlightcad.github.io/mlightcad/self-contained-html/canteen.html',
             variant: 'ghost',
           },
         ],
@@ -350,7 +350,7 @@ export const ja: Dictionary = {
     eyebrow: 'デモ図面',
     title: '図面ギャラリー',
     leadHtml:
-      '<a href="https://github.com/mlightcad/cad-viewer" target="_blank" rel="noopener noreferrer">cad-viewer</a> / <a href="https://github.com/mlightcad/cad-viewer/tree/main/packages/cad-html-plugin" target="_blank" rel="noopener noreferrer">cad-html-plugin</a> で事前レンダリングした CAD 図面 — プレビューを開くか、元の DWG をダウンロード。図面ソース：<a href="https://dwgmodels.com/" target="_blank" rel="noopener noreferrer">dwgmodels.com</a>。',
+      '<a href="https://github.com/mlightcad/mlightcad" target="_blank" rel="noopener noreferrer">cad-viewer</a> / <a href="https://github.com/mlightcad/mlightcad/tree/main/packages/cad-html-plugin" target="_blank" rel="noopener noreferrer">cad-html-plugin</a> で事前レンダリングした CAD 図面 — プレビューを開くか、元の DWG をダウンロード。図面ソース：<a href="https://dwgmodels.com/" target="_blank" rel="noopener noreferrer">dwgmodels.com</a>。',
     download: 'ダウンロード',
     loading: '図面を読み込み中…',
     empty: '図面が見つかりません。',
@@ -382,7 +382,7 @@ export const ja: Dictionary = {
       { id: 'cad-sdk', name: 'CAD SDK', desc: '製品に DWG/DXF を埋め込む', href: '/cad-sdk.html' },
       { id: 'ai-cad', name: 'AI + CAD', desc: 'AI で図面を理解・抽出・編集・レビュー', href: '/ai-cad.html' },
       { id: 'dwg-engine', name: 'DWG Engine', desc: '商用本番向け DWG', href: '/dwg-engine.html' },
-      { id: 'dwg-to-html', name: 'DWG to HTML', desc: '自己完結のオフライン HTML を書き出し', href: '/cad-viewer/cad-simple-viewer/html-converter.html' },
+      { id: 'dwg-to-html', name: 'DWG to HTML', desc: '自己完結のオフライン HTML を書き出し', href: '/mlightcad/cad-simple-viewer/html-converter.html' },
     ],
   },
   resources: {
@@ -390,13 +390,13 @@ export const ja: Dictionary = {
     title: 'ドキュメント、デモ、コミュニティ',
     lead: 'ライブビューアから始め、ドキュメント・ベンチマーク・コミュニティへ。',
     links: [
-      { id: 'live-demo', name: 'ライブデモ', desc: 'ブラウザ内のフル機能ビューア', href: 'https://mlightcad.github.io/cad-viewer/' },
+      { id: 'live-demo', name: 'ライブデモ', desc: 'ブラウザ内のフル機能ビューア', href: 'https://mlightcad.github.io/mlightcad/' },
       { id: 'benchmarks', name: 'ベンチマーク', desc: 'アーキテクチャと公開エビデンス', href: '/benchmarks.html' },
       { id: 'api-reference', name: 'API リファレンス', desc: 'Read the Docs のバージョン付きドキュメント', href: 'https://cad-viewer.readthedocs.io/en/latest/' },
-      { id: 'user-guide', name: 'ユーザーガイド', desc: 'ビューアの使い方、操作、ショートカット', href: 'https://mlightcad.com/cad-viewer/docs/' },
-      { id: 'development-guide', name: '開発ガイド', desc: 'CAD Viewer スタックの構築と拡張', href: 'https://mlightcad.com/cad-viewer/docs/development/' },
-      { id: 'wiki', name: 'Wiki', desc: 'ガイドとアーキテクチャノート', href: 'https://github.com/mlightcad/cad-viewer/wiki' },
-      { id: 'github', name: 'GitHub', desc: 'mlightcad/cad-viewer', href: 'https://github.com/mlightcad/cad-viewer' },
+      { id: 'user-guide', name: 'ユーザーガイド', desc: 'ビューアの使い方、操作、ショートカット', href: 'https://mlightcad.com/mlightcad/docs/' },
+      { id: 'development-guide', name: '開発ガイド', desc: 'CAD Viewer スタックの構築と拡張', href: 'https://mlightcad.com/mlightcad/docs/development/' },
+      { id: 'wiki', name: 'Wiki', desc: 'ガイドとアーキテクチャノート', href: 'https://github.com/mlightcad/mlightcad/wiki' },
+      { id: 'github', name: 'GitHub', desc: 'mlightcad/mlightcad', href: 'https://github.com/mlightcad/mlightcad' },
       { id: 'x', name: 'X', desc: '@mlightcad', href: 'https://x.com/mlightcad' },
       { id: 'youtube', name: 'YouTube', desc: '@mlightcad', href: 'https://www.youtube.com/@mlightcad' },
       { id: 'medium', name: 'Medium', desc: '@mlightcad', href: 'https://medium.com/@mlightcad' },

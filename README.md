@@ -1,6 +1,6 @@
 # MLightCAD Homepage
 
-Brand site for [MLightCAD](https://github.com/mlightcad), featuring [cad-viewer](https://github.com/mlightcad/cad-viewer).
+Brand site for [MLightCAD](https://github.com/mlightcad), featuring [mlightcad](https://github.com/mlightcad/mlightcad).
 
 ## Develop
 

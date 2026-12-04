@@ -140,7 +140,7 @@ const parserKo: ParserCopy = {
     {
       name: '전체 제품 문서',
       desc: '범위, 라이선스, 가격, 체험, 통합을 다룬 상용 가이드.',
-      href: 'https://github.com/mlightcad/cad-viewer/blob/main/PROPRIETARY-PARSER.md',
+      href: 'https://github.com/mlightcad/mlightcad/blob/main/PROPRIETARY-PARSER.md',
     },
     {
       name: 'API 문서',
@@ -150,7 +150,7 @@ const parserKo: ParserCopy = {
     {
       name: '설치 및 사용',
       desc: '상용 DWG 컨버터 설치 및 cad-viewer data-model 등록 안내.',
-      href: 'https://github.com/mlightcad/cad-viewer/wiki/Install-and-Use-Proprietary-DWG-Converter',
+      href: 'https://github.com/mlightcad/mlightcad/wiki/Install-and-Use-Proprietary-DWG-Converter',
     },
     {
       name: '예제 프로그램',
@@ -299,7 +299,7 @@ export const ko: Dictionary = {
         actions: [
           {
             label: '아키텍처 개요',
-            href: 'https://github.com/mlightcad/cad-viewer/wiki/architecture-overview',
+            href: 'https://github.com/mlightcad/mlightcad/wiki/architecture-overview',
             variant: 'primary',
           },
         ],
@@ -327,12 +327,12 @@ export const ko: Dictionary = {
         actions: [
           {
             label: '도면 변환',
-            href: '/cad-viewer/cad-simple-viewer/html-converter.html',
+            href: '/mlightcad/cad-simple-viewer/html-converter.html',
             variant: 'primary',
           },
           {
             label: '데모 HTML 열기',
-            href: 'https://mlightcad.github.io/cad-viewer/self-contained-html/canteen.html',
+            href: 'https://mlightcad.github.io/mlightcad/self-contained-html/canteen.html',
             variant: 'ghost',
           },
         ],
@@ -350,7 +350,7 @@ export const ko: Dictionary = {
     eyebrow: '데모 도면',
     title: '도면 갤러리',
     leadHtml:
-      '<a href="https://github.com/mlightcad/cad-viewer" target="_blank" rel="noopener noreferrer">cad-viewer</a> / <a href="https://github.com/mlightcad/cad-viewer/tree/main/packages/cad-html-plugin" target="_blank" rel="noopener noreferrer">cad-html-plugin</a>로 사전 렌더링된 CAD 도면 — 미리보기를 열거나 원본 DWG를 다운로드하세요. 도면 출처: <a href="https://dwgmodels.com/" target="_blank" rel="noopener noreferrer">dwgmodels.com</a>.',
+      '<a href="https://github.com/mlightcad/mlightcad" target="_blank" rel="noopener noreferrer">cad-viewer</a> / <a href="https://github.com/mlightcad/mlightcad/tree/main/packages/cad-html-plugin" target="_blank" rel="noopener noreferrer">cad-html-plugin</a>로 사전 렌더링된 CAD 도면 — 미리보기를 열거나 원본 DWG를 다운로드하세요. 도면 출처: <a href="https://dwgmodels.com/" target="_blank" rel="noopener noreferrer">dwgmodels.com</a>.',
     download: '다운로드',
     loading: '도면 불러오는 중…',
     empty: '도면을 찾을 수 없습니다.',
@@ -382,7 +382,7 @@ export const ko: Dictionary = {
       { id: 'cad-sdk', name: 'CAD SDK', desc: '제품에 DWG/DXF 임베드', href: '/cad-sdk.html' },
       { id: 'ai-cad', name: 'AI + CAD', desc: 'AI로 도면 이해·추출·수정·검토', href: '/ai-cad.html' },
       { id: 'dwg-engine', name: 'DWG Engine', desc: '상용 프로덕션 DWG', href: '/dwg-engine.html' },
-      { id: 'dwg-to-html', name: 'DWG to HTML', desc: '자가 완비 오프라인 HTML 내보내기', href: '/cad-viewer/cad-simple-viewer/html-converter.html' },
+      { id: 'dwg-to-html', name: 'DWG to HTML', desc: '자가 완비 오프라인 HTML 내보내기', href: '/mlightcad/cad-simple-viewer/html-converter.html' },
     ],
   },
   resources: {
@@ -390,13 +390,13 @@ export const ko: Dictionary = {
     title: '문서, 데모, 커뮤니티',
     lead: '라이브 뷰어로 시작한 뒤 문서, 벤치마크, 커뮤니티로 들어가세요.',
     links: [
-      { id: 'live-demo', name: '라이브 데모', desc: '브라우저의 풀기능 뷰어', href: 'https://mlightcad.github.io/cad-viewer/' },
+      { id: 'live-demo', name: '라이브 데모', desc: '브라우저의 풀기능 뷰어', href: 'https://mlightcad.github.io/mlightcad/' },
       { id: 'benchmarks', name: '벤치마크', desc: '아키텍처와 공개된 증거', href: '/benchmarks.html' },
       { id: 'api-reference', name: 'API 레퍼런스', desc: 'Read the Docs 버전 문서', href: 'https://cad-viewer.readthedocs.io/en/latest/' },
-      { id: 'user-guide', name: '사용자 가이드', desc: '뷰어 사용법, 조작, 단축키', href: 'https://mlightcad.com/cad-viewer/docs/' },
-      { id: 'development-guide', name: '개발 가이드', desc: 'CAD Viewer 스택 구축과 확장', href: 'https://mlightcad.com/cad-viewer/docs/development/' },
-      { id: 'wiki', name: 'Wiki', desc: '가이드와 아키텍처 노트', href: 'https://github.com/mlightcad/cad-viewer/wiki' },
-      { id: 'github', name: 'GitHub', desc: 'mlightcad/cad-viewer', href: 'https://github.com/mlightcad/cad-viewer' },
+      { id: 'user-guide', name: '사용자 가이드', desc: '뷰어 사용법, 조작, 단축키', href: 'https://mlightcad.com/mlightcad/docs/' },
+      { id: 'development-guide', name: '개발 가이드', desc: 'CAD Viewer 스택 구축과 확장', href: 'https://mlightcad.com/mlightcad/docs/development/' },
+      { id: 'wiki', name: 'Wiki', desc: '가이드와 아키텍처 노트', href: 'https://github.com/mlightcad/mlightcad/wiki' },
+      { id: 'github', name: 'GitHub', desc: 'mlightcad/mlightcad', href: 'https://github.com/mlightcad/mlightcad' },
       { id: 'x', name: 'X', desc: '@mlightcad', href: 'https://x.com/mlightcad' },
       { id: 'youtube', name: 'YouTube', desc: '@mlightcad', href: 'https://www.youtube.com/@mlightcad' },
       { id: 'medium', name: 'Medium', desc: '@mlightcad', href: 'https://medium.com/@mlightcad' },
