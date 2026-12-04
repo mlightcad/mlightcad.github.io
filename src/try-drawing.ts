@@ -600,13 +600,8 @@ export function setupTryDrawing(options: TryDrawingOptions = {}): void {
     })
   })
 
-  document.addEventListener('keydown', (e) => {
-    if (e.key !== 'Escape') return
-    // Stay fullscreen while open — Esc closes and returns to the page.
-    if (state === 'viewing' || state === 'loading' || state === 'error') {
-      closeDrawing()
-    }
-  })
+  // Esc is reserved for the CAD engine (cancel command, deselect, etc.).
+  // Close only via the traffic-light red dot or the window chrome X.
 
   refreshCopy = () => {
     const c = copy()
