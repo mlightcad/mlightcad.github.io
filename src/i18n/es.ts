@@ -5,6 +5,7 @@ import { cadEditorEs } from './cadEditor'
 import { cadSdkEs } from './cadSdk'
 import { commercialEs } from './commercial'
 import { iframePluginEs } from './iframePlugin'
+import { mlightcadStudioEs } from './mlightcadStudio'
 import type { ParserCopy } from './parser'
 import { tutorialEs } from './tutorial'
 import type { Dictionary } from './types'
@@ -186,6 +187,7 @@ export const es: Dictionary = {
     aiCad: 'AI + CAD',
     dwgEngine: 'DWG Engine',
     cadDiffViewer: 'CAD Diff Viewer',
+    mlightcadStudio: 'MLightCAD Studio',
     dwgToHtml: 'DWG to HTML',
     developers: 'Desarrolladores',
     iframePlugin: 'Plugin iframe',
@@ -374,11 +376,12 @@ export const es: Dictionary = {
   showcase: {
     eyebrow: 'Línea de productos',
     title: 'Productos sobre el stack',
-    lead: 'El mismo motor CAD nativo del navegador impulsa cada producto — Viewer, Editor, SDK y Engine comercial.',
+    lead: 'El mismo motor CAD impulsa cada producto — Viewer, Editor, Studio de escritorio, SDK y Engine comercial.',
     items: [
       { id: 'cad-viewer', name: 'CAD Viewer', desc: 'Vea y revise DWG/DXF en el navegador', href: '/cad-viewer.html' },
       { id: 'cad-diff-viewer', name: 'CAD Diff Viewer', desc: 'Compare revisiones en el navegador', href: '/cad-diff-viewer.html' },
       { id: 'cad-editor', name: 'CAD Editor', desc: 'Edite dibujos enteramente en el navegador', href: '/cad-editor.html' },
+      { id: 'mlightcad-studio', name: 'MLightCAD Studio', desc: 'CAD de escritorio ligero para DWG/DXF', href: '/mlightcad-studio.html' },
       { id: 'cad-sdk', name: 'CAD SDK', desc: 'Incruste DWG/DXF en su producto', href: '/cad-sdk.html' },
       { id: 'ai-cad', name: 'AI + CAD', desc: 'Entienda, extraiga, edite y revise planos con IA', href: '/ai-cad.html' },
       { id: 'dwg-engine', name: 'DWG Engine', desc: 'DWG comercial de producción', href: '/dwg-engine.html' },
@@ -415,6 +418,7 @@ export const es: Dictionary = {
   iframePlugin: iframePluginEs,
   cadDiffViewer: cadDiffViewerEs,
   cadEditor: cadEditorEs,
+  mlightcadStudio: mlightcadStudioEs,
   tutorial: tutorialEs,
   commercial: commercialEs,
   cadSdk: cadSdkEs,

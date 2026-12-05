@@ -5,6 +5,7 @@ import { cadEditorRu } from './cadEditor'
 import { cadSdkRu } from './cadSdk'
 import { commercialRu } from './commercial'
 import { iframePluginRu } from './iframePlugin'
+import { mlightcadStudioRu } from './mlightcadStudio'
 import type { ParserCopy } from './parser'
 import { tutorialRu } from './tutorial'
 import type { Dictionary } from './types'
@@ -186,6 +187,7 @@ export const ru: Dictionary = {
     aiCad: 'AI + CAD',
     dwgEngine: 'DWG Engine',
     cadDiffViewer: 'CAD Diff Viewer',
+    mlightcadStudio: 'MLightCAD Studio',
     dwgToHtml: 'DWG to HTML',
     developers: 'Разработчикам',
     iframePlugin: 'iframe-плагин',
@@ -374,11 +376,12 @@ export const ru: Dictionary = {
   showcase: {
     eyebrow: 'Линейка продуктов',
     title: 'Продукты на стеке',
-    lead: 'Один браузерный CAD-движок для всей линейки — Viewer, Editor, SDK и коммерческий Engine.',
+    lead: 'Один CAD-движок для всей линейки — Viewer, Editor, десктопный Studio, SDK и коммерческий Engine.',
     items: [
       { id: 'cad-viewer', name: 'CAD Viewer', desc: 'Просмотр и ревью DWG/DXF в браузере', href: '/cad-viewer.html' },
       { id: 'cad-diff-viewer', name: 'CAD Diff Viewer', desc: 'Сравнение ревизий в браузере', href: '/cad-diff-viewer.html' },
       { id: 'cad-editor', name: 'CAD Editor', desc: 'Редактирование чертежей прямо в браузере', href: '/cad-editor.html' },
+      { id: 'mlightcad-studio', name: 'MLightCAD Studio', desc: 'Лёгкий настольный CAD для DWG/DXF', href: '/mlightcad-studio.html' },
       { id: 'cad-sdk', name: 'CAD SDK', desc: 'Встраивание DWG/DXF в ваш продукт', href: '/cad-sdk.html' },
       { id: 'ai-cad', name: 'AI + CAD', desc: 'Понимание, извлечение, правки и проверка чертежей с ИИ', href: '/ai-cad.html' },
       { id: 'dwg-engine', name: 'DWG Engine', desc: 'Коммерческий production DWG', href: '/dwg-engine.html' },
@@ -415,6 +418,7 @@ export const ru: Dictionary = {
   iframePlugin: iframePluginRu,
   cadDiffViewer: cadDiffViewerRu,
   cadEditor: cadEditorRu,
+  mlightcadStudio: mlightcadStudioRu,
   tutorial: tutorialRu,
   commercial: commercialRu,
   cadSdk: cadSdkRu,

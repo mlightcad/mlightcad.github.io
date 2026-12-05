@@ -5,6 +5,7 @@ import type { BenchmarksCopy } from './benchmarks'
 import type { CadSdkCopy } from './cadSdk'
 import type { CommercialCopy } from './commercial'
 import type { IframePluginCopy } from './iframePlugin'
+import type { MlightcadStudioCopy } from './mlightcadStudio'
 import type { ParserCopy } from './parser'
 import type { TutorialCopy } from './tutorial'
 import type { UseCasesCopy } from './useCases'
@@ -85,6 +86,7 @@ export interface Dictionary {
     aiCad: string
     dwgEngine: string
     cadDiffViewer: string
+    mlightcadStudio: string
     dwgToHtml: string
     developers: string
     iframePlugin: string
@@ -227,6 +229,8 @@ export interface Dictionary {
   cadDiffViewer: CadDiffViewerCopy
   /** CAD Editor product page copy. */
   cadEditor: CadEditorCopy
+  /** MLightCAD Studio desktop product page copy. */
+  mlightcadStudio: MlightcadStudioCopy
   /** Product tutorial / video gallery page copy. */
   tutorial: TutorialCopy
   /** Open Source vs Commercial page copy. */

@@ -5,6 +5,7 @@ import { cadEditorEn } from './cadEditor'
 import { cadSdkEn } from './cadSdk'
 import { commercialEn } from './commercial'
 import { iframePluginEn } from './iframePlugin'
+import { mlightcadStudioEn } from './mlightcadStudio'
 import { parserEn } from './parser'
 import { tutorialEn } from './tutorial'
 import type { Dictionary } from './types'
@@ -26,6 +27,7 @@ export const en: Dictionary = {
     aiCad: 'AI + CAD',
     dwgEngine: 'DWG Engine',
     cadDiffViewer: 'CAD Diff Viewer',
+    mlightcadStudio: 'MLightCAD Studio',
     dwgToHtml: 'DWG to HTML',
     developers: 'Developers',
     iframePlugin: 'iframe Plugin',
@@ -219,7 +221,7 @@ export const en: Dictionary = {
   showcase: {
     eyebrow: 'Product line',
     title: 'Products on the stack',
-    lead: 'Every product runs on the same browser-native CAD engine — Viewer, Editor, SDK, and commercial Engine.',
+    lead: 'Every product runs on the same CAD engine — Viewer, Editor, desktop Studio, SDK, and commercial Engine.',
     items: [
       {
         id: 'cad-viewer',
@@ -238,6 +240,12 @@ export const en: Dictionary = {
         name: 'CAD Editor',
         desc: 'Edit drawings entirely in the browser',
         href: '/cad-editor.html',
+      },
+      {
+        id: 'mlightcad-studio',
+        name: 'MLightCAD Studio',
+        desc: 'Lightweight desktop DWG/DXF CAD',
+        href: '/mlightcad-studio.html',
       },
       {
         id: 'cad-sdk',
@@ -350,6 +358,7 @@ export const en: Dictionary = {
   iframePlugin: iframePluginEn,
   cadDiffViewer: cadDiffViewerEn,
   cadEditor: cadEditorEn,
+  mlightcadStudio: mlightcadStudioEn,
   tutorial: tutorialEn,
   commercial: commercialEn,
   cadSdk: cadSdkEn,

@@ -165,6 +165,7 @@ export default defineConfig({
         cadViewer: resolve(__dirname, 'cad-viewer.html'),
         cadDiffViewer: resolve(__dirname, 'cad-diff-viewer.html'),
         cadEditor: resolve(__dirname, 'cad-editor.html'),
+        mlightcadStudio: resolve(__dirname, 'mlightcad-studio.html'),
         tutorial: resolve(__dirname, 'tutorial.html'),
         terms: resolve(__dirname, 'terms.html'),
         privacy: resolve(__dirname, 'privacy.html'),

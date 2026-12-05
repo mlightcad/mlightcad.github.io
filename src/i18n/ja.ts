@@ -5,6 +5,7 @@ import { cadEditorJa } from './cadEditor'
 import { cadSdkJa } from './cadSdk'
 import { commercialJa } from './commercial'
 import { iframePluginJa } from './iframePlugin'
+import { mlightcadStudioJa } from './mlightcadStudio'
 import type { ParserCopy } from './parser'
 import { tutorialJa } from './tutorial'
 import type { Dictionary } from './types'
@@ -186,6 +187,7 @@ export const ja: Dictionary = {
     aiCad: 'AI + CAD',
     dwgEngine: 'DWG Engine',
     cadDiffViewer: 'CAD Diff Viewer',
+    mlightcadStudio: 'MLightCAD Studio',
     dwgToHtml: 'DWG to HTML',
     developers: '開発者',
     iframePlugin: 'iframe プラグイン',
@@ -374,11 +376,12 @@ export const ja: Dictionary = {
   showcase: {
     eyebrow: 'プロダクトライン',
     title: 'スタック上の製品',
-    lead: '同じブラウザネイティブ CAD エンジンが製品群を支えます — Viewer、Editor、SDK、商用 Engine。',
+    lead: '同じ CAD エンジンが製品群を支えます — Viewer、Editor、デスクトップ Studio、SDK、商用 Engine。',
     items: [
       { id: 'cad-viewer', name: 'CAD Viewer', desc: 'ブラウザで DWG/DXF を表示・レビュー', href: '/cad-viewer.html' },
       { id: 'cad-diff-viewer', name: 'CAD Diff Viewer', desc: 'ブラウザで改訂を比較', href: '/cad-diff-viewer.html' },
       { id: 'cad-editor', name: 'CAD Editor', desc: 'ブラウザ完結の図面編集', href: '/cad-editor.html' },
+      { id: 'mlightcad-studio', name: 'MLightCAD Studio', desc: '軽量デスクトップ DWG/DXF CAD', href: '/mlightcad-studio.html' },
       { id: 'cad-sdk', name: 'CAD SDK', desc: '製品に DWG/DXF を埋め込む', href: '/cad-sdk.html' },
       { id: 'ai-cad', name: 'AI + CAD', desc: 'AI で図面を理解・抽出・編集・レビュー', href: '/ai-cad.html' },
       { id: 'dwg-engine', name: 'DWG Engine', desc: '商用本番向け DWG', href: '/dwg-engine.html' },
@@ -415,6 +418,7 @@ export const ja: Dictionary = {
   iframePlugin: iframePluginJa,
   cadDiffViewer: cadDiffViewerJa,
   cadEditor: cadEditorJa,
+  mlightcadStudio: mlightcadStudioJa,
   tutorial: tutorialJa,
   commercial: commercialJa,
   cadSdk: cadSdkJa,
