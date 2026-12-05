@@ -5,6 +5,7 @@ import { cadEditorKo } from './cadEditor'
 import { cadSdkKo } from './cadSdk'
 import { commercialKo } from './commercial'
 import { iframePluginKo } from './iframePlugin'
+import { mlightcadStudioKo } from './mlightcadStudio'
 import type { ParserCopy } from './parser'
 import { tutorialKo } from './tutorial'
 import type { Dictionary } from './types'
@@ -186,6 +187,7 @@ export const ko: Dictionary = {
     aiCad: 'AI + CAD',
     dwgEngine: 'DWG Engine',
     cadDiffViewer: 'CAD Diff Viewer',
+    mlightcadStudio: 'MLightCAD Studio',
     dwgToHtml: 'DWG to HTML',
     developers: '개발자',
     iframePlugin: 'iframe 플러그인',
@@ -374,11 +376,12 @@ export const ko: Dictionary = {
   showcase: {
     eyebrow: '제품 라인',
     title: '스택 위의 제품',
-    lead: '같은 브라우저 네이티브 CAD 엔진이 제품군을 구동합니다 — Viewer, Editor, SDK, 상용 Engine.',
+    lead: '같은 CAD 엔진이 제품군을 구동합니다 — Viewer, Editor, 데스크톱 Studio, SDK, 상용 Engine.',
     items: [
       { id: 'cad-viewer', name: 'CAD Viewer', desc: '브라우저에서 DWG/DXF 보기·검토', href: '/cad-viewer.html' },
       { id: 'cad-diff-viewer', name: 'CAD Diff Viewer', desc: '브라우저에서 개정 비교', href: '/cad-diff-viewer.html' },
       { id: 'cad-editor', name: 'CAD Editor', desc: '브라우저에서 도면 편집', href: '/cad-editor.html' },
+      { id: 'mlightcad-studio', name: 'MLightCAD Studio', desc: '가벼운 데스크톱 DWG/DXF CAD', href: '/mlightcad-studio.html' },
       { id: 'cad-sdk', name: 'CAD SDK', desc: '제품에 DWG/DXF 임베드', href: '/cad-sdk.html' },
       { id: 'ai-cad', name: 'AI + CAD', desc: 'AI로 도면 이해·추출·수정·검토', href: '/ai-cad.html' },
       { id: 'dwg-engine', name: 'DWG Engine', desc: '상용 프로덕션 DWG', href: '/dwg-engine.html' },
@@ -415,6 +418,7 @@ export const ko: Dictionary = {
   iframePlugin: iframePluginKo,
   cadDiffViewer: cadDiffViewerKo,
   cadEditor: cadEditorKo,
+  mlightcadStudio: mlightcadStudioKo,
   tutorial: tutorialKo,
   commercial: commercialKo,
   cadSdk: cadSdkKo,

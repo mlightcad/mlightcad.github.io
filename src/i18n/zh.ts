@@ -5,6 +5,7 @@ import { cadEditorZh } from './cadEditor'
 import { cadSdkZh } from './cadSdk'
 import { commercialZh } from './commercial'
 import { iframePluginZh } from './iframePlugin'
+import { mlightcadStudioZh } from './mlightcadStudio'
 import { parserZh } from './parser'
 import { tutorialZh } from './tutorial'
 import type { Dictionary } from './types'
@@ -26,6 +27,7 @@ export const zh: Dictionary = {
     aiCad: 'AI + CAD',
     dwgEngine: 'DWG Engine',
     cadDiffViewer: 'CAD Diff Viewer',
+    mlightcadStudio: 'MLightCAD Studio',
     dwgToHtml: 'DWG 转 HTML',
     developers: '开发者',
     iframePlugin: 'iframe 插件',
@@ -209,7 +211,7 @@ export const zh: Dictionary = {
   showcase: {
     eyebrow: '产品线',
     title: '技术栈上的产品',
-    lead: '同一套浏览器原生 CAD 引擎驱动整条产品线 — Viewer、Editor、SDK 与商用 Engine。',
+    lead: '同一套 CAD 引擎驱动整条产品线 — Viewer、Editor、桌面版 Studio、SDK 与商用 Engine。',
     items: [
       {
         id: 'cad-viewer',
@@ -228,6 +230,12 @@ export const zh: Dictionary = {
         name: 'CAD Editor',
         desc: '在浏览器中完整编辑图纸',
         href: '/cad-editor.html',
+      },
+      {
+        id: 'mlightcad-studio',
+        name: 'MLightCAD Studio',
+        desc: '轻量级桌面 DWG/DXF CAD',
+        href: '/mlightcad-studio.html',
       },
       {
         id: 'cad-sdk',
@@ -340,6 +348,7 @@ export const zh: Dictionary = {
   iframePlugin: iframePluginZh,
   cadDiffViewer: cadDiffViewerZh,
   cadEditor: cadEditorZh,
+  mlightcadStudio: mlightcadStudioZh,
   tutorial: tutorialZh,
   commercial: commercialZh,
   cadSdk: cadSdkZh,

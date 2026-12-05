@@ -9,6 +9,7 @@ export type SitePage =
   | 'cad-viewer'
   | 'cad-diff-viewer'
   | 'cad-editor'
+  | 'mlightcad-studio'
   | 'legal'
   | 'tutorial'
   | 'portal'

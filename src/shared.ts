@@ -208,6 +208,7 @@ export function markActiveNav(
     | 'cad-viewer'
     | 'cad-diff-viewer'
     | 'cad-editor'
+    | 'mlightcad-studio'
     | 'tutorial'
     | 'dwg-engine'
     | 'commercial'
@@ -220,6 +221,7 @@ export function markActiveNav(
     'cad-viewer': (href) => href.includes('cad-viewer.html'),
     'cad-diff-viewer': (href) => href.includes('cad-diff-viewer'),
     'cad-editor': (href) => href.includes('cad-editor'),
+    'mlightcad-studio': (href) => href.includes('mlightcad-studio'),
     'iframe-plugin': (href) => href.includes('iframe-plugin'),
     'dwg-engine': (href) => href.includes('dwg-engine') && !href.includes('#pricing'),
     commercial: (href) => href.includes('commercial.html'),

@@ -5,6 +5,7 @@ import { cadEditorCs } from './cadEditor'
 import { cadSdkCs } from './cadSdk'
 import { commercialCs } from './commercial'
 import { iframePluginCs } from './iframePlugin'
+import { mlightcadStudioCs } from './mlightcadStudio'
 import type { ParserCopy } from './parser'
 import { tutorialCs } from './tutorial'
 import type { Dictionary } from './types'
@@ -186,6 +187,7 @@ export const cs: Dictionary = {
     aiCad: 'AI + CAD',
     dwgEngine: 'DWG Engine',
     cadDiffViewer: 'CAD Diff Viewer',
+    mlightcadStudio: 'MLightCAD Studio',
     dwgToHtml: 'DWG to HTML',
     developers: 'Vývojáři',
     iframePlugin: 'iframe plugin',
@@ -374,11 +376,12 @@ export const cs: Dictionary = {
   showcase: {
     eyebrow: 'Produktová řada',
     title: 'Produkty na stacku',
-    lead: 'Stejný prohlížečový CAD engine pohání celou řadu — Viewer, Editor, SDK i komerční Engine.',
+    lead: 'Stejný CAD engine pohání celou řadu — Viewer, Editor, desktopové Studio, SDK i komerční Engine.',
     items: [
       { id: 'cad-viewer', name: 'CAD Viewer', desc: 'Prohlížení a kontrola DWG/DXF v prohlížeči', href: '/cad-viewer.html' },
       { id: 'cad-diff-viewer', name: 'CAD Diff Viewer', desc: 'Porovnání revizí v prohlížeči', href: '/cad-diff-viewer.html' },
       { id: 'cad-editor', name: 'CAD Editor', desc: 'Editace výkresů přímo v prohlížeči', href: '/cad-editor.html' },
+      { id: 'mlightcad-studio', name: 'MLightCAD Studio', desc: 'Lehký desktopový CAD pro DWG/DXF', href: '/mlightcad-studio.html' },
       { id: 'cad-sdk', name: 'CAD SDK', desc: 'Vložení DWG/DXF do vašeho produktu', href: '/cad-sdk.html' },
       { id: 'ai-cad', name: 'AI + CAD', desc: 'Porozumění, extrakce, úpravy a kontrola výkresů s AI', href: '/ai-cad.html' },
       { id: 'dwg-engine', name: 'DWG Engine', desc: 'Komerční produkční DWG', href: '/dwg-engine.html' },
@@ -415,6 +418,7 @@ export const cs: Dictionary = {
   iframePlugin: iframePluginCs,
   cadDiffViewer: cadDiffViewerCs,
   cadEditor: cadEditorCs,
+  mlightcadStudio: mlightcadStudioCs,
   tutorial: tutorialCs,
   commercial: commercialCs,
   cadSdk: cadSdkCs,

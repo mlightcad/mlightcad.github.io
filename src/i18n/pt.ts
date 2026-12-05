@@ -5,6 +5,7 @@ import { cadEditorPt } from './cadEditor'
 import { cadSdkPt } from './cadSdk'
 import { commercialPt } from './commercial'
 import { iframePluginPt } from './iframePlugin'
+import { mlightcadStudioPt } from './mlightcadStudio'
 import type { ParserCopy } from './parser'
 import { tutorialPt } from './tutorial'
 import type { Dictionary } from './types'
@@ -186,6 +187,7 @@ export const pt: Dictionary = {
     aiCad: 'AI + CAD',
     dwgEngine: 'DWG Engine',
     cadDiffViewer: 'CAD Diff Viewer',
+    mlightcadStudio: 'MLightCAD Studio',
     dwgToHtml: 'DWG to HTML',
     developers: 'Desenvolvedores',
     iframePlugin: 'Plugin iframe',
@@ -374,11 +376,12 @@ export const pt: Dictionary = {
   showcase: {
     eyebrow: 'Linha de produtos',
     title: 'Produtos no stack',
-    lead: 'O mesmo motor CAD nativo do navegador impulsiona cada produto — Viewer, Editor, SDK e Engine comercial.',
+    lead: 'O mesmo motor CAD impulsiona cada produto — Viewer, Editor, Studio desktop, SDK e Engine comercial.',
     items: [
       { id: 'cad-viewer', name: 'CAD Viewer', desc: 'Veja e revise DWG/DXF no navegador', href: '/cad-viewer.html' },
       { id: 'cad-diff-viewer', name: 'CAD Diff Viewer', desc: 'Compare revisões no navegador', href: '/cad-diff-viewer.html' },
       { id: 'cad-editor', name: 'CAD Editor', desc: 'Edite desenhos inteiramente no navegador', href: '/cad-editor.html' },
+      { id: 'mlightcad-studio', name: 'MLightCAD Studio', desc: 'CAD desktop leve para DWG/DXF', href: '/mlightcad-studio.html' },
       { id: 'cad-sdk', name: 'CAD SDK', desc: 'Incorpore DWG/DXF no seu produto', href: '/cad-sdk.html' },
       { id: 'ai-cad', name: 'AI + CAD', desc: 'Entenda, extraia, edite e revise desenhos com IA', href: '/ai-cad.html' },
       { id: 'dwg-engine', name: 'DWG Engine', desc: 'DWG comercial de produção', href: '/dwg-engine.html' },
@@ -415,6 +418,7 @@ export const pt: Dictionary = {
   iframePlugin: iframePluginPt,
   cadDiffViewer: cadDiffViewerPt,
   cadEditor: cadEditorPt,
+  mlightcadStudio: mlightcadStudioPt,
   tutorial: tutorialPt,
   commercial: commercialPt,
   cadSdk: cadSdkPt,

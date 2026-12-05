@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#0B0F14"/>
+  <g stroke="#4A5A70" stroke-width="1" opacity="0.3">
+    <path d="M40 40h560M40 360h560M40 40v320M600 40v320"/>
+  </g>
+  <!-- Heavy install bar -->
+  <text x="72" y="100" fill="#8B9BB4" font-family="monospace" font-size="12">TYPICAL DESKTOP CAD</text>
+  <rect x="72" y="116" width="496" height="40" rx="4" stroke="#4A5A70" stroke-width="1.5" fill="#121821"/>
+  <rect x="72" y="116" width="460" height="40" rx="4" fill="#2A1A20" stroke="#E11D48" stroke-width="1.5"/>
+  <text x="88" y="142" fill="#E11D48" font-family="monospace" font-size="13">HUNDREDS OF MB · ELECTRON BLOAT</text>
+  <!-- Light package -->
+  <text x="72" y="220" fill="#8B9BB4" font-family="monospace" font-size="12">MLIGHTCAD STUDIO</text>
+  <rect x="72" y="236" width="496" height="40" rx="4" stroke="#2A3444" stroke-width="1.5" fill="#121821"/>
+  <rect x="72" y="236" width="72" height="40" rx="4" fill="#0F1820" stroke="#3DDCFF" stroke-width="1.5"/>
+  <text x="88" y="262" fill="#3DDCFF" font-family="monospace" font-size="13">&lt; 5 MB</text>
+  <!-- Tauri note -->
+  <rect x="72" y="308" width="220" height="48" rx="4" stroke="#E8A54B" stroke-width="1.5" fill="#24180C"/>
+  <text x="96" y="338" fill="#E8A54B" font-family="monospace" font-size="13">TAURI · NO CHROMIUM</text>
+  <rect x="312" y="308" width="256" height="48" rx="4" stroke="#3DDCFF" stroke-width="1.5" fill="#0F1820"/>
+  <text x="336" y="338" fill="#3DDCFF" font-family="monospace" font-size="13">REUSES CAD ENGINE</text>
+  <text x="40" y="36" fill="#8B9BB4" font-family="monospace" font-size="11" letter-spacing="2">FOOTPRINT · COMMERCIAL ENGINE BUILD</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#0B0F14"/>
+  <g stroke="#4A5A70" stroke-width="1" opacity="0.3">
+    <path d="M40 40h560M40 360h560M40 40v320M600 40v320"/>
+  </g>
+  <!-- Windows -->
+  <rect x="56" y="100" width="160" height="200" rx="6" stroke="#3DDCFF" stroke-width="1.5" fill="#0F1820"/>
+  <rect x="72" y="124" width="128" height="88" rx="2" stroke="#2A3444" stroke-width="1" fill="#0B0F14"/>
+  <path d="M92 190 L112 150 L140 170 L160 145" stroke="#8B9BB4" stroke-width="1.5"/>
+  <text x="88" y="248" fill="#E8EEF5" font-family="monospace" font-size="13">WINDOWS</text>
+  <text x="96" y="272" fill="#3DDCFF" font-family="monospace" font-size="11">.exe · .msi</text>
+  <!-- macOS -->
+  <rect x="240" y="100" width="160" height="200" rx="6" stroke="#E8A54B" stroke-width="1.5" fill="#24180C"/>
+  <rect x="256" y="124" width="128" height="88" rx="2" stroke="#4A3A28" stroke-width="1" fill="#0B0F14"/>
+  <path d="M276 190 L296 150 L324 170 L344 145" stroke="#8B9BB4" stroke-width="1.5"/>
+  <text x="284" y="248" fill="#E8A54B" font-family="monospace" font-size="13">macOS</text>
+  <text x="292" y="272" fill="#8B9BB4" font-family="monospace" font-size="11">.dmg</text>
+  <!-- Linux -->
+  <rect x="424" y="100" width="160" height="200" rx="6" stroke="#8B9BB4" stroke-width="1.5" fill="#121821"/>
+  <rect x="440" y="124" width="128" height="88" rx="2" stroke="#2A3444" stroke-width="1" fill="#0B0F14"/>
+  <path d="M460 190 L480 150 L508 170 L528 145" stroke="#8B9BB4" stroke-width="1.5"/>
+  <text x="464" y="248" fill="#E8EEF5" font-family="monospace" font-size="13">LINUX</text>
+  <text x="448" y="272" fill="#8B9BB4" font-family="monospace" font-size="11">.deb · AppImage</text>
+  <text x="40" y="36" fill="#8B9BB4" font-family="monospace" font-size="11" letter-spacing="2">GITHUB RELEASES · CROSS-PLATFORM</text>
+</svg>

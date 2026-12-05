@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#0B0F14"/>
+  <g stroke="#4A5A70" stroke-width="1" opacity="0.3">
+    <path d="M40 40h560M40 360h560M40 40v320M600 40v320"/>
+  </g>
+  <!-- Desktop canvas -->
+  <rect x="48" y="56" width="360" height="288" rx="4" stroke="#3DDCFF" stroke-width="1.5" fill="#0F1820"/>
+  <rect x="48" y="56" width="360" height="28" fill="#1A2330"/>
+  <text x="64" y="75" fill="#8B9BB4" font-family="monospace" font-size="11">DRAWING · WRITE</text>
+  <path d="M88 280 L140 140 L220 200 L300 120 L360 220" stroke="#E8EEF5" stroke-width="1.5" fill="none"/>
+  <rect x="132" y="132" width="12" height="12" fill="#0B0F14" stroke="#3DDCFF" stroke-width="1.5"/>
+  <rect x="212" y="192" width="12" height="12" fill="#0B0F14" stroke="#3DDCFF" stroke-width="1.5"/>
+  <rect x="292" y="112" width="12" height="12" fill="#0B0F14" stroke="#E8A54B" stroke-width="1.5"/>
+  <circle cx="200" cy="210" r="28" stroke="#8B9BB4" stroke-width="1.5" fill="none"/>
+  <!-- Tools column -->
+  <rect x="440" y="56" width="152" height="288" rx="4" stroke="#2A3444" stroke-width="1.5" fill="#121821"/>
+  <text x="460" y="84" fill="#3DDCFF" font-family="monospace" font-size="12">WORKFLOW</text>
+  <rect x="460" y="108" width="112" height="36" rx="3" stroke="#E8EEF5" stroke-width="1" fill="#0F1820"/>
+  <text x="484" y="131" fill="#E8EEF5" font-family="monospace" font-size="12">VIEW</text>
+  <rect x="460" y="156" width="112" height="36" rx="3" stroke="#3DDCFF" stroke-width="1" fill="#0F1820"/>
+  <text x="476" y="179" fill="#3DDCFF" font-family="monospace" font-size="12">MEASURE</text>
+  <rect x="460" y="204" width="112" height="36" rx="3" stroke="#E8A54B" stroke-width="1" fill="#24180C"/>
+  <text x="468" y="227" fill="#E8A54B" font-family="monospace" font-size="12">ANNOTATE</text>
+  <rect x="460" y="252" width="112" height="36" rx="3" stroke="#8B9BB4" stroke-width="1" fill="#0F1820"/>
+  <text x="484" y="275" fill="#8B9BB4" font-family="monospace" font-size="12">EDIT</text>
+  <text x="40" y="36" fill="#8B9BB4" font-family="monospace" font-size="11" letter-spacing="2">2D CAD · DWG / DXF</text>
+</svg>
