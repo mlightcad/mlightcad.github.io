@@ -21,62 +21,62 @@ importers:
         specifier: ^5.3.0
         version: 5.3.0
       '@mlightcad/cad-agent-core':
-        specifier: 1.8.3
-        version: 1.8.3(cf81e3e71c53760f59a48d7a07141bce)
+        specifier: 1.8.4
+        version: 1.8.4(258aa468ddce0034e5ff5ee191386504)
       '@mlightcad/cad-agent-plugin':
-        specifier: 1.8.3
-        version: 1.8.3(e51f67b3df9dae013cf5db97630d2538)
+        specifier: 1.8.4
+        version: 1.8.4(72188e3120f47d643ca9ebaddc97e054)
       '@mlightcad/cad-editor':
-        specifier: 1.8.3
-        version: 1.8.3(fe3959a6873c30cec3cd1fe284f61ee4)
+        specifier: 1.8.4
+        version: 1.8.4(168dc8333869f0fcb851cfd56ba290b3)
       '@mlightcad/cad-html-core':
-        specifier: 1.8.3
-        version: 1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(three@0.186.1)
+        specifier: 1.8.4
+        version: 1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(three@0.186.1)
       '@mlightcad/cad-html-plugin':
-        specifier: 1.8.3
-        version: 1.8.3(@mlightcad/cad-html-core@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(three@0.186.1))(@mlightcad/cad-simple-viewer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1))(@mlightcad/data-model@1.16.16)(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(three@0.186.1)
+        specifier: 1.8.4
+        version: 1.8.4(@mlightcad/cad-html-core@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(three@0.186.1))(@mlightcad/cad-simple-viewer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1))(@mlightcad/data-model@1.16.17)(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(three@0.186.1)
       '@mlightcad/cad-llm-plugin':
-        specifier: 1.8.3
-        version: 1.8.3(@mlightcad/cad-simple-viewer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1))(zod@3.25.76)
+        specifier: 1.8.4
+        version: 1.8.4(@mlightcad/cad-simple-viewer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1))(zod@3.25.76)
       '@mlightcad/cad-paddleocr-plugin':
-        specifier: 1.8.3
-        version: 1.8.3(@mlightcad/cad-simple-viewer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1))
+        specifier: 1.8.4
+        version: 1.8.4(@mlightcad/cad-simple-viewer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1))
       '@mlightcad/cad-pdf-core':
-        specifier: 1.8.3
-        version: 1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/pdf-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7))(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))
+        specifier: 1.8.4
+        version: 1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/pdf-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8))(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))
       '@mlightcad/cad-pdf-plugin':
-        specifier: 1.8.3
-        version: 1.8.3(d9d40c98f229b522096967b542534a26)
+        specifier: 1.8.4
+        version: 1.8.4(c0bb5dcd5d4d4f29b53f1b9ce2ebef87)
       '@mlightcad/cad-script-core':
-        specifier: 1.8.3
-        version: 1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/pdf-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7))(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))
+        specifier: 1.8.4
+        version: 1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/pdf-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8))(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))
       '@mlightcad/cad-simple-viewer':
-        specifier: 1.8.3
-        version: 1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1)
+        specifier: 1.8.4
+        version: 1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1)
       '@mlightcad/cad-svg-converter':
-        specifier: 1.8.3
-        version: 1.8.3(@mlightcad/data-model@1.16.16)
+        specifier: 1.8.4
+        version: 1.8.4(@mlightcad/data-model@1.16.17)
       '@mlightcad/cad-svg-plugin':
-        specifier: 1.8.3
-        version: 1.8.3(@mlightcad/cad-simple-viewer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1))(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))
+        specifier: 1.8.4
+        version: 1.8.4(@mlightcad/cad-simple-viewer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1))(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))
       '@mlightcad/data-model':
-        specifier: 1.16.16
-        version: 1.16.16
+        specifier: 1.16.17
+        version: 1.16.17
       '@mlightcad/dwg-converter':
-        specifier: https://npm.pkg.github.com/download/@mlightcad/dwg-converter/1.16.16/882082bc2806d69cdb3700c268f4b4efc9a6c306
-        version: https://npm.pkg.github.com/download/@mlightcad/dwg-converter/1.16.16/882082bc2806d69cdb3700c268f4b4efc9a6c306(@mlightcad/data-model@1.16.16)
+        specifier: https://npm.pkg.github.com/download/@mlightcad/dwg-converter/1.16.17/872c21bd466eb2d40b5ca855dfc4cebe978d353a
+        version: https://npm.pkg.github.com/download/@mlightcad/dwg-converter/1.16.17/872c21bd466eb2d40b5ca855dfc4cebe978d353a(@mlightcad/data-model@1.16.17)
       '@mlightcad/mtext-parser':
-        specifier: 1.5.7
-        version: 1.5.7
+        specifier: 1.5.8
+        version: 1.5.8
       '@mlightcad/mtext-renderer':
-        specifier: 0.13.13
-        version: 0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1)
+        specifier: 0.13.14
+        version: 0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1)
       '@mlightcad/pdf-renderer':
-        specifier: 1.8.3
-        version: 1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)
+        specifier: 1.8.4
+        version: 1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)
       '@mlightcad/three-renderer':
-        specifier: 1.8.3
-        version: 1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1)
+        specifier: 1.8.4
+        version: 1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1)
       '@paddle/paddle-js':
         specifier: ^1.6.4
         version: 1.6.5
@@ -393,48 +393,48 @@ packages:
     resolution: {integrity: sha512-Z7C/xXCiGWsg0KuKsHTKJxbWhpI3Vs5GwLfOean7MGyVFGqdRgBbAjOCh6u4bbjPc/8MJ2pZmK/0DLdCbivLDA==}
     engines: {node: '>=8'}
 
-  '@mlightcad/cad-agent-core@1.8.3':
-    resolution: {integrity: sha512-iveiAnamDf8HK+YL/R+iL4XFZOEoMxcnVcH8RA5TCu7CEiQ8/8fzY1GzynYj3wrUwINNpkjPM/VZGXJxabftrQ==}
+  '@mlightcad/cad-agent-core@1.8.4':
+    resolution: {integrity: sha512-ZSibS24gtKQGTD1QsAXhZJjLB/sE8xr4TcmtK2kOUCgbBVPGzo/wNy/tMOPcJLV90kEtI9YMyNuAV0E15sd+Ig==}
     peerDependencies:
-      '@mlightcad/cad-html-plugin': ^1.8.3
-      '@mlightcad/cad-pdf-core': ^1.8.3
-      '@mlightcad/cad-script-core': ^1.8.3
-      '@mlightcad/cad-simple-viewer': ^1.8.3
-      '@mlightcad/data-model': 1.16.16
-      '@mlightcad/mtext-parser': 1.5.7
-      '@mlightcad/pdf-renderer': ^1.8.3
-      '@mlightcad/three-renderer': ^1.8.3
+      '@mlightcad/cad-html-plugin': ^1.8.4
+      '@mlightcad/cad-pdf-core': ^1.8.4
+      '@mlightcad/cad-script-core': ^1.8.4
+      '@mlightcad/cad-simple-viewer': ^1.8.4
+      '@mlightcad/data-model': 1.16.17
+      '@mlightcad/mtext-parser': 1.5.8
+      '@mlightcad/pdf-renderer': ^1.8.4
+      '@mlightcad/three-renderer': ^1.8.4
 
-  '@mlightcad/cad-agent-plugin@1.8.3':
-    resolution: {integrity: sha512-ulPqVb/QUiK6NMwrZvdjU6OPJzEBq+OrumIIDkVjB8FJKPxyKxnCTCCABQZPFUjEiPRr3CUlLe18xxErdnyrkw==}
+  '@mlightcad/cad-agent-plugin@1.8.4':
+    resolution: {integrity: sha512-AdcS4SOFopoij3MqMXjJdEHl5/3q2CPKoB5kv6Gq7Ju9oHZ67gjonX7GEqIv0yM0kM8jk8pkdCb+K3vN1x9qGw==}
     peerDependencies:
-      '@mlightcad/cad-agent-core': ^1.8.3
-      '@mlightcad/cad-llm-plugin': ^1.8.3
-      '@mlightcad/cad-script-core': ^1.8.3
-      '@mlightcad/cad-simple-viewer': ^1.8.3
-      '@mlightcad/data-model': 1.16.16
+      '@mlightcad/cad-agent-core': ^1.8.4
+      '@mlightcad/cad-llm-plugin': ^1.8.4
+      '@mlightcad/cad-script-core': ^1.8.4
+      '@mlightcad/cad-simple-viewer': ^1.8.4
+      '@mlightcad/data-model': 1.16.17
       vue: ^3.4.21
 
-  '@mlightcad/cad-editor@1.8.3':
-    resolution: {integrity: sha512-tbrztV/UIbKlFvObI5jmUWQZ/wHV9ovwq9RfdKwxmuz0xM+avVkIqkqOe/0GUhaaQmaIP9tNRwzKZBD78ukv4g==}
+  '@mlightcad/cad-editor@1.8.4':
+    resolution: {integrity: sha512-JgmvDZaohWwsUTXBJpBdd5jEzZPptQMWezXK6Aoqcn9grrKDIYOOpY1+1rYjDwevKOtk1Fn6Pc8Zvp3jYmM2uA==}
     peerDependencies:
-      '@mlightcad/cad-agent-core': ^1.8.3
-      '@mlightcad/cad-agent-plugin': ^1.8.3
-      '@mlightcad/cad-google-drive-plugin': ^1.8.3
-      '@mlightcad/cad-html-plugin': ^1.8.3
-      '@mlightcad/cad-llm-plugin': ^1.8.3
-      '@mlightcad/cad-onedrive-plugin': ^1.8.3
-      '@mlightcad/cad-paddleocr-plugin': ^1.8.3
-      '@mlightcad/cad-pdf-core': ^1.8.3
-      '@mlightcad/cad-pdf-plugin': ^1.8.3
-      '@mlightcad/cad-script-core': ^1.8.3
-      '@mlightcad/cad-script-plugin': ^1.8.3
-      '@mlightcad/cad-simple-viewer': ^1.8.3
-      '@mlightcad/cad-svg-converter': ^1.8.3
-      '@mlightcad/cad-svg-plugin': ^1.8.3
-      '@mlightcad/data-model': 1.16.16
-      '@mlightcad/pdf-renderer': ^1.8.3
-      '@mlightcad/three-renderer': ^1.8.3
+      '@mlightcad/cad-agent-core': ^1.8.4
+      '@mlightcad/cad-agent-plugin': ^1.8.4
+      '@mlightcad/cad-google-drive-plugin': ^1.8.4
+      '@mlightcad/cad-html-plugin': ^1.8.4
+      '@mlightcad/cad-llm-plugin': ^1.8.4
+      '@mlightcad/cad-onedrive-plugin': ^1.8.4
+      '@mlightcad/cad-paddleocr-plugin': ^1.8.4
+      '@mlightcad/cad-pdf-core': ^1.8.4
+      '@mlightcad/cad-pdf-plugin': ^1.8.4
+      '@mlightcad/cad-script-core': ^1.8.4
+      '@mlightcad/cad-script-plugin': ^1.8.4
+      '@mlightcad/cad-simple-viewer': ^1.8.4
+      '@mlightcad/cad-svg-converter': ^1.8.4
+      '@mlightcad/cad-svg-plugin': ^1.8.4
+      '@mlightcad/data-model': 1.16.17
+      '@mlightcad/pdf-renderer': ^1.8.4
+      '@mlightcad/three-renderer': ^1.8.4
       '@vueuse/core': ^11.1.0
       element-plus: ^2.13.4
       lodash-es: 4.17.21
@@ -469,132 +469,132 @@ packages:
       '@mlightcad/pdf-renderer':
         optional: true
 
-  '@mlightcad/cad-html-core@1.8.3':
-    resolution: {integrity: sha512-Q2Uz7TYlPGie+07J4PGF3lorrwLN1n8ANg6Bjsm7NyObASapTZKefFitklqECMOuhlCJ/rD/ZHFNgPEz25gioQ==}
+  '@mlightcad/cad-html-core@1.8.4':
+    resolution: {integrity: sha512-8SZdGmuVgxuKynrat97mX/YNPDRkT1nWG7JY7dPbdAsr1gKaxRPJLW5BvmUJjiKCcZ3T19IUzutXw3L9RexmuA==}
     peerDependencies:
-      '@mlightcad/data-model': 1.16.16
-      '@mlightcad/three-renderer': ^1.8.3
+      '@mlightcad/data-model': 1.16.17
+      '@mlightcad/three-renderer': ^1.8.4
       three: ^0.186.1
 
-  '@mlightcad/cad-html-plugin@1.8.3':
-    resolution: {integrity: sha512-F7hDnjbpF+L3KdG5IBkN9L/sSOv58XD5+WPtTTDyi0EAryQtIPO8qcqDNImnhe4cDFB42X6rfCxLBhOtAADOiQ==}
+  '@mlightcad/cad-html-plugin@1.8.4':
+    resolution: {integrity: sha512-XWSVi4FL343JFHqbl35E10H8ubLBm2cFNPX6KxremRVGRS+NTsU83vkxmeU0GKtdH6LM3q5bWzsXjrEVUz3peQ==}
     peerDependencies:
-      '@mlightcad/cad-html-core': ^1.8.3
-      '@mlightcad/cad-simple-viewer': ^1.8.3
-      '@mlightcad/data-model': 1.16.16
-      '@mlightcad/three-renderer': ^1.8.3
+      '@mlightcad/cad-html-core': ^1.8.4
+      '@mlightcad/cad-simple-viewer': ^1.8.4
+      '@mlightcad/data-model': 1.16.17
+      '@mlightcad/three-renderer': ^1.8.4
       three: ^0.186.1
 
-  '@mlightcad/cad-llm-plugin@1.8.3':
-    resolution: {integrity: sha512-ssMux/xl1Zl2xNsRWON6yloMfoeTiEQ4wk6NKAedQQ/SHbR2K7beGD8fe9vsOG9obiXL+1SGO6wgEfWxCjNJtg==}
+  '@mlightcad/cad-llm-plugin@1.8.4':
+    resolution: {integrity: sha512-+p1uSD+JhFQCcHNdhbDYRdYLKDi0OB1i3W2WU55GfoplRnN+UpPhzxS0zlG5qTAUjWa56NkQLM3kzqoA1TrsSw==}
     peerDependencies:
-      '@mlightcad/cad-simple-viewer': ^1.8.3
+      '@mlightcad/cad-simple-viewer': ^1.8.4
 
-  '@mlightcad/cad-paddleocr-plugin@1.8.3':
-    resolution: {integrity: sha512-qGfzgQqf60VJy72heiYpycM6gkL3LfdImGk95OyDhip9enImak6ymJaMTBM4q729vY9i9WSlB7fVTEz76R3Xyw==}
+  '@mlightcad/cad-paddleocr-plugin@1.8.4':
+    resolution: {integrity: sha512-wFejqZ6yvBaZjQkwPkuLWXEob+YOkXB8BWPmg3wdM4PfrG3DK3VdzDeqHU1sDYi6ijaeVZUxvcSJ62Vb6uZmxA==}
     peerDependencies:
-      '@mlightcad/cad-simple-viewer': ^1.8.3
+      '@mlightcad/cad-simple-viewer': ^1.8.4
 
-  '@mlightcad/cad-pdf-core@1.8.3':
-    resolution: {integrity: sha512-yfpdUL41TkKqbl0FGrHkk2ylEgsZXdEPSKXr93FaVfQ1/MN+xxsCo/cuXDL7kL/FzgaAoBPIspR1cuHsGbf1OQ==}
+  '@mlightcad/cad-pdf-core@1.8.4':
+    resolution: {integrity: sha512-PutuXwW6dUaMXaQBPiv7bTUY0qj/mIteP2SBBCrYeTsfbHUyPPqO4frj9gnZLUoOAaML6T2wHUWtz6PU+NTSLg==}
     peerDependencies:
-      '@mlightcad/data-model': 1.16.16
-      '@mlightcad/mtext-parser': 1.5.7
-      '@mlightcad/pdf-renderer': ^1.8.3
-      '@mlightcad/three-renderer': ^1.8.3
+      '@mlightcad/data-model': 1.16.17
+      '@mlightcad/mtext-parser': 1.5.8
+      '@mlightcad/pdf-renderer': ^1.8.4
+      '@mlightcad/three-renderer': ^1.8.4
 
-  '@mlightcad/cad-pdf-plugin@1.8.3':
-    resolution: {integrity: sha512-TYo5gqzuCqcuAQF1pPmwsWX/fnBVWt7FfRI/UHm+hsB2F3e1jUJ17e3ymFhDEdPGT8w8SRiLZFXzX9B5F23Q4A==}
+  '@mlightcad/cad-pdf-plugin@1.8.4':
+    resolution: {integrity: sha512-zLjWdAZv6EYD72LukFqDVBEzvnZq1IQgTi3l6c8SwGjAY8ebXQ2QHe1DwrecrtKYWgMNTGMtiU3GPp6l25an+A==}
     peerDependencies:
-      '@mlightcad/cad-pdf-core': ^1.8.3
-      '@mlightcad/cad-simple-viewer': ^1.8.3
-      '@mlightcad/data-model': 1.16.16
-      '@mlightcad/mtext-parser': 1.5.7
-      '@mlightcad/pdf-renderer': ^1.8.3
-      '@mlightcad/three-renderer': ^1.8.3
+      '@mlightcad/cad-pdf-core': ^1.8.4
+      '@mlightcad/cad-simple-viewer': ^1.8.4
+      '@mlightcad/data-model': 1.16.17
+      '@mlightcad/mtext-parser': 1.5.8
+      '@mlightcad/pdf-renderer': ^1.8.4
+      '@mlightcad/three-renderer': ^1.8.4
 
-  '@mlightcad/cad-script-core@1.8.3':
-    resolution: {integrity: sha512-/iprFoDlP+99J2y3+oIO0Oxa7+t/9c/s8ux3YguiMHzN2S+kmOnVo4y4VBDBKgN3vZ7/nNwET+I4SctDeW/RRg==}
+  '@mlightcad/cad-script-core@1.8.4':
+    resolution: {integrity: sha512-emOoDMUX0DTGU4hGnJQqo+XTOjjYUG3awh392lmaCBQj6EsJ2noY1na1DY9iE6DOUIZfP81ftTuK3gmRvrKkNQ==}
     peerDependencies:
-      '@mlightcad/data-model': 1.16.16
-      '@mlightcad/mtext-parser': 1.5.7
-      '@mlightcad/pdf-renderer': ^1.8.3
-      '@mlightcad/three-renderer': ^1.8.3
+      '@mlightcad/data-model': 1.16.17
+      '@mlightcad/mtext-parser': 1.5.8
+      '@mlightcad/pdf-renderer': ^1.8.4
+      '@mlightcad/three-renderer': ^1.8.4
 
-  '@mlightcad/cad-simple-viewer@1.8.3':
-    resolution: {integrity: sha512-gjdnYV121rUL6uKp09aVcfkBHb6mR/K/fdZSrJaHiaGNNU8pVB4bRjX/FTYgliGAqvH2RXzmEoEKVGdNNohNOg==}
+  '@mlightcad/cad-simple-viewer@1.8.4':
+    resolution: {integrity: sha512-H/osNuzedOzNFZiud7Rpphk4VhaVyBbB8uaIiaNawI2GKAGVp/OfkvJ47S3/vgGpIDQjqCNMPrz2I5pf2ZmGdw==}
     peerDependencies:
-      '@mlightcad/data-model': 1.16.16
-      '@mlightcad/mtext-parser': 1.5.7
-      '@mlightcad/mtext-renderer': 0.13.13
-      '@mlightcad/three-renderer': ^1.8.3
+      '@mlightcad/data-model': 1.16.17
+      '@mlightcad/mtext-parser': 1.5.8
+      '@mlightcad/mtext-renderer': 0.13.14
+      '@mlightcad/three-renderer': ^1.8.4
       lodash-es: 4.17.21
       three: ^0.186.1
 
-  '@mlightcad/cad-svg-converter@1.8.3':
-    resolution: {integrity: sha512-HKRvWV8FZJaK7jz8I/op7t1G6ZPzkzz88cfncFLdy8/70Hek3NlLYhFmShByAFEjzCvVLkbo69M4OmjpY6+wWQ==}
+  '@mlightcad/cad-svg-converter@1.8.4':
+    resolution: {integrity: sha512-4ul4n6PKAHfdYg2TMzyFT8QPmhENerzMi644jiJFPJKWFGPjGj7XoChTkJ4Rf7wgO9E6FXTu7YgYl2mPEwufRg==}
     peerDependencies:
-      '@mlightcad/data-model': 1.16.16
+      '@mlightcad/data-model': 1.16.17
 
-  '@mlightcad/cad-svg-plugin@1.8.3':
-    resolution: {integrity: sha512-bqLgJnnEwf+V+01dbri62NPx6iZJ7UqL/4JsTlkqFTLdz8Ay52DSV8iw6GDcSAvxHmG81KXW99/aDMeDrobwxA==}
+  '@mlightcad/cad-svg-plugin@1.8.4':
+    resolution: {integrity: sha512-thBB/R3UQOz8uPGzRAIOnk8ESOpydfNmfbf3yuW13N09ixL4gyi7PxRrCZu5UKNhmbDJvF1FhlKg7Fc1ijLSSg==}
     peerDependencies:
-      '@mlightcad/cad-simple-viewer': ^1.8.3
-      '@mlightcad/data-model': 1.16.16
-      '@mlightcad/mtext-parser': 1.5.7
-      '@mlightcad/mtext-renderer': 0.13.13
+      '@mlightcad/cad-simple-viewer': ^1.8.4
+      '@mlightcad/data-model': 1.16.17
+      '@mlightcad/mtext-parser': 1.5.8
+      '@mlightcad/mtext-renderer': 0.13.14
 
-  '@mlightcad/common@1.16.16':
-    resolution: {integrity: sha512-EJsFdSIPvy7X2bnKpSqy5L4Arvx/H8H9iF7dZH3tUcoye8lUFt3nMrMoNfu4jzlXSo+46tbuRhMnZ+x+KqoAzg==}
+  '@mlightcad/common@1.16.17':
+    resolution: {integrity: sha512-UDLy9I0+KIWxKxC2InBgwguhS4t5MQoPPjFICwyhKuFsx/jTuJXhkODvZ4/BRagJ0klG0Z7G2PHSF2Xyptc+cg==}
 
-  '@mlightcad/data-model@1.16.16':
-    resolution: {integrity: sha512-SDdDvwcu7HhXLr84xBBfewKKdJB3rrTkGvBu+1ykkmBzcd7/LqjwHxeggrRAurIq41in1fXGbMuACbwygqzpxg==}
+  '@mlightcad/data-model@1.16.17':
+    resolution: {integrity: sha512-h7jl6egidySkEKHqcAN4ktMZdIFZO9FdR7hJ8NULOgVlp4RaRfAh517/R28cH0Y13ubI9SABmdJgXWaCHiB/5g==}
 
-  '@mlightcad/dwg-converter@https://npm.pkg.github.com/download/@mlightcad/dwg-converter/1.16.16/882082bc2806d69cdb3700c268f4b4efc9a6c306':
-    resolution: {integrity: sha512-1LXJCNtUSJYxYCX4DJdmLpKxvO4XO1m/dB+nsRnDqgQ4Q6eX6a6tUfLYApqf+R0VBXYRFk8vHzEt1y0HDj7CNw==, tarball: https://npm.pkg.github.com/download/@mlightcad/dwg-converter/1.16.16/882082bc2806d69cdb3700c268f4b4efc9a6c306}
-    version: 1.16.16
+  '@mlightcad/dwg-converter@https://npm.pkg.github.com/download/@mlightcad/dwg-converter/1.16.17/872c21bd466eb2d40b5ca855dfc4cebe978d353a':
+    resolution: {integrity: sha512-t3U/y+K5NTHCcTpy2wU3uGcEkhrNniRmUajFHGciUWAtFoZ+glXcjfzaJPgqWkop+Kh6SaFLPg6oFGgjpDZQgA==, tarball: https://npm.pkg.github.com/download/@mlightcad/dwg-converter/1.16.17/872c21bd466eb2d40b5ca855dfc4cebe978d353a}
+    version: 1.16.17
     engines: {pnpm: '>=10'}
     peerDependencies:
-      '@mlightcad/data-model': 1.16.16
+      '@mlightcad/data-model': 1.16.17
 
-  '@mlightcad/emf-converter@1.16.16':
-    resolution: {integrity: sha512-OYr7aCR3eIxDZ74DPgAWSo0OXAYaVtG5wBDlBklOz7ZggnFc30IPlYfqgKZRgYW4U0Bo1IjH96pQK08ukbxUvQ==}
+  '@mlightcad/emf-converter@1.16.17':
+    resolution: {integrity: sha512-3qTBr85LQ19LFdpJAKjv/c+hecYCgZ5KPOE+4ulnD2AEUPYG5q190k4pLHCv6eYtPi/pNc4XKFjB9AprUvFZyw==}
 
-  '@mlightcad/geometry-engine@3.16.16':
-    resolution: {integrity: sha512-wLbBZ8iYa35lPcfpQzPDTBQoqxibMovE7LZgcwIuk31KUPL1txyBn+uHYwtJCQQSkrC8s/hlq86KMff0t4GZJA==}
+  '@mlightcad/geometry-engine@3.16.17':
+    resolution: {integrity: sha512-NhkcX1kx4rrC/x540heesXB5Ne+Aobi0+yXYn1E42SCXfHrHNpGYhuoREFDMiVob/ME8kqDA/gw3PPuosLz/pw==}
     peerDependencies:
-      '@mlightcad/common': ^1.16.16
+      '@mlightcad/common': ^1.16.17
 
-  '@mlightcad/graphic-interface@3.16.16':
-    resolution: {integrity: sha512-hCmq/k2UM+97MX3Mpl3CEhdeJO3bifAlYLmbT4TUEVhuQtDxX9VZs5KelhfL0jTGo1iViQLUqkfKjCr25vkfvg==}
+  '@mlightcad/graphic-interface@3.16.17':
+    resolution: {integrity: sha512-S/auLWItnde8T890uqRlx1KPxB7v6gey8EdoQUdIPMYuci006L/Q3xWnu/PTstyYPbDTqjYQxUUN5f9ZpnMzRw==}
     peerDependencies:
-      '@mlightcad/common': ^1.16.16
-      '@mlightcad/geometry-engine': ^3.16.16
+      '@mlightcad/common': ^1.16.17
+      '@mlightcad/geometry-engine': ^3.16.17
 
-  '@mlightcad/mtext-parser@1.5.7':
-    resolution: {integrity: sha512-CoXa04hITe1WA8F7bg1na5wSsbTmAbjOt9CQNHbjT48tFyR4hkqcXKX0nln3Szwxm9v7IsTK6vNFvtVd5FHjzg==}
+  '@mlightcad/mtext-parser@1.5.8':
+    resolution: {integrity: sha512-aXSSSnYm0+aUGlEkYsKGWpmddd/I5zlT+fbTGWubGkXkUT6P5qbE080FGcRlGUHPdD+9zJS0UF1lE0UBL4Kg6g==}
 
-  '@mlightcad/mtext-renderer@0.13.13':
-    resolution: {integrity: sha512-baZb3+66/RXcfPl/lzxht6Tr/G3RUU8FLykloANT3+AUUgZdVbkkh7NfXadZRWc0p5EkfMZCLzTQ5kWvcXJirg==}
+  '@mlightcad/mtext-renderer@0.13.14':
+    resolution: {integrity: sha512-EO0KIhIgyv0PMYbg5C0057/llVf757n7fyB7e7R7ocvewt9k4Tl1BFHDNOUl7lfd5ODgGrehCTnj2U48688mXQ==}
     peerDependencies:
       '@mlightcad/mtext-parser': ^1.5.8
       three: '>=0.185.1'
 
-  '@mlightcad/pdf-renderer@1.8.3':
-    resolution: {integrity: sha512-ejwaSbTmDmPTVlzv7AEJEZYUUvXVRTNIpnr1BrwE3k9geq3lhQ8lA0TZtF2DtDr7JMX+DT/AkEgHLavmPSR2NA==}
+  '@mlightcad/pdf-renderer@1.8.4':
+    resolution: {integrity: sha512-Rxo5l2WVJ8vmMpQdxAgj9MQjxJLL4E33Ph1xTNahpYrN5m8RclTc9yeVaB1od1gr2GovT9UV9IgBh0002MClBQ==}
     peerDependencies:
-      '@mlightcad/data-model': 1.16.16
-      '@mlightcad/mtext-parser': 1.5.7
+      '@mlightcad/data-model': 1.16.17
+      '@mlightcad/mtext-parser': 1.5.8
 
   '@mlightcad/shx-parser@1.4.6':
     resolution: {integrity: sha512-zwLVdRAUIH+Ud4/r695XhdRYLoPKhek0wXp/Cc+sDotXAHtDQFb5JcDqrmREtAW8viNPPgP6Y/LB00VjxR77AQ==}
 
-  '@mlightcad/three-renderer@1.8.3':
-    resolution: {integrity: sha512-TXPOQGfuJK/XJXaw1SIrDxUS+bnoRCeyzDAnyu0Ac/vqp7g67xpIx5cpfiYKGyPZEnETl6KxK4e+nMgOJm8l1w==}
+  '@mlightcad/three-renderer@1.8.4':
+    resolution: {integrity: sha512-CU9Z4RNGk0i90H8irKlicOwncTxarDXImSXIzHePs7etYA20ExAg7/d1RgmlvLI89Oae8McO/56DlGG4vMy4zw==}
     peerDependencies:
-      '@mlightcad/data-model': 1.16.16
-      '@mlightcad/mtext-parser': 1.5.7
-      '@mlightcad/mtext-renderer': 0.13.13
+      '@mlightcad/data-model': 1.16.17
+      '@mlightcad/mtext-parser': 1.5.8
+      '@mlightcad/mtext-renderer': 0.13.14
       '@velipso/polybool': ^1.1.1
       three: ^0.186.1
 
@@ -1476,37 +1476,37 @@ snapshots:
 
   '@lukeed/csprng@1.1.0': {}
 
-  '@mlightcad/cad-agent-core@1.8.3(cf81e3e71c53760f59a48d7a07141bce)':
+  '@mlightcad/cad-agent-core@1.8.4(258aa468ddce0034e5ff5ee191386504)':
     dependencies:
-      '@mlightcad/cad-html-plugin': 1.8.3(@mlightcad/cad-html-core@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(three@0.186.1))(@mlightcad/cad-simple-viewer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1))(@mlightcad/data-model@1.16.16)(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(three@0.186.1)
-      '@mlightcad/cad-pdf-core': 1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/pdf-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7))(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))
-      '@mlightcad/cad-script-core': 1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/pdf-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7))(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))
-      '@mlightcad/cad-simple-viewer': 1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1)
-      '@mlightcad/data-model': 1.16.16
-      '@mlightcad/mtext-parser': 1.5.7
-      '@mlightcad/pdf-renderer': 1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)
-      '@mlightcad/three-renderer': 1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1)
+      '@mlightcad/cad-html-plugin': 1.8.4(@mlightcad/cad-html-core@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(three@0.186.1))(@mlightcad/cad-simple-viewer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1))(@mlightcad/data-model@1.16.17)(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(three@0.186.1)
+      '@mlightcad/cad-pdf-core': 1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/pdf-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8))(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))
+      '@mlightcad/cad-script-core': 1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/pdf-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8))(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))
+      '@mlightcad/cad-simple-viewer': 1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1)
+      '@mlightcad/data-model': 1.16.17
+      '@mlightcad/mtext-parser': 1.5.8
+      '@mlightcad/pdf-renderer': 1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)
+      '@mlightcad/three-renderer': 1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1)
 
-  '@mlightcad/cad-agent-plugin@1.8.3(e51f67b3df9dae013cf5db97630d2538)':
+  '@mlightcad/cad-agent-plugin@1.8.4(72188e3120f47d643ca9ebaddc97e054)':
     dependencies:
       '@ai-sdk/vue': 2.0.281(vue@3.5.44(typescript@5.9.3))(zod@3.25.76)
-      '@mlightcad/cad-agent-core': 1.8.3(cf81e3e71c53760f59a48d7a07141bce)
-      '@mlightcad/cad-llm-plugin': 1.8.3(@mlightcad/cad-simple-viewer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1))(zod@3.25.76)
-      '@mlightcad/cad-script-core': 1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/pdf-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7))(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))
-      '@mlightcad/cad-simple-viewer': 1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1)
-      '@mlightcad/data-model': 1.16.16
+      '@mlightcad/cad-agent-core': 1.8.4(258aa468ddce0034e5ff5ee191386504)
+      '@mlightcad/cad-llm-plugin': 1.8.4(@mlightcad/cad-simple-viewer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1))(zod@3.25.76)
+      '@mlightcad/cad-script-core': 1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/pdf-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8))(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))
+      '@mlightcad/cad-simple-viewer': 1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1)
+      '@mlightcad/data-model': 1.16.17
       ai: 5.0.281(zod@3.25.76)
       vue: 3.5.44(typescript@5.9.3)
       zod: 3.25.76
     transitivePeerDependencies:
       - '@vue/test-utils'
 
-  '@mlightcad/cad-editor@1.8.3(fe3959a6873c30cec3cd1fe284f61ee4)':
+  '@mlightcad/cad-editor@1.8.4(168dc8333869f0fcb851cfd56ba290b3)':
     dependencies:
-      '@mlightcad/cad-simple-viewer': 1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1)
-      '@mlightcad/cad-svg-converter': 1.8.3(@mlightcad/data-model@1.16.16)
-      '@mlightcad/data-model': 1.16.16
-      '@mlightcad/three-renderer': 1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1)
+      '@mlightcad/cad-simple-viewer': 1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1)
+      '@mlightcad/cad-svg-converter': 1.8.4(@mlightcad/data-model@1.16.17)
+      '@mlightcad/data-model': 1.16.17
+      '@mlightcad/three-renderer': 1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1)
       '@vueuse/core': 11.3.0(vue@3.5.44(typescript@5.9.3))
       element-plus: 2.14.7(vue@3.5.44(typescript@5.9.3))
       lodash-es: 4.17.21
@@ -1514,147 +1514,147 @@ snapshots:
       vue: 3.5.44(typescript@5.9.3)
       vue-i18n: 11.4.16(vue@3.5.44(typescript@5.9.3))
     optionalDependencies:
-      '@mlightcad/cad-agent-core': 1.8.3(cf81e3e71c53760f59a48d7a07141bce)
-      '@mlightcad/cad-agent-plugin': 1.8.3(e51f67b3df9dae013cf5db97630d2538)
-      '@mlightcad/cad-html-plugin': 1.8.3(@mlightcad/cad-html-core@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(three@0.186.1))(@mlightcad/cad-simple-viewer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1))(@mlightcad/data-model@1.16.16)(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(three@0.186.1)
-      '@mlightcad/cad-llm-plugin': 1.8.3(@mlightcad/cad-simple-viewer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1))(zod@3.25.76)
-      '@mlightcad/cad-paddleocr-plugin': 1.8.3(@mlightcad/cad-simple-viewer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1))
-      '@mlightcad/cad-pdf-core': 1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/pdf-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7))(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))
-      '@mlightcad/cad-pdf-plugin': 1.8.3(d9d40c98f229b522096967b542534a26)
-      '@mlightcad/cad-script-core': 1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/pdf-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7))(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))
-      '@mlightcad/cad-svg-plugin': 1.8.3(@mlightcad/cad-simple-viewer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1))(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))
-      '@mlightcad/pdf-renderer': 1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)
+      '@mlightcad/cad-agent-core': 1.8.4(258aa468ddce0034e5ff5ee191386504)
+      '@mlightcad/cad-agent-plugin': 1.8.4(72188e3120f47d643ca9ebaddc97e054)
+      '@mlightcad/cad-html-plugin': 1.8.4(@mlightcad/cad-html-core@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(three@0.186.1))(@mlightcad/cad-simple-viewer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1))(@mlightcad/data-model@1.16.17)(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(three@0.186.1)
+      '@mlightcad/cad-llm-plugin': 1.8.4(@mlightcad/cad-simple-viewer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1))(zod@3.25.76)
+      '@mlightcad/cad-paddleocr-plugin': 1.8.4(@mlightcad/cad-simple-viewer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1))
+      '@mlightcad/cad-pdf-core': 1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/pdf-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8))(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))
+      '@mlightcad/cad-pdf-plugin': 1.8.4(c0bb5dcd5d4d4f29b53f1b9ce2ebef87)
+      '@mlightcad/cad-script-core': 1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/pdf-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8))(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))
+      '@mlightcad/cad-svg-plugin': 1.8.4(@mlightcad/cad-simple-viewer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1))(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))
+      '@mlightcad/pdf-renderer': 1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)
 
-  '@mlightcad/cad-html-core@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(three@0.186.1)':
+  '@mlightcad/cad-html-core@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(three@0.186.1)':
     dependencies:
-      '@mlightcad/data-model': 1.16.16
-      '@mlightcad/three-renderer': 1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1)
+      '@mlightcad/data-model': 1.16.17
+      '@mlightcad/three-renderer': 1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1)
       fflate: 0.8.3
       three: 0.186.1
 
-  '@mlightcad/cad-html-plugin@1.8.3(@mlightcad/cad-html-core@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(three@0.186.1))(@mlightcad/cad-simple-viewer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1))(@mlightcad/data-model@1.16.16)(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(three@0.186.1)':
+  '@mlightcad/cad-html-plugin@1.8.4(@mlightcad/cad-html-core@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(three@0.186.1))(@mlightcad/cad-simple-viewer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1))(@mlightcad/data-model@1.16.17)(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(three@0.186.1)':
     dependencies:
-      '@mlightcad/cad-html-core': 1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(three@0.186.1)
-      '@mlightcad/cad-simple-viewer': 1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1)
-      '@mlightcad/data-model': 1.16.16
-      '@mlightcad/three-renderer': 1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1)
+      '@mlightcad/cad-html-core': 1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(three@0.186.1)
+      '@mlightcad/cad-simple-viewer': 1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1)
+      '@mlightcad/data-model': 1.16.17
+      '@mlightcad/three-renderer': 1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1)
       three: 0.186.1
 
-  '@mlightcad/cad-llm-plugin@1.8.3(@mlightcad/cad-simple-viewer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1))(zod@3.25.76)':
+  '@mlightcad/cad-llm-plugin@1.8.4(@mlightcad/cad-simple-viewer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1))(zod@3.25.76)':
     dependencies:
       '@ai-sdk/anthropic': 2.0.110(zod@3.25.76)
       '@ai-sdk/openai': 2.0.136(zod@3.25.76)
-      '@mlightcad/cad-simple-viewer': 1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1)
+      '@mlightcad/cad-simple-viewer': 1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1)
       ai: 5.0.281(zod@3.25.76)
     transitivePeerDependencies:
       - zod
 
-  '@mlightcad/cad-paddleocr-plugin@1.8.3(@mlightcad/cad-simple-viewer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1))':
+  '@mlightcad/cad-paddleocr-plugin@1.8.4(@mlightcad/cad-simple-viewer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1))':
     dependencies:
-      '@mlightcad/cad-simple-viewer': 1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1)
+      '@mlightcad/cad-simple-viewer': 1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1)
       '@paddleocr/paddleocr-js': 0.4.2
       onnxruntime-web: 1.31.1
 
-  '@mlightcad/cad-pdf-core@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/pdf-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7))(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))':
+  '@mlightcad/cad-pdf-core@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/pdf-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8))(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))':
     dependencies:
-      '@mlightcad/data-model': 1.16.16
-      '@mlightcad/mtext-parser': 1.5.7
-      '@mlightcad/pdf-renderer': 1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)
-      '@mlightcad/three-renderer': 1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1)
+      '@mlightcad/data-model': 1.16.17
+      '@mlightcad/mtext-parser': 1.5.8
+      '@mlightcad/pdf-renderer': 1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)
+      '@mlightcad/three-renderer': 1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1)
 
-  '@mlightcad/cad-pdf-plugin@1.8.3(d9d40c98f229b522096967b542534a26)':
+  '@mlightcad/cad-pdf-plugin@1.8.4(c0bb5dcd5d4d4f29b53f1b9ce2ebef87)':
     dependencies:
-      '@mlightcad/cad-pdf-core': 1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/pdf-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7))(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))
-      '@mlightcad/cad-simple-viewer': 1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1)
-      '@mlightcad/data-model': 1.16.16
-      '@mlightcad/mtext-parser': 1.5.7
-      '@mlightcad/pdf-renderer': 1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)
-      '@mlightcad/three-renderer': 1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1)
+      '@mlightcad/cad-pdf-core': 1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/pdf-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8))(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))
+      '@mlightcad/cad-simple-viewer': 1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1)
+      '@mlightcad/data-model': 1.16.17
+      '@mlightcad/mtext-parser': 1.5.8
+      '@mlightcad/pdf-renderer': 1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)
+      '@mlightcad/three-renderer': 1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1)
 
-  '@mlightcad/cad-script-core@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/pdf-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7))(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))':
+  '@mlightcad/cad-script-core@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/pdf-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8))(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))':
     dependencies:
-      '@mlightcad/cad-pdf-core': 1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/pdf-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7))(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))
-      '@mlightcad/data-model': 1.16.16
-      '@mlightcad/mtext-parser': 1.5.7
-      '@mlightcad/pdf-renderer': 1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)
-      '@mlightcad/three-renderer': 1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1)
+      '@mlightcad/cad-pdf-core': 1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/pdf-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8))(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))
+      '@mlightcad/data-model': 1.16.17
+      '@mlightcad/mtext-parser': 1.5.8
+      '@mlightcad/pdf-renderer': 1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)
+      '@mlightcad/three-renderer': 1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1)
       acorn: 8.19.0
       zod: 3.25.76
 
-  '@mlightcad/cad-simple-viewer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1)':
+  '@mlightcad/cad-simple-viewer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1)':
     dependencies:
-      '@mlightcad/data-model': 1.16.16
-      '@mlightcad/mtext-parser': 1.5.7
-      '@mlightcad/mtext-renderer': 0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1)
-      '@mlightcad/three-renderer': 1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1)
+      '@mlightcad/data-model': 1.16.17
+      '@mlightcad/mtext-parser': 1.5.8
+      '@mlightcad/mtext-renderer': 0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1)
+      '@mlightcad/three-renderer': 1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1)
       lodash-es: 4.17.21
       three: 0.186.1
 
-  '@mlightcad/cad-svg-converter@1.8.3(@mlightcad/data-model@1.16.16)':
+  '@mlightcad/cad-svg-converter@1.8.4(@mlightcad/data-model@1.16.17)':
     dependencies:
-      '@mlightcad/data-model': 1.16.16
+      '@mlightcad/data-model': 1.16.17
       svg-parser: 2.1.0
 
-  '@mlightcad/cad-svg-plugin@1.8.3(@mlightcad/cad-simple-viewer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1))(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))':
+  '@mlightcad/cad-svg-plugin@1.8.4(@mlightcad/cad-simple-viewer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1))(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))':
     dependencies:
-      '@mlightcad/cad-simple-viewer': 1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1)
-      '@mlightcad/data-model': 1.16.16
-      '@mlightcad/mtext-parser': 1.5.7
-      '@mlightcad/mtext-renderer': 0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1)
+      '@mlightcad/cad-simple-viewer': 1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1))(lodash-es@4.17.21)(three@0.186.1)
+      '@mlightcad/data-model': 1.16.17
+      '@mlightcad/mtext-parser': 1.5.8
+      '@mlightcad/mtext-renderer': 0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1)
 
-  '@mlightcad/common@1.16.16':
+  '@mlightcad/common@1.16.17':
     dependencies:
       loglevel: 1.9.2
 
-  '@mlightcad/data-model@1.16.16':
+  '@mlightcad/data-model@1.16.17':
     dependencies:
-      '@mlightcad/common': 1.16.16
-      '@mlightcad/emf-converter': 1.16.16
-      '@mlightcad/geometry-engine': 3.16.16(@mlightcad/common@1.16.16)
-      '@mlightcad/graphic-interface': 3.16.16(@mlightcad/common@1.16.16)(@mlightcad/geometry-engine@3.16.16(@mlightcad/common@1.16.16))
+      '@mlightcad/common': 1.16.17
+      '@mlightcad/emf-converter': 1.16.17
+      '@mlightcad/geometry-engine': 3.16.17(@mlightcad/common@1.16.17)
+      '@mlightcad/graphic-interface': 3.16.17(@mlightcad/common@1.16.17)(@mlightcad/geometry-engine@3.16.17(@mlightcad/common@1.16.17))
       uid: 2.0.2
 
-  '@mlightcad/dwg-converter@https://npm.pkg.github.com/download/@mlightcad/dwg-converter/1.16.16/882082bc2806d69cdb3700c268f4b4efc9a6c306(@mlightcad/data-model@1.16.16)':
+  '@mlightcad/dwg-converter@https://npm.pkg.github.com/download/@mlightcad/dwg-converter/1.16.17/872c21bd466eb2d40b5ca855dfc4cebe978d353a(@mlightcad/data-model@1.16.17)':
     dependencies:
-      '@mlightcad/data-model': 1.16.16
+      '@mlightcad/data-model': 1.16.17
 
-  '@mlightcad/emf-converter@1.16.16': {}
+  '@mlightcad/emf-converter@1.16.17': {}
 
-  '@mlightcad/geometry-engine@3.16.16(@mlightcad/common@1.16.16)':
+  '@mlightcad/geometry-engine@3.16.17(@mlightcad/common@1.16.17)':
     dependencies:
-      '@mlightcad/common': 1.16.16
+      '@mlightcad/common': 1.16.17
 
-  '@mlightcad/graphic-interface@3.16.16(@mlightcad/common@1.16.16)(@mlightcad/geometry-engine@3.16.16(@mlightcad/common@1.16.16))':
+  '@mlightcad/graphic-interface@3.16.17(@mlightcad/common@1.16.17)(@mlightcad/geometry-engine@3.16.17(@mlightcad/common@1.16.17))':
     dependencies:
-      '@mlightcad/common': 1.16.16
-      '@mlightcad/geometry-engine': 3.16.16(@mlightcad/common@1.16.16)
+      '@mlightcad/common': 1.16.17
+      '@mlightcad/geometry-engine': 3.16.17(@mlightcad/common@1.16.17)
 
-  '@mlightcad/mtext-parser@1.5.7': {}
+  '@mlightcad/mtext-parser@1.5.8': {}
 
-  '@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1)':
+  '@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1)':
     dependencies:
-      '@mlightcad/mtext-parser': 1.5.7
+      '@mlightcad/mtext-parser': 1.5.8
       '@mlightcad/shx-parser': 1.4.6
       iconv-lite: 0.7.3
       idb: 8.0.3
       opentype.js: 2.0.0
       three: 0.186.1
 
-  '@mlightcad/pdf-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)':
+  '@mlightcad/pdf-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)':
     dependencies:
-      '@mlightcad/data-model': 1.16.16
-      '@mlightcad/mtext-parser': 1.5.7
+      '@mlightcad/data-model': 1.16.17
+      '@mlightcad/mtext-parser': 1.5.8
       '@pdf-lib/fontkit': 1.1.1
       pako: 1.0.11
       pdf-lib: 1.17.1
 
   '@mlightcad/shx-parser@1.4.6': {}
 
-  '@mlightcad/three-renderer@1.8.3(@mlightcad/data-model@1.16.16)(@mlightcad/mtext-parser@1.5.7)(@mlightcad/mtext-renderer@0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1)':
+  '@mlightcad/three-renderer@1.8.4(@mlightcad/data-model@1.16.17)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1))(@velipso/polybool@1.1.1)(three@0.186.1)':
     dependencies:
-      '@mlightcad/data-model': 1.16.16
-      '@mlightcad/mtext-parser': 1.5.7
-      '@mlightcad/mtext-renderer': 0.13.13(@mlightcad/mtext-parser@1.5.7)(three@0.186.1)
+      '@mlightcad/data-model': 1.16.17
+      '@mlightcad/mtext-parser': 1.5.8
+      '@mlightcad/mtext-renderer': 0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.186.1)
       '@velipso/polybool': 1.1.1
       three: 0.186.1
 
