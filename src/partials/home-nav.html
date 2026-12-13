@@ -54,6 +54,20 @@
             </a>
           </li>
           <li>
+            <a href="/cad-flow.html">
+              <img
+                class="nav__menu-icon"
+                src="/assets/products/cad-flow.svg"
+                alt=""
+                width="28"
+                height="28"
+                loading="lazy"
+                decoding="async"
+              />
+              <span data-i18n="nav.cadFlow">CAD Flow</span>
+            </a>
+          </li>
+          <li>
             <a href="/mlightcad-studio.html">
               <img
                 class="nav__menu-icon"
@@ -79,20 +93,6 @@
                 decoding="async"
               />
               <span data-i18n="nav.cadSdk">CAD SDK</span>
-            </a>
-          </li>
-          <li>
-            <a href="/ai-cad.html">
-              <img
-                class="nav__menu-icon"
-                src="/assets/products/ai-cad.svg"
-                alt=""
-                width="28"
-                height="28"
-                loading="lazy"
-                decoding="async"
-              />
-              <span data-i18n="nav.aiCad">AI + CAD</span>
             </a>
           </li>
           <li>
@@ -164,7 +164,7 @@
             <a href="/iframe-plugin.html" data-i18n="nav.iframePlugin">iframe Plugin</a>
           </li>
           <li>
-            <a href="/ai-cad.html" data-i18n="nav.mcpAiCad">AI + CAD</a>
+            <a href="/ai-cad.html" data-i18n="nav.mcpAiCad">AI solutions</a>
           </li>
           <li>
             <a href="/tutorial.html" data-i18n="nav.tutorials">Tutorials</a>
@@ -176,8 +176,22 @@
           </li>
         </ul>
       </li>
-      <li>
-        <a href="/use-cases.html" data-i18n="nav.solutions">Solutions</a>
+      <li class="nav__dropdown" data-dropdown>
+        <button type="button" class="nav__drop-btn" aria-expanded="false" aria-haspopup="true" data-drop-toggle>
+          <span data-i18n="nav.solutions">Solutions</span>
+          <span class="nav__chev" aria-hidden="true"></span>
+        </button>
+        <ul class="nav__menu" data-drop-menu>
+          <li>
+            <a href="/use-cases.html" data-i18n="nav.industrySolutions">Industry solutions</a>
+          </li>
+          <li>
+            <a href="/mobile-solutions.html" data-i18n="nav.mobileSolutions">Mobile solutions</a>
+          </li>
+          <li>
+            <a href="/ai-cad.html" data-i18n="nav.aiSolutions">AI solutions</a>
+          </li>
+        </ul>
       </li>
       <li class="nav__dropdown" data-dropdown>
         <button type="button" class="nav__drop-btn" aria-expanded="false" aria-haspopup="true" data-drop-toggle>

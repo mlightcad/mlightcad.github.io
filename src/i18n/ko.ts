@@ -2,10 +2,12 @@ import { aiCadKo } from './aiCad'
 import { benchmarksKo } from './benchmarks'
 import { cadDiffViewerKo } from './cadDiffViewer'
 import { cadEditorKo } from './cadEditor'
+import { cadFlowKo } from './cadFlow'
 import { cadSdkKo } from './cadSdk'
 import { commercialKo } from './commercial'
 import { iframePluginKo } from './iframePlugin'
 import { mlightcadStudioKo } from './mlightcadStudio'
+import { mobileSolutionsKo } from './mobileSolutions'
 import type { ParserCopy } from './parser'
 import { tutorialKo } from './tutorial'
 import type { Dictionary } from './types'
@@ -183,19 +185,23 @@ export const ko: Dictionary = {
     product: '제품',
     cadViewer: 'CAD Viewer',
     cadEditor: 'CAD Editor',
+    cadFlow: 'CAD Flow',
     cadSdk: 'CAD SDK',
-    aiCad: 'AI + CAD',
+    aiCad: 'AI 솔루션',
     dwgEngine: 'DWG Engine',
     cadDiffViewer: 'CAD Diff Viewer',
     mlightcadStudio: 'MLightCAD Studio',
     dwgToHtml: 'DWG to HTML',
     developers: '개발자',
     iframePlugin: 'iframe 플러그인',
-    mcpAiCad: 'AI + CAD',
+    mcpAiCad: 'AI 솔루션',
     integrations: '통합',
     oneDrive: 'OneDrive',
     googleDrive: 'Google Drive',
     solutions: '솔루션',
+    industrySolutions: '산업 솔루션',
+    mobileSolutions: '모바일 솔루션',
+    aiSolutions: 'AI 솔루션',
     pricing: '가격',
     resourcesNav: '리소스',
     benchmarks: '벤치마크',
@@ -366,8 +372,8 @@ export const ko: Dictionary = {
     lead: 'UI·보내기·AI 모듈은 제품이 필요한 것만 로드 — MLightCAD Viewer를 구동하는 CAD 엔진 위에 구축.',
     imageAlt: 'UI, Agent, HTML, PDF, Script 모듈이 있는 CAD 코어',
     items: [
-      { name: 'cad-llm-plugin', role: 'CAD용 로컬/원격 LLM 도구 — AI + CAD 참고' },
-      { name: 'cad-agent-plugin', role: '자연어 CAD 에이전트 — AI + CAD 참고' },
+      { name: 'cad-llm-plugin', role: 'CAD용 로컬/원격 LLM 도구 — AI 솔루션 참고' },
+      { name: 'cad-agent-plugin', role: '자연어 CAD 에이전트 — AI 솔루션 참고' },
       { name: 'cad-html-plugin', role: '자체 완결 오프라인 HTML 내보내기' },
       { name: 'cad-pdf-plugin', role: '벡터 PDF 내보내기 및 PDF→CAD 가져오기' },
       { name: 'cad-script-plugin', role: '스크립트 API로 도면 조작 — 그 위에 지능형 기능 구축' },
@@ -381,9 +387,9 @@ export const ko: Dictionary = {
       { id: 'cad-viewer', name: 'CAD Viewer', desc: '브라우저에서 DWG/DXF 보기·검토', href: '/cad-viewer.html' },
       { id: 'cad-diff-viewer', name: 'CAD Diff Viewer', desc: '브라우저에서 개정 비교', href: '/cad-diff-viewer.html' },
       { id: 'cad-editor', name: 'CAD Editor', desc: '브라우저에서 도면 편집', href: '/cad-editor.html' },
+      { id: 'cad-flow', name: 'CAD Flow', desc: 'AI로 도면 이해·추출·생성·변환', href: '/cad-flow.html' },
       { id: 'mlightcad-studio', name: 'MLightCAD Studio', desc: '가벼운 데스크톱 DWG/DXF CAD', href: '/mlightcad-studio.html' },
       { id: 'cad-sdk', name: 'CAD SDK', desc: '제품에 DWG/DXF 임베드', href: '/cad-sdk.html' },
-      { id: 'ai-cad', name: 'AI + CAD', desc: 'AI로 도면 이해·추출·수정·검토', href: '/ai-cad.html' },
       { id: 'dwg-engine', name: 'DWG Engine', desc: '상용 프로덕션 DWG', href: '/dwg-engine.html' },
       { id: 'dwg-to-html', name: 'DWG to HTML', desc: '자가 완비 오프라인 HTML 내보내기', href: '/mlightcad/cad-simple-viewer/html-converter.html' },
     ],
@@ -423,6 +429,8 @@ export const ko: Dictionary = {
   commercial: commercialKo,
   cadSdk: cadSdkKo,
   aiCad: aiCadKo,
+  cadFlow: cadFlowKo,
   useCases: useCasesKo,
+  mobileSolutions: mobileSolutionsKo,
   benchmarks: benchmarksKo,
 }

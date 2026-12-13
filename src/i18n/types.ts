@@ -1,11 +1,13 @@
 import type { AiCadCopy } from './aiCad'
 import type { CadDiffViewerCopy } from './cadDiffViewer'
 import type { CadEditorCopy } from './cadEditor'
+import type { CadFlowCopy } from './cadFlow'
 import type { BenchmarksCopy } from './benchmarks'
 import type { CadSdkCopy } from './cadSdk'
 import type { CommercialCopy } from './commercial'
 import type { IframePluginCopy } from './iframePlugin'
 import type { MlightcadStudioCopy } from './mlightcadStudio'
+import type { MobileSolutionsCopy } from './mobileSolutions'
 import type { ParserCopy } from './parser'
 import type { TutorialCopy } from './tutorial'
 import type { UseCasesCopy } from './useCases'
@@ -82,6 +84,7 @@ export interface Dictionary {
     product: string
     cadViewer: string
     cadEditor: string
+    cadFlow: string
     cadSdk: string
     aiCad: string
     dwgEngine: string
@@ -95,6 +98,9 @@ export interface Dictionary {
     oneDrive: string
     googleDrive: string
     solutions: string
+    industrySolutions: string
+    mobileSolutions: string
+    aiSolutions: string
     pricing: string
     resourcesNav: string
     benchmarks: string
@@ -237,10 +243,14 @@ export interface Dictionary {
   commercial: CommercialCopy
   /** CAD SDK product page copy. */
   cadSdk: CadSdkCopy
-  /** AI + CAD product page copy. */
+  /** AI solutions page copy. */
   aiCad: AiCadCopy
-  /** Solutions / use-cases page copy. */
+  /** CAD Flow product page copy. */
+  cadFlow: CadFlowCopy
+  /** Industry solutions page copy. */
   useCases: UseCasesCopy
+  /** Mobile solutions page copy. */
+  mobileSolutions: MobileSolutionsCopy
   /** Qualitative benchmarks page copy. */
   benchmarks: BenchmarksCopy
 }

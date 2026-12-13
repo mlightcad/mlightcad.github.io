@@ -2,10 +2,12 @@ import { aiCadCs } from './aiCad'
 import { benchmarksCs } from './benchmarks'
 import { cadDiffViewerCs } from './cadDiffViewer'
 import { cadEditorCs } from './cadEditor'
+import { cadFlowCs } from './cadFlow'
 import { cadSdkCs } from './cadSdk'
 import { commercialCs } from './commercial'
 import { iframePluginCs } from './iframePlugin'
 import { mlightcadStudioCs } from './mlightcadStudio'
+import { mobileSolutionsCs } from './mobileSolutions'
 import type { ParserCopy } from './parser'
 import { tutorialCs } from './tutorial'
 import type { Dictionary } from './types'
@@ -183,19 +185,23 @@ export const cs: Dictionary = {
     product: 'Produkty',
     cadViewer: 'CAD Viewer',
     cadEditor: 'CAD Editor',
+    cadFlow: 'CAD Flow',
     cadSdk: 'CAD SDK',
-    aiCad: 'AI + CAD',
+    aiCad: 'AI řešení',
     dwgEngine: 'DWG Engine',
     cadDiffViewer: 'CAD Diff Viewer',
     mlightcadStudio: 'MLightCAD Studio',
     dwgToHtml: 'DWG to HTML',
     developers: 'Vývojáři',
     iframePlugin: 'iframe plugin',
-    mcpAiCad: 'AI + CAD',
+    mcpAiCad: 'AI řešení',
     integrations: 'Integrace',
     oneDrive: 'OneDrive',
     googleDrive: 'Google Drive',
     solutions: 'Řešení',
+    industrySolutions: 'Oborová řešení',
+    mobileSolutions: 'Mobilní řešení',
+    aiSolutions: 'AI řešení',
     pricing: 'Ceny',
     resourcesNav: 'Zdroje',
     benchmarks: 'Benchmarks',
@@ -366,8 +372,8 @@ export const cs: Dictionary = {
     lead: 'Moduly UI, exportu a AI načítají jen to, co produkt potřebuje — na CAD enginu MLightCAD Viewer.',
     imageAlt: 'CAD jádro s plug-in moduly UI, agent, HTML, PDF a script',
     items: [
-      { name: 'cad-llm-plugin', role: 'Lokální / vzdálené LLM nástroje pro CAD — viz AI + CAD' },
-      { name: 'cad-agent-plugin', role: 'CAD agent v přirozeném jazyce — viz AI + CAD' },
+      { name: 'cad-llm-plugin', role: 'Lokální / vzdálené LLM nástroje pro CAD — viz AI řešení' },
+      { name: 'cad-agent-plugin', role: 'CAD agent v přirozeném jazyce — viz AI řešení' },
       { name: 'cad-html-plugin', role: 'Export samostatného offline HTML' },
       { name: 'cad-pdf-plugin', role: 'Vektorový PDF export a import PDF do CAD' },
       { name: 'cad-script-plugin', role: 'Skriptovací API pro práci s výkresy — základ inteligentní automatizace' },
@@ -381,9 +387,9 @@ export const cs: Dictionary = {
       { id: 'cad-viewer', name: 'CAD Viewer', desc: 'Prohlížení a kontrola DWG/DXF v prohlížeči', href: '/cad-viewer.html' },
       { id: 'cad-diff-viewer', name: 'CAD Diff Viewer', desc: 'Porovnání revizí v prohlížeči', href: '/cad-diff-viewer.html' },
       { id: 'cad-editor', name: 'CAD Editor', desc: 'Editace výkresů přímo v prohlížeči', href: '/cad-editor.html' },
+      { id: 'cad-flow', name: 'CAD Flow', desc: 'Porozumění, extrakce, generování a převod výkresů s AI', href: '/cad-flow.html' },
       { id: 'mlightcad-studio', name: 'MLightCAD Studio', desc: 'Lehký desktopový CAD pro DWG/DXF', href: '/mlightcad-studio.html' },
       { id: 'cad-sdk', name: 'CAD SDK', desc: 'Vložení DWG/DXF do vašeho produktu', href: '/cad-sdk.html' },
-      { id: 'ai-cad', name: 'AI + CAD', desc: 'Porozumění, extrakce, úpravy a kontrola výkresů s AI', href: '/ai-cad.html' },
       { id: 'dwg-engine', name: 'DWG Engine', desc: 'Komerční produkční DWG', href: '/dwg-engine.html' },
       { id: 'dwg-to-html', name: 'DWG to HTML', desc: 'Export samostatného offline HTML', href: '/mlightcad/cad-simple-viewer/html-converter.html' },
     ],
@@ -423,6 +429,8 @@ export const cs: Dictionary = {
   commercial: commercialCs,
   cadSdk: cadSdkCs,
   aiCad: aiCadCs,
+  cadFlow: cadFlowCs,
   useCases: useCasesCs,
+  mobileSolutions: mobileSolutionsCs,
   benchmarks: benchmarksCs,
 }

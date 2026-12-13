@@ -2,10 +2,12 @@ import { aiCadRu } from './aiCad'
 import { benchmarksRu } from './benchmarks'
 import { cadDiffViewerRu } from './cadDiffViewer'
 import { cadEditorRu } from './cadEditor'
+import { cadFlowRu } from './cadFlow'
 import { cadSdkRu } from './cadSdk'
 import { commercialRu } from './commercial'
 import { iframePluginRu } from './iframePlugin'
 import { mlightcadStudioRu } from './mlightcadStudio'
+import { mobileSolutionsRu } from './mobileSolutions'
 import type { ParserCopy } from './parser'
 import { tutorialRu } from './tutorial'
 import type { Dictionary } from './types'
@@ -183,19 +185,23 @@ export const ru: Dictionary = {
     product: 'Продукты',
     cadViewer: 'CAD Viewer',
     cadEditor: 'CAD Editor',
+    cadFlow: 'CAD Flow',
     cadSdk: 'CAD SDK',
-    aiCad: 'AI + CAD',
+    aiCad: 'AI-решения',
     dwgEngine: 'DWG Engine',
     cadDiffViewer: 'CAD Diff Viewer',
     mlightcadStudio: 'MLightCAD Studio',
     dwgToHtml: 'DWG to HTML',
     developers: 'Разработчикам',
     iframePlugin: 'iframe-плагин',
-    mcpAiCad: 'AI + CAD',
+    mcpAiCad: 'AI-решения',
     integrations: 'Интеграции',
     oneDrive: 'OneDrive',
     googleDrive: 'Google Drive',
     solutions: 'Решения',
+    industrySolutions: 'Отраслевые решения',
+    mobileSolutions: 'Мобильные решения',
+    aiSolutions: 'AI-решения',
     pricing: 'Цены',
     resourcesNav: 'Ресурсы',
     benchmarks: 'Бенчмарки',
@@ -366,8 +372,8 @@ export const ru: Dictionary = {
     lead: 'Модули UI, экспорта и ИИ подгружают только нужное продукту — на CAD-движке MLightCAD Viewer.',
     imageAlt: 'CAD-ядро с plug-in модулями UI, agent, HTML, PDF и script',
     items: [
-      { name: 'cad-llm-plugin', role: 'Локальные / удалённые LLM-инструменты для CAD — см. AI + CAD' },
-      { name: 'cad-agent-plugin', role: 'CAD-агент на естественном языке — см. AI + CAD' },
+      { name: 'cad-llm-plugin', role: 'Локальные / удалённые LLM-инструменты для CAD — см. AI-решения' },
+      { name: 'cad-agent-plugin', role: 'CAD-агент на естественном языке — см. AI-решения' },
       { name: 'cad-html-plugin', role: 'Экспорт самодостаточного офлайн HTML' },
       { name: 'cad-pdf-plugin', role: 'Векторный PDF-экспорт и импорт PDF в CAD' },
       { name: 'cad-script-plugin', role: 'Scripting API для работы с чертежами — основа умной автоматизации' },
@@ -381,9 +387,9 @@ export const ru: Dictionary = {
       { id: 'cad-viewer', name: 'CAD Viewer', desc: 'Просмотр и ревью DWG/DXF в браузере', href: '/cad-viewer.html' },
       { id: 'cad-diff-viewer', name: 'CAD Diff Viewer', desc: 'Сравнение ревизий в браузере', href: '/cad-diff-viewer.html' },
       { id: 'cad-editor', name: 'CAD Editor', desc: 'Редактирование чертежей прямо в браузере', href: '/cad-editor.html' },
+      { id: 'cad-flow', name: 'CAD Flow', desc: 'Понимание, извлечение, генерация и конвертация чертежей с ИИ', href: '/cad-flow.html' },
       { id: 'mlightcad-studio', name: 'MLightCAD Studio', desc: 'Лёгкий настольный CAD для DWG/DXF', href: '/mlightcad-studio.html' },
       { id: 'cad-sdk', name: 'CAD SDK', desc: 'Встраивание DWG/DXF в ваш продукт', href: '/cad-sdk.html' },
-      { id: 'ai-cad', name: 'AI + CAD', desc: 'Понимание, извлечение, правки и проверка чертежей с ИИ', href: '/ai-cad.html' },
       { id: 'dwg-engine', name: 'DWG Engine', desc: 'Коммерческий production DWG', href: '/dwg-engine.html' },
       { id: 'dwg-to-html', name: 'DWG to HTML', desc: 'Экспорт автономного offline HTML', href: '/mlightcad/cad-simple-viewer/html-converter.html' },
     ],
@@ -423,6 +429,8 @@ export const ru: Dictionary = {
   commercial: commercialRu,
   cadSdk: cadSdkRu,
   aiCad: aiCadRu,
+  cadFlow: cadFlowRu,
   useCases: useCasesRu,
+  mobileSolutions: mobileSolutionsRu,
   benchmarks: benchmarksRu,
 }

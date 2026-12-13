@@ -2,10 +2,12 @@ import { aiCadPt } from './aiCad'
 import { benchmarksPt } from './benchmarks'
 import { cadDiffViewerPt } from './cadDiffViewer'
 import { cadEditorPt } from './cadEditor'
+import { cadFlowPt } from './cadFlow'
 import { cadSdkPt } from './cadSdk'
 import { commercialPt } from './commercial'
 import { iframePluginPt } from './iframePlugin'
 import { mlightcadStudioPt } from './mlightcadStudio'
+import { mobileSolutionsPt } from './mobileSolutions'
 import type { ParserCopy } from './parser'
 import { tutorialPt } from './tutorial'
 import type { Dictionary } from './types'
@@ -183,19 +185,23 @@ export const pt: Dictionary = {
     product: 'Produtos',
     cadViewer: 'CAD Viewer',
     cadEditor: 'CAD Editor',
+    cadFlow: 'CAD Flow',
     cadSdk: 'CAD SDK',
-    aiCad: 'AI + CAD',
+    aiCad: 'Soluções de IA',
     dwgEngine: 'DWG Engine',
     cadDiffViewer: 'CAD Diff Viewer',
     mlightcadStudio: 'MLightCAD Studio',
     dwgToHtml: 'DWG to HTML',
     developers: 'Desenvolvedores',
     iframePlugin: 'Plugin iframe',
-    mcpAiCad: 'AI + CAD',
+    mcpAiCad: 'Soluções de IA',
     integrations: 'Integrações',
     oneDrive: 'OneDrive',
     googleDrive: 'Google Drive',
     solutions: 'Soluções',
+    industrySolutions: 'Soluções por setor',
+    mobileSolutions: 'Soluções móveis',
+    aiSolutions: 'Soluções de IA',
     pricing: 'Preços',
     resourcesNav: 'Recursos',
     benchmarks: 'Benchmarks',
@@ -366,8 +372,8 @@ export const pt: Dictionary = {
     lead: 'Módulos de UI, exportação e IA carregam só o que cada produto precisa — no motor CAD que impulsiona o MLightCAD Viewer.',
     imageAlt: 'Núcleo CAD com módulos plug-in de UI, agente, HTML, PDF e script',
     items: [
-      { name: 'cad-llm-plugin', role: 'Ferramentas LLM locais/remotas para CAD — ver AI + CAD' },
-      { name: 'cad-agent-plugin', role: 'Agente CAD em linguagem natural — ver AI + CAD' },
+      { name: 'cad-llm-plugin', role: 'Ferramentas LLM locais/remotas para CAD — ver Soluções de IA' },
+      { name: 'cad-agent-plugin', role: 'Agente CAD em linguagem natural — ver Soluções de IA' },
       { name: 'cad-html-plugin', role: 'Exportar HTML offline autocontido' },
       { name: 'cad-pdf-plugin', role: 'Exportação PDF vetorial e importação PDF para CAD' },
       { name: 'cad-script-plugin', role: 'API de scripting para operar desenhos — base para automação inteligente' },
@@ -381,9 +387,9 @@ export const pt: Dictionary = {
       { id: 'cad-viewer', name: 'CAD Viewer', desc: 'Veja e revise DWG/DXF no navegador', href: '/cad-viewer.html' },
       { id: 'cad-diff-viewer', name: 'CAD Diff Viewer', desc: 'Compare revisões no navegador', href: '/cad-diff-viewer.html' },
       { id: 'cad-editor', name: 'CAD Editor', desc: 'Edite desenhos inteiramente no navegador', href: '/cad-editor.html' },
+      { id: 'cad-flow', name: 'CAD Flow', desc: 'Entenda, extraia, gere e converta desenhos com IA', href: '/cad-flow.html' },
       { id: 'mlightcad-studio', name: 'MLightCAD Studio', desc: 'CAD desktop leve para DWG/DXF', href: '/mlightcad-studio.html' },
       { id: 'cad-sdk', name: 'CAD SDK', desc: 'Incorpore DWG/DXF no seu produto', href: '/cad-sdk.html' },
-      { id: 'ai-cad', name: 'AI + CAD', desc: 'Entenda, extraia, edite e revise desenhos com IA', href: '/ai-cad.html' },
       { id: 'dwg-engine', name: 'DWG Engine', desc: 'DWG comercial de produção', href: '/dwg-engine.html' },
       { id: 'dwg-to-html', name: 'DWG to HTML', desc: 'Exporte HTML offline autocontido', href: '/mlightcad/cad-simple-viewer/html-converter.html' },
     ],
@@ -423,6 +429,8 @@ export const pt: Dictionary = {
   commercial: commercialPt,
   cadSdk: cadSdkPt,
   aiCad: aiCadPt,
+  cadFlow: cadFlowPt,
   useCases: useCasesPt,
+  mobileSolutions: mobileSolutionsPt,
   benchmarks: benchmarksPt,
 }

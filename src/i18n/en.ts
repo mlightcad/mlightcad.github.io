@@ -2,10 +2,12 @@ import { aiCadEn } from './aiCad'
 import { benchmarksEn } from './benchmarks'
 import { cadDiffViewerEn } from './cadDiffViewer'
 import { cadEditorEn } from './cadEditor'
+import { cadFlowEn } from './cadFlow'
 import { cadSdkEn } from './cadSdk'
 import { commercialEn } from './commercial'
 import { iframePluginEn } from './iframePlugin'
 import { mlightcadStudioEn } from './mlightcadStudio'
+import { mobileSolutionsEn } from './mobileSolutions'
 import { parserEn } from './parser'
 import { tutorialEn } from './tutorial'
 import type { Dictionary } from './types'
@@ -23,19 +25,23 @@ export const en: Dictionary = {
     product: 'Products',
     cadViewer: 'CAD Viewer',
     cadEditor: 'CAD Editor',
+    cadFlow: 'CAD Flow',
     cadSdk: 'CAD SDK',
-    aiCad: 'AI + CAD',
+    aiCad: 'AI solutions',
     dwgEngine: 'DWG Engine',
     cadDiffViewer: 'CAD Diff Viewer',
     mlightcadStudio: 'MLightCAD Studio',
     dwgToHtml: 'DWG to HTML',
     developers: 'Developers',
     iframePlugin: 'iframe Plugin',
-    mcpAiCad: 'AI + CAD',
+    mcpAiCad: 'AI solutions',
     integrations: 'Integrations',
     oneDrive: 'OneDrive',
     googleDrive: 'Google Drive',
     solutions: 'Solutions',
+    industrySolutions: 'Industry solutions',
+    mobileSolutions: 'Mobile solutions',
+    aiSolutions: 'AI solutions',
     pricing: 'Pricing',
     resourcesNav: 'Resources',
     benchmarks: 'Benchmarks',
@@ -211,8 +217,8 @@ export const en: Dictionary = {
     lead: 'UI, export, and AI modules load only what each product needs — built on the CAD engine that powers MLightCAD Viewer.',
     imageAlt: 'CAD core with pluggable UI, agent, HTML, PDF, and script modules',
     items: [
-      { name: 'cad-llm-plugin', role: 'Local / remote LLM tools for CAD — see AI + CAD' },
-      { name: 'cad-agent-plugin', role: 'Natural-language CAD agent — see AI + CAD' },
+      { name: 'cad-llm-plugin', role: 'Local / remote LLM tools for CAD — see AI solutions' },
+      { name: 'cad-agent-plugin', role: 'Natural-language CAD agent — see AI solutions' },
       { name: 'cad-html-plugin', role: 'Export self-contained offline HTML' },
       { name: 'cad-pdf-plugin', role: 'Vector PDF export and PDF-to-CAD import' },
       { name: 'cad-script-plugin', role: 'Scripting API to operate drawings — build intelligent automation on top' },
@@ -242,6 +248,12 @@ export const en: Dictionary = {
         href: '/cad-editor.html',
       },
       {
+        id: 'cad-flow',
+        name: 'CAD Flow',
+        desc: 'Understand, extract, generate, and convert drawings with AI',
+        href: '/cad-flow.html',
+      },
+      {
         id: 'mlightcad-studio',
         name: 'MLightCAD Studio',
         desc: 'Lightweight desktop DWG/DXF CAD',
@@ -252,12 +264,6 @@ export const en: Dictionary = {
         name: 'CAD SDK',
         desc: 'Embed DWG/DXF in your product',
         href: '/cad-sdk.html',
-      },
-      {
-        id: 'ai-cad',
-        name: 'AI + CAD',
-        desc: 'Understand, extract, edit, and review drawings with AI',
-        href: '/ai-cad.html',
       },
       {
         id: 'dwg-engine',
@@ -363,6 +369,8 @@ export const en: Dictionary = {
   commercial: commercialEn,
   cadSdk: cadSdkEn,
   aiCad: aiCadEn,
+  cadFlow: cadFlowEn,
   useCases: useCasesEn,
+  mobileSolutions: mobileSolutionsEn,
   benchmarks: benchmarksEn,
 }

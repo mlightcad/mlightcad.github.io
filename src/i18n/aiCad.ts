@@ -1,4 +1,4 @@
-/** Localized copy for the AI + CAD product page. */
+/** Localized copy for the AI solutions page. */
 export interface AiCadCopy {
   metaTitle: string
   metaDescription: string
@@ -41,12 +41,12 @@ const DEV_ARTICLE =
   'https://dev.to/mlightcad/letting-ai-write-code-against-your-drawings-the-mlightcad-mcp-server-3e6e'
 
 export const aiCadEn: AiCadCopy = {
-  metaTitle: 'AI + CAD — Smarter Drawing Workflows | MLightCAD',
+  metaTitle: 'AI solutions — Smarter Drawing Workflows | MLightCAD',
   metaDescription:
     'Use AI with your DWG/DXF drawings: understand sheets, extract BOMs and title blocks, edit in batches, and review for issues — inside the browser or from your AI tools.',
   metaKeywords:
-    'AI CAD, AI drawing, DWG AI, DXF AI, CAD agent, intelligent drawing review, BOM extraction, title block, MLightCAD',
-  eyebrow: 'AI + CAD',
+    'AI CAD, AI solutions, AI drawing, DWG AI, DXF AI, CAD agent, intelligent drawing review, BOM extraction, title block, MLightCAD',
+  eyebrow: 'AI solutions',
   title: 'AI that works on your drawings',
   lead: 'Stop digging through layers by hand. Ask in plain language — extract data, check issues, and change drawings while the work stays on the CAD canvas.',
   heroImageAlt: 'AI assisting with a CAD drawing: understand, extract, edit, and review',
@@ -73,7 +73,7 @@ export const aiCadEn: AiCadCopy = {
     },
   ],
   scenariosEyebrow: 'Use cases',
-  scenariosTitle: 'What AI + CAD helps you do',
+  scenariosTitle: 'What AI solutions help you do',
   scenariosLead:
     'Built for the jobs people already do with drawings — not a list of developer APIs.',
   scenarios: [
@@ -151,12 +151,12 @@ export const aiCadEn: AiCadCopy = {
 
 export const aiCadZh: AiCadCopy = {
   ...aiCadEn,
-  metaTitle: 'AI + CAD — 更聪明的图纸工作流 | MLightCAD',
+  metaTitle: 'AI 解决方案 — 更聪明的图纸工作流 | MLightCAD',
   metaDescription:
     '让 AI 处理你的 DWG/DXF：理解图面、提取 BOM 与标题栏、批量修改、辅助审图 — 可在浏览器内完成，也可接入你常用的 AI 工具。',
   metaKeywords:
-    'AI CAD, AI 图纸, DWG AI, DXF AI, CAD 智能体, 智能审图, BOM 提取, 标题栏, MLightCAD',
-  eyebrow: 'AI + CAD',
+    'AI CAD, AI 图纸, DWG AI, DXF AI, CAD 智能体, 智能审图, BOM 提取, 标题栏, AI 解决方案, MLightCAD',
+  eyebrow: 'AI 解决方案',
   title: '让 AI 真正处理你的图纸',
   lead: '别再靠手翻图层。用自然语言提问 — 提取数据、排查问题、修改图面，工作都发生在 CAD 画布上。',
   heroImageAlt: 'AI 协助处理 CAD 图纸：理解、提取、修改与审图',
@@ -181,7 +181,7 @@ export const aiCadZh: AiCadCopy = {
     },
   ],
   scenariosEyebrow: '使用场景',
-  scenariosTitle: 'AI + CAD 能帮你做什么',
+  scenariosTitle: 'AI 解决方案能帮你做什么',
   scenariosLead: '面向人们已经在做的图纸工作 — 而不是一份开发者 API 清单。',
   scenarios: [
     {
@@ -255,10 +255,10 @@ export const aiCadZh: AiCadCopy = {
 
 export const aiCadJa: AiCadCopy = {
   ...aiCadEn,
-  metaTitle: 'AI + CAD — より賢い図面ワークフロー | MLightCAD',
+  metaTitle: 'AI ソリューション — より賢い図面ワークフロー | MLightCAD',
   metaDescription:
     'DWG/DXF で AI を活用：図面理解、BOM・表題欄の抽出、一括編集、レビュー支援。ブラウザ内でも、お好みの AI ツールからでも。',
-  eyebrow: 'AI + CAD',
+  eyebrow: 'AI ソリューション',
   title: '図面で動く AI',
   lead: 'レイヤーを手で探すのは終わりに。自然言語で依頼し、データ抽出・チェック・編集を CAD キャンバス上で進めます。',
   primaryCta: 'CAD Viewer で試す',
@@ -267,10 +267,10 @@ export const aiCadJa: AiCadCopy = {
 
 export const aiCadKo: AiCadCopy = {
   ...aiCadEn,
-  metaTitle: 'AI + CAD — 더 스마트한 도면 워크플로 | MLightCAD',
+  metaTitle: 'AI 솔루션 — 더 스마트한 도면 워크플로 | MLightCAD',
   metaDescription:
     'DWG/DXF에 AI를 적용하세요: 도면 이해, BOM·표제란 추출, 일괄 수정, 검토 지원. 브라우저에서, 또는 쓰는 AI 도구에서.',
-  eyebrow: 'AI + CAD',
+  eyebrow: 'AI 솔루션',
   title: '도면 위에서 일하는 AI',
   lead: '레이어를 손으로 뒤지지 마세요. 자연어로 요청하고, 추출·검토·수정을 CAD 캔버스에서 진행하세요.',
   primaryCta: 'CAD Viewer에서 체험',
@@ -279,10 +279,10 @@ export const aiCadKo: AiCadCopy = {
 
 export const aiCadEs: AiCadCopy = {
   ...aiCadEn,
-  metaTitle: 'AI + CAD — Flujos de dibujo más inteligentes | MLightCAD',
+  metaTitle: 'Soluciones de IA — Flujos de dibujo más inteligentes | MLightCAD',
   metaDescription:
     'Usa IA con tus DWG/DXF: entender planos, extraer BOM y cajetines, editar por lotes y revisar — en el navegador o desde tus herramientas de IA.',
-  eyebrow: 'AI + CAD',
+  eyebrow: 'Soluciones de IA',
   title: 'IA que trabaja sobre tus planos',
   lead: 'Deja de buscar capas a mano. Pide en lenguaje natural: extrae datos, revisa problemas y edita el dibujo en el lienzo CAD.',
   primaryCta: 'Probar en CAD Viewer',
@@ -291,10 +291,10 @@ export const aiCadEs: AiCadCopy = {
 
 export const aiCadPt: AiCadCopy = {
   ...aiCadEn,
-  metaTitle: 'AI + CAD — Fluxos de desenho mais inteligentes | MLightCAD',
+  metaTitle: 'Soluções de IA — Fluxos de desenho mais inteligentes | MLightCAD',
   metaDescription:
     'Use IA com seus DWG/DXF: entender folhas, extrair BOM e carimbos, editar em lote e revisar — no navegador ou pelas suas ferramentas de IA.',
-  eyebrow: 'AI + CAD',
+  eyebrow: 'Soluções de IA',
   title: 'IA que trabalha nos seus desenhos',
   lead: 'Pare de vasculhar camadas à mão. Peça em linguagem natural: extraia dados, revise problemas e edite no canvas CAD.',
   primaryCta: 'Experimentar no CAD Viewer',
@@ -303,10 +303,10 @@ export const aiCadPt: AiCadCopy = {
 
 export const aiCadRu: AiCadCopy = {
   ...aiCadEn,
-  metaTitle: 'AI + CAD — Более умные процессы с чертежами | MLightCAD',
+  metaTitle: 'AI-решения — Более умные процессы с чертежами | MLightCAD',
   metaDescription:
     'ИИ для DWG/DXF: понимание листа, извлечение BOM и штампа, пакетные правки и проверка — в браузере или из ваших AI-инструментов.',
-  eyebrow: 'AI + CAD',
+  eyebrow: 'AI-решения',
   title: 'ИИ, который работает с чертежами',
   lead: 'Хватит искать слои вручную. Просите на обычном языке: извлекать данные, находить ошибки и править чертёж на холсте CAD.',
   primaryCta: 'Попробовать в CAD Viewer',
@@ -315,10 +315,10 @@ export const aiCadRu: AiCadCopy = {
 
 export const aiCadCs: AiCadCopy = {
   ...aiCadEn,
-  metaTitle: 'AI + CAD — Chytřejší práce s výkresy | MLightCAD',
+  metaTitle: 'AI řešení — Chytřejší práce s výkresy | MLightCAD',
   metaDescription:
     'AI nad DWG/DXF: porozumění listu, extrakce BOM a razítka, dávkové úpravy a kontrola — v prohlížeči nebo z vašich AI nástrojů.',
-  eyebrow: 'AI + CAD',
+  eyebrow: 'AI řešení',
   title: 'AI, které pracuje s výkresy',
   lead: 'Přestaňte ručně prohledávat hladiny. Požádejte přirozeným jazykem: extrahujte data, kontrolujte problémy a upravujte výkres na CAD plátně.',
   primaryCta: 'Vyzkoušet v CAD Vieweru',
