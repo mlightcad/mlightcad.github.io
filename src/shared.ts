@@ -214,13 +214,16 @@ export function markActiveNav(
     | 'commercial'
     | 'cad-sdk'
     | 'ai-cad'
+    | 'cad-flow'
     | 'use-cases'
+    | 'mobile-solutions'
     | 'benchmarks',
 ): void {
   const matchers: Record<string, (href: string) => boolean> = {
     'cad-viewer': (href) => href.includes('cad-viewer.html'),
     'cad-diff-viewer': (href) => href.includes('cad-diff-viewer'),
     'cad-editor': (href) => href.includes('cad-editor'),
+    'cad-flow': (href) => href.includes('cad-flow'),
     'mlightcad-studio': (href) => href.includes('mlightcad-studio'),
     'iframe-plugin': (href) => href.includes('iframe-plugin'),
     'dwg-engine': (href) => href.includes('dwg-engine') && !href.includes('#pricing'),
@@ -228,6 +231,7 @@ export function markActiveNav(
     'cad-sdk': (href) => href.includes('cad-sdk'),
     'ai-cad': (href) => href.includes('ai-cad'),
     'use-cases': (href) => href.includes('use-cases'),
+    'mobile-solutions': (href) => href.includes('mobile-solutions'),
     benchmarks: (href) => href.includes('benchmarks'),
     tutorial: (href) => href.includes('tutorial.html'),
   }

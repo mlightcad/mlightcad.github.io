@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+  <!-- CAD Flow: chat bubble + drawing sheet + flow arrow -->
+  <rect x="1" y="1" width="46" height="46" rx="8" fill="#121821" stroke="#2A3444" stroke-width="1"/>
+  <rect x="8" y="10" width="18" height="22" rx="2" stroke="#E8EEF5" stroke-width="1.5"/>
+  <path d="M11 16h12M11 20h9M11 24h11M11 28h7" stroke="#E8EEF5" stroke-width="1.2" opacity="0.7"/>
+  <path d="M28 18h10a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-6l-4 4v-4h0a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2z" stroke="#3DDCFF" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="32" cy="24" r="1.4" fill="#3DDCFF"/>
+  <circle cx="36" cy="24" r="1.4" fill="#3DDCFF"/>
+  <circle cx="40" cy="24" r="1.4" fill="#3DDCFF"/>
+</svg>

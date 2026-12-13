@@ -2,10 +2,12 @@ import { aiCadZh } from './aiCad'
 import { benchmarksZh } from './benchmarks'
 import { cadDiffViewerZh } from './cadDiffViewer'
 import { cadEditorZh } from './cadEditor'
+import { cadFlowZh } from './cadFlow'
 import { cadSdkZh } from './cadSdk'
 import { commercialZh } from './commercial'
 import { iframePluginZh } from './iframePlugin'
 import { mlightcadStudioZh } from './mlightcadStudio'
+import { mobileSolutionsZh } from './mobileSolutions'
 import { parserZh } from './parser'
 import { tutorialZh } from './tutorial'
 import type { Dictionary } from './types'
@@ -23,19 +25,23 @@ export const zh: Dictionary = {
     product: '产品',
     cadViewer: 'CAD Viewer',
     cadEditor: 'CAD Editor',
+    cadFlow: 'CAD Flow',
     cadSdk: 'CAD SDK',
-    aiCad: 'AI + CAD',
+    aiCad: 'AI 解决方案',
     dwgEngine: 'DWG Engine',
     cadDiffViewer: 'CAD Diff Viewer',
     mlightcadStudio: 'MLightCAD Studio',
     dwgToHtml: 'DWG 转 HTML',
     developers: '开发者',
     iframePlugin: 'iframe 插件',
-    mcpAiCad: 'AI + CAD',
+    mcpAiCad: 'AI 解决方案',
     integrations: '集成',
     oneDrive: 'OneDrive',
     googleDrive: 'Google Drive',
     solutions: '解决方案',
+    industrySolutions: '行业解决方案',
+    mobileSolutions: '移动端解决方案',
+    aiSolutions: 'AI 解决方案',
     pricing: '价格',
     resourcesNav: '资源',
     benchmarks: '性能与证据',
@@ -201,8 +207,8 @@ export const zh: Dictionary = {
     lead: 'UI、导出与 AI 模块按产品按需加载 — 构建在驱动 MLightCAD Viewer 的 CAD 引擎之上。',
     imageAlt: '带可插拔 UI、Agent、HTML、PDF、Script 模块的 CAD 核心',
     items: [
-      { name: 'cad-llm-plugin', role: 'CAD 本地/远程大模型工具 — 见 AI + CAD' },
-      { name: 'cad-agent-plugin', role: '自然语言 CAD Agent — 详见 AI + CAD' },
+      { name: 'cad-llm-plugin', role: 'CAD 本地/远程大模型工具 — 见 AI 解决方案' },
+      { name: 'cad-agent-plugin', role: '自然语言 CAD Agent — 详见 AI 解决方案' },
       { name: 'cad-html-plugin', role: '导出自包含离线 HTML' },
       { name: 'cad-pdf-plugin', role: '矢量 PDF 导出与 PDF 转 CAD 导入' },
       { name: 'cad-script-plugin', role: '通过脚本 API 操作图纸 — 可据此构建智能化功能' },
@@ -232,6 +238,12 @@ export const zh: Dictionary = {
         href: '/cad-editor.html',
       },
       {
+        id: 'cad-flow',
+        name: 'CAD Flow',
+        desc: '用 AI 理解、提取、生成与转换图纸',
+        href: '/cad-flow.html',
+      },
+      {
         id: 'mlightcad-studio',
         name: 'MLightCAD Studio',
         desc: '轻量级桌面 DWG/DXF CAD',
@@ -242,12 +254,6 @@ export const zh: Dictionary = {
         name: 'CAD SDK',
         desc: '将 DWG/DXF 嵌入你的产品',
         href: '/cad-sdk.html',
-      },
-      {
-        id: 'ai-cad',
-        name: 'AI + CAD',
-        desc: '用 AI 理解、提取、修改与审阅图纸',
-        href: '/ai-cad.html',
       },
       {
         id: 'dwg-engine',
@@ -353,6 +359,8 @@ export const zh: Dictionary = {
   commercial: commercialZh,
   cadSdk: cadSdkZh,
   aiCad: aiCadZh,
+  cadFlow: cadFlowZh,
   useCases: useCasesZh,
+  mobileSolutions: mobileSolutionsZh,
   benchmarks: benchmarksZh,
 }

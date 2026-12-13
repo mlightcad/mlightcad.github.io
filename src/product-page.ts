@@ -1,6 +1,6 @@
 import './styles/main.css'
 import { scrambleText, setupPageFX } from './fx'
-import { t } from './i18n'
+import { cadViewerDocsUrl, t } from './i18n'
 import { applyPageMeta } from './seo'
 import { mountShell, type SitePage } from './shell'
 import {
@@ -13,7 +13,14 @@ import {
 } from './shared'
 
 /** Marketing product pages that share the homepage nav shell. */
-export type ProductPageId = 'commercial' | 'cad-sdk' | 'use-cases' | 'benchmarks' | 'ai-cad'
+export type ProductPageId =
+  | 'commercial'
+  | 'cad-sdk'
+  | 'use-cases'
+  | 'benchmarks'
+  | 'ai-cad'
+  | 'cad-flow'
+  | 'mobile-solutions'
 
 function listHtml(items: string[]): string {
   return `<ul class="doc-list doc-list--split">${items.map((item) => `<li>${item}</li>`).join('')}</ul>`
@@ -120,49 +127,127 @@ function renderUseCases(): string {
       ].join('')
     })
     .join('')
-  const modes = p.modes
-    .map((mode) => {
-      const icon = useCaseIcon(mode.id)
-      const points = mode.points.map((item) => `<li>${escapeHtml(item)}</li>`).join('')
+  return [
+    `<section class="section" id="cases"><div class="shell">`,
+    `<div class="path-grid reveal">${cards}</div>`,
+    `</div></section>`,
+  ].join('\n')
+}
+
+/** Resolve 48px icon for a CAD Flow capability card. */
+function cadFlowCardIcon(id: string): string {
+  return `/assets/cad-flow/${id}.svg`
+}
+
+function renderCadFlow(): string {
+  const p = t(locale).cadFlow
+  const pain = p.painItems
+    .map(
+      (item) =>
+        `<article class="path-card"><h3>${escapeHtml(item.title)}</h3><p>${escapeHtml(item.body)}</p></article>`,
+    )
+    .join('')
+  const capabilities = p.capabilities
+    .map((item) => {
+      const icon = cadFlowCardIcon(item.id)
       return [
-        `<article class="render-mode" id="${escapeHtml(mode.id)}">`,
-        `<img class="path-card__icon" src="${escapeHtml(icon)}" alt="" width="48" height="48" loading="lazy" decoding="async" />`,
-        `<div class="render-mode__copy">`,
-        `<p class="path-card__label">${escapeHtml(mode.label)}</p>`,
-        `<h3>${escapeHtml(mode.title)}</h3>`,
-        `<p>${escapeHtml(mode.body)}</p>`,
-        `<ul class="render-points">${points}</ul>`,
-        `</div>`,
+        `<article class="path-card path-card--icon" id="${escapeHtml(item.id)}">`,
+        `  <img class="path-card__icon" src="${icon}" alt="" width="48" height="48" loading="lazy" decoding="async" />`,
+        `  <div class="path-card__copy">`,
+        `    <h3>${escapeHtml(item.title)}</h3>`,
+        `    <p>${escapeHtml(item.body)}</p>`,
+        `    <p class="doc-note">${escapeHtml(item.outcome)}</p>`,
+        `  </div>`,
         `</article>`,
       ].join('')
     })
     .join('')
-  const fits = p.fitItems.map((item) => `<li>${escapeHtml(item)}</li>`).join('')
+  const difference = p.differenceItems
+    .map(
+      (item) =>
+        `<article class="path-card"><h3>${escapeHtml(item.title)}</h3><p>${escapeHtml(item.body)}</p></article>`,
+    )
+    .join('')
   return [
-    `<section class="section" id="cases"><div class="shell">`,
-    `<h2 class="section__title reveal">${escapeHtml(p.industryTitle)}</h2>`,
-    `<p class="section__lead reveal">${escapeHtml(p.industryLead)}</p>`,
-    `<div class="path-grid reveal">${cards}</div>`,
+    `<section class="section" id="pain"><div class="shell">`,
+    `<p class="eyebrow reveal">${escapeHtml(p.painEyebrow)}</p>`,
+    `<h2 class="section__title reveal">${escapeHtml(p.painTitle)}</h2>`,
+    `<p class="section__lead reveal">${escapeHtml(p.painLead)}</p>`,
+    `<div class="path-grid reveal">${pain}</div>`,
     `</div></section>`,
-    `<section class="section" id="rendering"><div class="shell">`,
-    `<h2 class="section__title reveal">${escapeHtml(p.renderTitle)}</h2>`,
-    `<p class="section__lead reveal">${escapeHtml(p.renderLead)}</p>`,
-    `<div class="render-split reveal">${modes}</div>`,
-    `<div class="render-fit reveal">`,
-    `<h3>${escapeHtml(p.fitTitle)}</h3>`,
-    `<p>${escapeHtml(p.fitLead)}</p>`,
-    `<ul class="doc-list doc-list--split">${fits}</ul>`,
-    `<p class="render-note">${escapeHtml(p.renderNote)}</p>`,
-    `<div class="hero__ctas render-actions">`,
-    `<a class="btn btn--ghost" href="${escapeHtml(p.articleHref)}" target="_blank" rel="noopener">${escapeHtml(p.articleLabel)}</a>`,
-    `<a class="btn btn--primary btn--glow" href="${escapeHtml(p.sampleHref)}" target="_blank" rel="noopener">${escapeHtml(p.sampleLabel)}</a>`,
-    `</div>`,
+    `<section class="section" id="capabilities"><div class="shell">`,
+    `<p class="eyebrow reveal">${escapeHtml(p.capabilitiesEyebrow)}</p>`,
+    `<h2 class="section__title reveal">${escapeHtml(p.capabilitiesTitle)}</h2>`,
+    `<p class="section__lead reveal">${escapeHtml(p.capabilitiesLead)}</p>`,
+    `<div class="path-grid reveal">${capabilities}</div>`,
+    `</div></section>`,
+    `<section class="section" id="difference"><div class="shell">`,
+    `<h2 class="section__title reveal">${escapeHtml(p.differenceTitle)}</h2>`,
+    `<p class="section__lead reveal">${escapeHtml(p.differenceLead)}</p>`,
+    `<div class="path-grid reveal">${difference}</div>`,
+    `</div></section>`,
+    `<section class="section" id="cta"><div class="shell">`,
+    `<h2 class="section__title reveal">${escapeHtml(p.ctaTitle)}</h2>`,
+    `<p class="section__lead reveal">${escapeHtml(p.ctaLead)}</p>`,
+    `<div class="hero__ctas reveal">`,
+    `<a class="btn btn--primary btn--glow" href="${escapeHtml(p.ctaPrimaryHref)}" target="_blank" rel="noopener">${escapeHtml(p.ctaPrimary)}</a>`,
+    `<a class="btn btn--ghost" href="${escapeHtml(p.ctaSecondaryHref)}">${escapeHtml(p.ctaSecondary)}</a>`,
     `</div>`,
     `</div></section>`,
   ].join('\n')
 }
 
-/** Resolve 48px icon for an AI + CAD scenario or workflow card. */
+/** Resolve icon for a mobile-solutions pillar card. */
+function mobileSolutionsIcon(id: string): string {
+  if (id === 'prerender') return '/assets/user-cases/server-prerender.svg'
+  return `/assets/mobile-solutions/${id}.svg`
+}
+
+function renderMobileSolutions(): string {
+  const p = t(locale).mobileSolutions
+  const pillars = p.pillars
+    .map((pillar) => {
+      const icon = mobileSolutionsIcon(pillar.id)
+      const points = pillar.points.map((item) => `<li>${escapeHtml(item)}</li>`).join('')
+      const links = pillar.links
+        .map((link) => {
+          const href = link.docsPath
+            ? cadViewerDocsUrl(link.docsPath, locale)
+            : (link.href ?? '#')
+          return `<a class="btn btn--ghost" href="${escapeHtml(href)}" target="_blank" rel="noopener">${escapeHtml(link.label)}</a>`
+        })
+        .join('')
+      return [
+        `<article class="path-card path-card--icon" id="${escapeHtml(pillar.id)}">`,
+        `  <img class="path-card__icon" src="${escapeHtml(icon)}" alt="" width="48" height="48" loading="lazy" decoding="async" />`,
+        `  <div class="path-card__copy">`,
+        `    <h3>${escapeHtml(pillar.title)}</h3>`,
+        `    <p>${escapeHtml(pillar.body)}</p>`,
+        `    <ul class="render-points">${points}</ul>`,
+        `    <div class="hero__ctas render-actions">${links}</div>`,
+        `  </div>`,
+        `</article>`,
+      ].join('')
+    })
+    .join('')
+  return [
+    `<section class="section" id="pillars"><div class="shell">`,
+    `<p class="eyebrow reveal">${escapeHtml(p.pillarsEyebrow)}</p>`,
+    `<h2 class="section__title reveal">${escapeHtml(p.pillarsTitle)}</h2>`,
+    `<p class="section__lead reveal">${escapeHtml(p.pillarsLead)}</p>`,
+    `<div class="path-grid reveal">${pillars}</div>`,
+    `</div></section>`,
+    `<section class="section" id="cta"><div class="shell">`,
+    `<h2 class="section__title reveal">${escapeHtml(p.ctaTitle)}</h2>`,
+    `<p class="section__lead reveal">${escapeHtml(p.ctaLead)}</p>`,
+    `<div class="hero__ctas reveal">`,
+    `<a class="btn btn--primary btn--glow" href="${escapeHtml(p.ctaPrimaryHref)}" target="_blank" rel="noopener">${escapeHtml(p.ctaPrimary)}</a>`,
+    `<a class="btn btn--ghost" href="${escapeHtml(p.ctaSecondaryHref)}">${escapeHtml(p.ctaSecondary)}</a>`,
+    `</div></div></section>`,
+  ].join('\n')
+}
+
+/** Resolve 48px icon for an AI solutions scenario or workflow card. */
 function aiCadCardIcon(id: string): string {
   if (id === 'in-app') return '/assets/products/ai-cad.svg'
   return `/assets/ai-cad/${id}.svg`
@@ -331,17 +416,27 @@ const renderers: Record<ProductPageId, () => string> = {
   'use-cases': renderUseCases,
   benchmarks: renderBenchmarks,
   'ai-cad': renderAiCad,
+  'cad-flow': renderCadFlow,
+  'mobile-solutions': renderMobileSolutions,
 }
 
 const metaKeys: Record<
   ProductPageId,
-  'commercial' | 'cadSdk' | 'useCases' | 'benchmarks' | 'aiCad'
+  | 'commercial'
+  | 'cadSdk'
+  | 'useCases'
+  | 'benchmarks'
+  | 'aiCad'
+  | 'cadFlow'
+  | 'mobileSolutions'
 > = {
   commercial: 'commercial',
   'cad-sdk': 'cadSdk',
   'use-cases': 'useCases',
   benchmarks: 'benchmarks',
   'ai-cad': 'aiCad',
+  'cad-flow': 'cadFlow',
+  'mobile-solutions': 'mobileSolutions',
 }
 
 const paths: Record<ProductPageId, string> = {
@@ -350,6 +445,8 @@ const paths: Record<ProductPageId, string> = {
   'use-cases': '/use-cases.html',
   benchmarks: '/benchmarks.html',
   'ai-cad': '/ai-cad.html',
+  'cad-flow': '/cad-flow.html',
+  'mobile-solutions': '/mobile-solutions.html',
 }
 
 /** Boot a shared marketing product page. */

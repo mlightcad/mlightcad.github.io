@@ -17,7 +17,9 @@ export type SitePage =
   | 'commercial'
   | 'cad-sdk'
   | 'ai-cad'
+  | 'cad-flow'
   | 'use-cases'
+  | 'mobile-solutions'
   | 'benchmarks'
 
 /**

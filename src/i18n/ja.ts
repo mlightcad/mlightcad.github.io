@@ -2,10 +2,12 @@ import { aiCadJa } from './aiCad'
 import { benchmarksJa } from './benchmarks'
 import { cadDiffViewerJa } from './cadDiffViewer'
 import { cadEditorJa } from './cadEditor'
+import { cadFlowJa } from './cadFlow'
 import { cadSdkJa } from './cadSdk'
 import { commercialJa } from './commercial'
 import { iframePluginJa } from './iframePlugin'
 import { mlightcadStudioJa } from './mlightcadStudio'
+import { mobileSolutionsJa } from './mobileSolutions'
 import type { ParserCopy } from './parser'
 import { tutorialJa } from './tutorial'
 import type { Dictionary } from './types'
@@ -183,19 +185,23 @@ export const ja: Dictionary = {
     product: '製品',
     cadViewer: 'CAD Viewer',
     cadEditor: 'CAD Editor',
+    cadFlow: 'CAD Flow',
     cadSdk: 'CAD SDK',
-    aiCad: 'AI + CAD',
+    aiCad: 'AI ソリューション',
     dwgEngine: 'DWG Engine',
     cadDiffViewer: 'CAD Diff Viewer',
     mlightcadStudio: 'MLightCAD Studio',
     dwgToHtml: 'DWG to HTML',
     developers: '開発者',
     iframePlugin: 'iframe プラグイン',
-    mcpAiCad: 'AI + CAD',
+    mcpAiCad: 'AI ソリューション',
     integrations: '連携',
     oneDrive: 'OneDrive',
     googleDrive: 'Google Drive',
     solutions: 'ソリューション',
+    industrySolutions: '業界ソリューション',
+    mobileSolutions: 'モバイルソリューション',
+    aiSolutions: 'AI ソリューション',
     pricing: '価格',
     resourcesNav: 'リソース',
     benchmarks: 'ベンチマーク',
@@ -366,8 +372,8 @@ export const ja: Dictionary = {
     lead: 'UI・エクスポート・AI モジュールは製品ごとに必要なものだけ読み込み — MLightCAD Viewer を支える CAD エンジン上に構築。',
     imageAlt: 'UI、Agent、HTML、PDF、Script モジュールを持つ CAD コア',
     items: [
-      { name: 'cad-llm-plugin', role: 'CAD 向けローカル/リモート LLM ツール — AI + CAD を参照' },
-      { name: 'cad-agent-plugin', role: '自然言語 CAD エージェント — AI + CAD を参照' },
+      { name: 'cad-llm-plugin', role: 'CAD 向けローカル/リモート LLM ツール — AI ソリューションを参照' },
+      { name: 'cad-agent-plugin', role: '自然言語 CAD エージェント — AI ソリューションを参照' },
       { name: 'cad-html-plugin', role: '自己完結オフライン HTML エクスポート' },
       { name: 'cad-pdf-plugin', role: 'ベクター PDF エクスポートと PDF→CAD インポート' },
       { name: 'cad-script-plugin', role: 'スクリプト API で図面を操作 — その上に知能化機能を構築' },
@@ -381,9 +387,9 @@ export const ja: Dictionary = {
       { id: 'cad-viewer', name: 'CAD Viewer', desc: 'ブラウザで DWG/DXF を表示・レビュー', href: '/cad-viewer.html' },
       { id: 'cad-diff-viewer', name: 'CAD Diff Viewer', desc: 'ブラウザで改訂を比較', href: '/cad-diff-viewer.html' },
       { id: 'cad-editor', name: 'CAD Editor', desc: 'ブラウザ完結の図面編集', href: '/cad-editor.html' },
+      { id: 'cad-flow', name: 'CAD Flow', desc: 'AI で図面を理解・抽出・生成・変換', href: '/cad-flow.html' },
       { id: 'mlightcad-studio', name: 'MLightCAD Studio', desc: '軽量デスクトップ DWG/DXF CAD', href: '/mlightcad-studio.html' },
       { id: 'cad-sdk', name: 'CAD SDK', desc: '製品に DWG/DXF を埋め込む', href: '/cad-sdk.html' },
-      { id: 'ai-cad', name: 'AI + CAD', desc: 'AI で図面を理解・抽出・編集・レビュー', href: '/ai-cad.html' },
       { id: 'dwg-engine', name: 'DWG Engine', desc: '商用本番向け DWG', href: '/dwg-engine.html' },
       { id: 'dwg-to-html', name: 'DWG to HTML', desc: '自己完結のオフライン HTML を書き出し', href: '/mlightcad/cad-simple-viewer/html-converter.html' },
     ],
@@ -423,6 +429,8 @@ export const ja: Dictionary = {
   commercial: commercialJa,
   cadSdk: cadSdkJa,
   aiCad: aiCadJa,
+  cadFlow: cadFlowJa,
   useCases: useCasesJa,
+  mobileSolutions: mobileSolutionsJa,
   benchmarks: benchmarksJa,
 }
