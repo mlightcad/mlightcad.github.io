@@ -420,6 +420,12 @@ export const ja: Dictionary = {
     licenses: 'ライセンスポータル',
     rights: '© 2026 MLightCAD',
   },
+  cookieConsent: {
+    message: '当社は、サイトの利用状況を把握し改善するために、アクセス解析用の Cookie を使用しています。',
+    accept: '同意する',
+    reject: '拒否する',
+    settings: 'Cookie 設定',
+  },
   parser: parserJa,
   iframePlugin: iframePluginJa,
   cadDiffViewer: cadDiffViewerJa,

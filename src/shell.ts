@@ -1,5 +1,6 @@
 import footerHtml from './partials/footer.html?raw'
 import homeNavHtml from './partials/home-nav.html?raw'
+import { mountCookieConsent } from './cookie-consent'
 import { markActiveNav } from './shared'
 
 /** Marketing-site page that owns the shared header/footer shell. */
@@ -38,6 +39,7 @@ function replacePlaceholder(selector: string, html: string): void {
 export function mountShell(page: SitePage): void {
   replacePlaceholder('[data-site-nav]', homeNavHtml)
   replacePlaceholder('[data-site-footer]', footerHtml)
+  mountCookieConsent()
   if (page !== 'legal' && page !== 'portal') {
     markActiveNav(page)
   }

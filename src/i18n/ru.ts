@@ -420,6 +420,12 @@ export const ru: Dictionary = {
     licenses: 'Портал лицензий',
     rights: '© 2026 MLightCAD',
   },
+  cookieConsent: {
+    message: 'Мы используем аналитические файлы cookie, чтобы понимать, как используется сайт, и улучшать его.',
+    accept: 'Принять',
+    reject: 'Отклонить',
+    settings: 'Настройки cookie',
+  },
   parser: parserRu,
   iframePlugin: iframePluginRu,
   cadDiffViewer: cadDiffViewerRu,

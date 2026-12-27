@@ -86,7 +86,7 @@ export const cs: LegalBundle = {
       'Jak MLightCAD shromažďuje, používá a chrání osobní údaje na svých webech a při nákupu komerčních licencí.',
     eyebrow: 'Právní informace',
     title: 'Zásady ochrany osobních údajů',
-    updated: 'Poslední aktualizace: 24. srpna 2026',
+    updated: 'Poslední aktualizace: 27. prosince 2026',
     intro:
       'Tyto Zásady ochrany osobních údajů vysvětlují, jak MLightCAD („my“) zpracovává osobní údaje, když navštívíte naše weby, požádáte o zkušební licenci nebo zakoupíte komerční licenci na software.',
     sections: [
@@ -159,7 +159,15 @@ export const cs: LegalBundle = {
         ],
       },
       {
-        title: '10. Změny a kontakt',
+        title: '10. Soubory cookie a analytika',
+        paragraphs: [
+          'Používáme Google Analytics od společnosti Google LLC, načítané prostřednictvím Google Tag Manageru, abychom porozuměli tomu, jak návštěvníci používají naše webové stránky, například které stránky zobrazují, odkud přicházejí a obecné informace o zařízení, prohlížeči a přibližné poloze. Google Analytics používá soubory cookie a podobné technologie a Google tato data zpracovává naším jménem. Tyto statistiky používáme pouze v souhrnné podobě ke zlepšování našich webových stránek, dokumentace a produktů a nepoužíváme je k vaší osobní identifikaci.',
+          'Jak Google tato data používá, se dozvíte na stránce <a href="https://policies.google.com/technologies/partner-sites?hl=cs" target="_blank" rel="noopener noreferrer">Jak Google využívá informace z webů a aplikací, které používají jeho služby</a>. V Evropském hospodářském prostoru, ve Spojeném království a ve Švýcarsku se analytické soubory cookie nastavují až poté, co v liště cookie v dolní části stránky kliknete na „Přijmout“; v ostatních oblastech jsou ve výchozím nastavení zapnuté a můžete je vypnout kliknutím na „Odmítnout“. Svou volbu můžete kdykoli změnit pomocí odkazu „Nastavení cookie“ v zápatí webu. Soubory cookie můžete také zablokovat nebo smazat v nastavení prohlížeče, případně se z měření Google Analytics můžete odhlásit pomocí <a href="https://tools.google.com/dlpage/gaoptout?hl=cs" target="_blank" rel="noopener noreferrer">doplňku prohlížeče pro odhlášení z Google Analytics</a>. Zablokování těchto souborů cookie neomezí používání našich webových stránek.',
+          'Naše webové stránky také ukládají ve vašem prohlížeči (v místním úložišti) malé množství dat nezbytných pro jejich fungování, například zvolený jazyk, vaši volbu ohledně souborů cookie, nastavení CAD editoru a relaci přihlášení k licenčnímu portálu. Během placení může Paddle nastavovat vlastní soubory cookie v souladu se svými zásadami ochrany osobních údajů.',
+        ],
+      },
+      {
+        title: '11. Změny a kontakt',
         paragraphs: [
           'Tyto Zásady ochrany osobních údajů můžeme čas od času aktualizovat zveřejněním revidované verze na této stránce. Dotazy: support@mlightcad.com.',
         ],

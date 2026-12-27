@@ -3,6 +3,7 @@ import { resolve } from 'node:path'
 import type { Plugin } from 'vite'
 import { defineConfig } from 'vite'
 import { viteStaticCopy } from 'vite-plugin-static-copy'
+import { COOKIE_CONSENT_KEY } from './src/cookie-consent-key'
 
 /** Inlined into HTML exports; cad-editor defaults to `./assets/viewer-runtime.iife.js`. */
 const VIEWER_RUNTIME_SRC = resolve(
@@ -106,6 +107,49 @@ function insertAfterModuleImports(code: string, snippet: string): string {
     cursor = match.index + match[0].length
   }
   return code.slice(0, cursor) + snippet + code.slice(cursor)
+}
+
+const GOOGLE_TAG_ID = 'GTM-5LQ6JTQM'
+
+/** EEA, UK, and Switzerland: analytics cookies wait for opt-in via the cookie bar. */
+const OPT_IN_REGIONS = [
+  'AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IE', 'IT', 'LV', 'LT',
+  'LU', 'MT', 'NL', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'IS', 'LI', 'NO', 'GB', 'CH',
+]
+
+/**
+ * Consent Mode defaults must run before the Google tag loads; a stored choice from the cookie bar overrides them.
+ * The trailing `gtm.js` event is what fires GTM's Page View / All Pages triggers.
+ */
+const GOOGLE_TAG_INIT = `window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', region: ${JSON.stringify(OPT_IN_REGIONS)}});
+gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted'});
+try {
+  var choice = localStorage.getItem(${JSON.stringify(COOKIE_CONSENT_KEY)});
+  if (choice === 'granted' || choice === 'denied') gtag('consent', 'update', {analytics_storage: choice});
+} catch (e) {}
+dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});`
+
+const GOOGLE_TAG_HTML = `<script>${GOOGLE_TAG_INIT}</script>
+    <script async src="https://www.googletagmanager.com/gtm.js?id=${GOOGLE_TAG_ID}"></script>`
+
+/**
+ * Inject the Google tag into every built page; skipped in `vite dev` so local visits are not counted.
+ * Placed right after `<meta charset>`, which must stay within the first 1024 bytes of the document.
+ */
+function googleTag(): Plugin {
+  return {
+    name: 'google-tag',
+    apply: 'build',
+    transformIndexHtml(html) {
+      const charset = /<meta\s+charset=[^>]*>/i
+      if (!charset.test(html)) {
+        throw new Error('google-tag: page is missing <meta charset>')
+      }
+      return html.replace(charset, (meta) => `${meta}\n    ${GOOGLE_TAG_HTML}`)
+    },
+  }
 }
 
 /**
@@ -259,6 +303,7 @@ export default defineConfig({
     stubOptionalPeerDeps(),
     siteChromeDevAlias(),
     siteChromeCssInject(),
+    googleTag(),
     viteStaticCopy({
       targets: [
         {

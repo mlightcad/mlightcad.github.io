@@ -84,7 +84,7 @@ export const zh: LegalBundle = {
     metaDescription: 'MLightCAD 在其网站及商业授权结账过程中如何收集、使用和保护个人信息。',
     eyebrow: '法律信息',
     title: '隐私政策',
-    updated: '最后更新：2026 年 8 月 24 日',
+    updated: '最后更新：2026 年 12 月 27 日',
     intro:
       '本隐私政策说明 MLightCAD（"我们"）在您访问网站、申请试用授权或购买商业软件授权时如何处理个人信息。',
     sections: [
@@ -157,7 +157,15 @@ export const zh: LegalBundle = {
         ],
       },
       {
-        title: '10. 变更与联系',
+        title: '10. Cookie 与统计分析',
+        paragraphs: [
+          '我们使用由 Google LLC 提供、通过 Google 跟踪代码管理器（Google Tag Manager）加载的 Google Analytics，了解访问者如何使用我们的网站，例如浏览了哪些页面、从哪些渠道访问，以及设备、浏览器类型和大致地理位置等概况信息。Google Analytics 会使用 Cookie 及类似技术，Google 代表我们处理这些数据。我们仅以汇总统计的形式使用这些数据来改进网站、文档和产品，不会用其识别您的个人身份。',
+          '您可以在<a href="https://policies.google.com/technologies/partner-sites?hl=zh-CN" target="_blank" rel="noopener noreferrer">“Google 如何使用来自使用其服务的网站或应用的信息”</a>中了解 Google 对这些数据的使用方式。在欧洲经济区、英国和瑞士，只有在您点击页面底部 Cookie 提示栏中的“接受”后，我们才会设置统计分析 Cookie；在其他地区，这些 Cookie 默认启用，您可以点击“拒绝”将其关闭。您可以随时通过网站页脚的“Cookie 设置”更改选择。您也可以在浏览器设置中屏蔽或删除 Cookie，或安装 <a href="https://tools.google.com/dlpage/gaoptout?hl=zh-CN" target="_blank" rel="noopener noreferrer">Google Analytics 停用浏览器插件</a>以退出 Google Analytics 统计。屏蔽这些 Cookie 不会影响您正常使用我们的网站。',
+          '此外，我们的网站会在您的浏览器本地存储中保存少量运行所需的数据，例如语言偏好、Cookie 选择、CAD 编辑器设置以及授权门户的登录状态。结账过程中，Paddle 可能会依据其隐私政策设置自己的 Cookie。',
+        ],
+      },
+      {
+        title: '11. 变更与联系',
         paragraphs: [
           '我们可能通过在本页发布修订版来更新本隐私政策。相关问题：support@mlightcad.com。',
         ],

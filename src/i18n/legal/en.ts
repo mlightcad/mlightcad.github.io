@@ -86,7 +86,7 @@ export const en: LegalBundle = {
       'How MLightCAD collects, uses, and protects personal information on its websites and during commercial license checkout.',
     eyebrow: 'Legal',
     title: 'Privacy Policy',
-    updated: 'Last updated: August 24, 2026',
+    updated: 'Last updated: December 27, 2026',
     intro:
       'This Privacy Policy explains how MLightCAD ("we", "us", "our") handles personal information when you visit our websites, request a trial license, or purchase a commercial software license.',
     sections: [
@@ -159,7 +159,15 @@ export const en: LegalBundle = {
         ],
       },
       {
-        title: '10. Changes and contact',
+        title: '10. Cookies and analytics',
+        paragraphs: [
+          'We use Google Analytics, provided by Google LLC and loaded through Google Tag Manager, to understand how visitors use our websites, for example which pages are viewed, how visitors arrive, and general device, browser, and approximate location information. Google Analytics uses cookies and similar technologies, and Google processes this data on our behalf. We use these statistics only in aggregate to improve our websites, documentation, and products, and we do not use them to identify you personally.',
+          'You can learn how Google uses this data in <a href="https://policies.google.com/technologies/partner-sites?hl=en" target="_blank" rel="noopener noreferrer">How Google uses information from sites or apps that use its services</a>. In the European Economic Area, the United Kingdom, and Switzerland, analytics cookies are set only after you click Accept in the cookie bar at the bottom of the page; elsewhere they are enabled by default and you can turn them off by clicking Reject. You can change your choice at any time via Cookie settings in the site footer. You can also block or delete cookies in your browser settings, or opt out of Google Analytics with the <a href="https://tools.google.com/dlpage/gaoptout?hl=en" target="_blank" rel="noopener noreferrer">Google Analytics Opt-out Browser Add-on</a>. Blocking these cookies does not affect your ability to use our websites.',
+          'Our websites also store a small amount of data in your browser (local storage) that they need to work, such as your language preference, cookie choice, CAD editor settings, and your License Portal sign-in session. During checkout, Paddle may set its own cookies as described in its privacy policy.',
+        ],
+      },
+      {
+        title: '11. Changes and contact',
         paragraphs: [
           'We may update this Privacy Policy from time to time by posting a revised version on this page. Questions: support@mlightcad.com.',
         ],

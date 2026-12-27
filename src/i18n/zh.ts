@@ -350,6 +350,12 @@ export const zh: Dictionary = {
     licenses: '授权门户',
     rights: '© 2026 MLightCAD',
   },
+  cookieConsent: {
+    message: '我们使用统计分析 Cookie 来了解网站的使用情况并改进网站。',
+    accept: '接受',
+    reject: '拒绝',
+    settings: 'Cookie 设置',
+  },
   parser: parserZh,
   iframePlugin: iframePluginZh,
   cadDiffViewer: cadDiffViewerZh,
