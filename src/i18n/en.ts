@@ -360,6 +360,12 @@ export const en: Dictionary = {
     licenses: 'License Portal',
     rights: '© 2026 MLightCAD',
   },
+  cookieConsent: {
+    message: 'We use analytics cookies to understand how our site is used and improve it.',
+    accept: 'Accept',
+    reject: 'Reject',
+    settings: 'Cookie settings',
+  },
   parser: parserEn,
   iframePlugin: iframePluginEn,
   cadDiffViewer: cadDiffViewerEn,

@@ -86,7 +86,7 @@ export const es: LegalBundle = {
       'Cómo MLightCAD recopila, usa y protege la información personal en sus sitios web y durante el checkout de licencias comerciales.',
     eyebrow: 'Información legal',
     title: 'Política de privacidad',
-    updated: 'Última actualización: 24 de agosto de 2026',
+    updated: 'Última actualización: 27 de diciembre de 2026',
     intro:
       'Esta Política de privacidad explica cómo MLightCAD ("nosotros") trata la información personal cuando visita nuestros sitios web, solicita una licencia de prueba o compra una licencia de software comercial.',
     sections: [
@@ -159,7 +159,15 @@ export const es: LegalBundle = {
         ],
       },
       {
-        title: '10. Cambios y contacto',
+        title: '10. Cookies y analítica',
+        paragraphs: [
+          'Utilizamos Google Analytics, proporcionado por Google LLC y cargado mediante Google Tag Manager, para entender cómo los visitantes usan nuestros sitios web; por ejemplo, qué páginas visitan, cómo llegan a ellos e información general sobre el dispositivo, el navegador y la ubicación aproximada. Google Analytics utiliza cookies y tecnologías similares, y Google trata estos datos en nuestro nombre. Usamos estas estadísticas solo de forma agregada para mejorar nuestros sitios web, documentación y productos, y no las utilizamos para identificarle personalmente.',
+          'Puede consultar cómo utiliza Google estos datos en <a href="https://policies.google.com/technologies/partner-sites?hl=es" target="_blank" rel="noopener noreferrer">Cómo utiliza Google la información de sitios web o aplicaciones que usan sus servicios</a>. En el Espacio Económico Europeo, el Reino Unido y Suiza, las cookies de analítica solo se instalan después de que haga clic en «Aceptar» en la barra de cookies de la parte inferior de la página; en otras regiones están activadas de forma predeterminada y puede desactivarlas haciendo clic en «Rechazar». Puede cambiar su elección en cualquier momento desde «Configuración de cookies» en el pie de página del sitio. También puede bloquear o eliminar las cookies desde la configuración de su navegador, o inhabilitar Google Analytics con el <a href="https://tools.google.com/dlpage/gaoptout?hl=es" target="_blank" rel="noopener noreferrer">complemento de inhabilitación para navegadores de Google Analytics</a>. Bloquear estas cookies no afecta a su capacidad de usar nuestros sitios web.',
+          'Nuestros sitios web también guardan en su navegador (almacenamiento local) una pequeña cantidad de datos necesarios para su funcionamiento, como su preferencia de idioma, su elección sobre cookies, la configuración del editor CAD y su sesión en el Portal de licencias. Durante el checkout, Paddle puede establecer sus propias cookies, según se describe en su política de privacidad.',
+        ],
+      },
+      {
+        title: '11. Cambios y contacto',
         paragraphs: [
           'Podemos actualizar esta Política de privacidad periódicamente publicando una versión revisada en esta página. Consultas: support@mlightcad.com.',
         ],

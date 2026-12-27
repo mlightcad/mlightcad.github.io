@@ -33,7 +33,7 @@ function hideLangSwitcher(root: ParentNode): void {
 /** Apply nav/footer copy for the active locale, without touching the host page. */
 function applyChromeI18n(): void {
   const dict = t(locale)
-  document.querySelectorAll<HTMLElement>('.nav, .footer').forEach((root) => {
+  document.querySelectorAll<HTMLElement>('.nav, .footer, .cookie-bar').forEach((root) => {
     applyCommonI18n(dict, root)
   })
 }

@@ -420,6 +420,12 @@ export const cs: Dictionary = {
     licenses: 'Licenční portál',
     rights: '© 2026 MLightCAD',
   },
+  cookieConsent: {
+    message: 'Analytické soubory cookie používáme k pochopení toho, jak je web používán, a k jeho zlepšování.',
+    accept: 'Přijmout',
+    reject: 'Odmítnout',
+    settings: 'Nastavení cookie',
+  },
   parser: parserCs,
   iframePlugin: iframePluginCs,
   cadDiffViewer: cadDiffViewerCs,

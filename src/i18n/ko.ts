@@ -420,6 +420,12 @@ export const ko: Dictionary = {
     licenses: '라이선스 포털',
     rights: '© 2026 MLightCAD',
   },
+  cookieConsent: {
+    message: '당사는 사이트 이용 현황을 파악하고 개선하기 위해 분석 쿠키를 사용합니다.',
+    accept: '수락',
+    reject: '거부',
+    settings: '쿠키 설정',
+  },
   parser: parserKo,
   iframePlugin: iframePluginKo,
   cadDiffViewer: cadDiffViewerKo,

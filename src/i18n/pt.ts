@@ -420,6 +420,12 @@ export const pt: Dictionary = {
     licenses: 'Portal de licenças',
     rights: '© 2026 MLightCAD',
   },
+  cookieConsent: {
+    message: 'Usamos cookies de análise para entender como nosso site é usado e melhorá-lo.',
+    accept: 'Aceitar',
+    reject: 'Recusar',
+    settings: 'Configurações de cookies',
+  },
   parser: parserPt,
   iframePlugin: iframePluginPt,
   cadDiffViewer: cadDiffViewerPt,

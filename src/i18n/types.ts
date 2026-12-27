@@ -227,6 +227,13 @@ export interface Dictionary {
     licenses: string
     rights: string
   }
+  /** Bottom analytics-cookie consent bar and its footer re-open link. */
+  cookieConsent: {
+    message: string
+    accept: string
+    reject: string
+    settings: string
+  }
   /** DWG Engine product / pricing page copy. */
   parser: ParserCopy
   /** iframe plugin docs page copy. */
