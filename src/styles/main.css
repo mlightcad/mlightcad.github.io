@@ -3037,6 +3037,86 @@ body.trial-dialog-open {
   line-height: 1.45;
 }
 
+/* ——— Standalone FAQ page ——— */
+.faq-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem;
+  padding: 0 0 var(--space-4);
+}
+
+.faq-nav__label {
+  margin-right: 0.35rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--steel-dim);
+}
+
+.faq-nav a {
+  padding: 0.4rem 0.8rem;
+  border: 1px solid var(--line);
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  color: var(--steel);
+  text-decoration: none;
+  transition:
+    border-color 0.25s var(--ease),
+    color 0.25s var(--ease);
+}
+
+.faq-nav a:hover {
+  border-color: rgba(61, 220, 255, 0.45);
+  color: var(--cyan);
+}
+
+.doc-block[id] {
+  scroll-margin-top: calc(var(--nav-h) + 1.5rem);
+}
+
+.faq p a {
+  color: var(--cyan);
+  text-decoration: underline;
+  text-underline-offset: 0.12em;
+}
+
+.faq p a:hover {
+  color: var(--paper);
+}
+
+.faq code {
+  padding: 0.05em 0.35em;
+  background: var(--ink-elevated);
+  color: var(--cyan);
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+}
+
+/* Full-width FAQ page: answers use the whole column instead of the 65ch prose cap. */
+.faq-page .faq p {
+  max-width: none;
+}
+
+/* Same for the closing disclaimer note. */
+.faq-page .doc-note {
+  max-width: none;
+}
+
+.doc-block--closing .doc-note {
+  margin-top: var(--space-4);
+}
+
+/* Related links reuse the homepage Resources cards. */
+.faq-page .resource-grid {
+  margin-bottom: var(--space-4);
+}
+
+.faq-page .resource-grid a:focus-visible {
+  outline: 1px solid var(--cyan);
+  outline-offset: 4px;
+}
 
 /* Motion */
 .reveal {

@@ -1,13 +1,5 @@
 /** Shared shape for proprietary DWG parser page copy. */
 
-/** One FAQ item on the parser page. */
-export interface ParserFaq {
-  /** Question shown in the disclosure summary. */
-  q: string
-  /** Answer shown when the item is expanded. */
-  a: string
-}
-
 /** Localized labels for the trial-license application dialog. */
 export interface TrialFormCopy {
   title: string
@@ -60,12 +52,7 @@ export interface ParserCopy {
   benefitsTitle: string
   benefits: string[]
   licenseTitle: string
-  receiveTitle: string
-  receive: string[]
-  permittedTitle: string
-  permitted: string[]
-  restrictionsTitle: string
-  restrictions: string[]
+  licensePoints: string[]
   pricingTitle: string
   /** Pricing table rows; `priceKey` marks amounts refreshed by Paddle PricePreview. */
   pricingRows: { item: string; amount: string; priceKey?: 'perpetual' | 'annual' }[]
@@ -90,8 +77,10 @@ export interface ParserCopy {
   supportTitle: string
   supportRows: { area: string; detail: string }[]
   faqTitle: string
-  /** FAQ disclosure items. */
-  faqs: ParserFaq[]
+  /** CTA under the FAQ list that opens the standalone FAQ page. */
+  faqMoreCta: string
+  /** CTA in the licensing section that opens the standalone FAQ page. */
+  licenseFaqCta: string
   relatedTitle: string
   /** Related-product links. */
   related: { name: string; desc: string; href: string }[]
@@ -115,7 +104,7 @@ const TRIAL_MAILTO =
 export const parserEn: ParserCopy = {
   metaTitle: 'DWG Engine — Pricing & License | MLightCAD',
   metaDescription:
-    'Commercial DWG Engine for closed-source products: perpetual license, no GPL distribution, drop-in replacement for LibreDWG in cad-viewer.',
+    'Commercial DWG Engine for closed-source products: perpetual license, no GPL distribution, drop-in replacement for LibreDWG in MLightCAD.',
   metaKeywords:
     'DWG Engine, DWG parser, proprietary DWG, LibreDWG alternative, commercial DWG converter, cad-viewer, closed-source CAD, perpetual license',
   eyebrow: 'Commercial product',
@@ -137,22 +126,14 @@ export const parserEn: ParserCopy = {
     'Lower memory usage than the LibreDWG-based WASM stack',
     'Support for larger DWG files — not constrained by libredwg-web heap limits',
     'More accurate parsing for production drawings',
-    'Keeps the rest of the cad-viewer stack MIT-only when GPL deps are removed',
+    'Keeps the rest of the MLightCAD stack MIT-only when GPL deps are removed',
   ],
   licenseTitle: 'Licensing',
-  receiveTitle: 'What you receive',
-  receive: [
+  licensePoints: [
     'A pre-built npm package (compiled / bundled). Source code is not included.',
-    'A perpetual license to use the package in your products and deployments.',
-  ],
-  permittedTitle: 'Permitted use',
-  permitted: [
     'Embed and redistribute inside your closed-source application (desktop, mobile, or web)',
     'Deploy in SaaS, on-premise, and white-labeled environments',
     'Unlimited users, tenants, projects, or files — no per-seat or per-file fees',
-  ],
-  restrictionsTitle: 'Restrictions',
-  restrictions: [
     'You may not redistribute or resell the parser as a standalone DWG parsing library or SDK.',
   ],
   pricingTitle: 'Pricing',
@@ -224,24 +205,8 @@ export const parserEn: ParserCopy = {
     { area: 'Response time', detail: 'Typically within one business day for reported bugs' },
   ],
   faqTitle: 'FAQ',
-  faqs: [
-    {
-      q: 'Can we use this in a white-labeled product?',
-      a: 'Yes. Embed it in a closed-source, white-labeled commercial application for SaaS or on-premise customers.',
-    },
-    {
-      q: 'Do we need to open-source our application?',
-      a: 'No. The proprietary parser license allows closed-source use. Open-source cad-viewer components you use remain under their own licenses (MIT for the core stack).',
-    },
-    {
-      q: 'What if we stop the annual donation?',
-      a: 'You keep perpetual rights to versions already received. You simply will not get new upgrade packages until renewed.',
-    },
-    {
-      q: 'Does it support 3D entities?',
-      a: 'Partially. 3DSOLID can be extracted with best-effort wireframe or bounding-box fallback; full B-rep tessellation is not yet available.',
-    },
-  ],
+  faqMoreCta: 'Open the full FAQ',
+  licenseFaqCta: 'See full licensing FAQ',
   relatedTitle: 'Related',
   related: [
     {
@@ -251,12 +216,12 @@ export const parserEn: ParserCopy = {
     },
     {
       name: 'API Docs',
-      desc: 'API reference for cad-viewer, data-model, and converter integration.',
+      desc: 'API reference for MLightCAD, data-model, and converter integration.',
       href: 'https://mlightcad.com/realdwg-web/',
     },
     {
       name: 'Installation & Usage',
-      desc: 'Install and register the proprietary DWG converter with the cad-viewer data model.',
+      desc: 'Install and register the proprietary DWG converter with the MLightCAD data model.',
       href: 'https://github.com/mlightcad/mlightcad/wiki/Install-and-Use-Proprietary-DWG-Converter',
     },
     {
@@ -280,7 +245,7 @@ export const parserEn: ParserCopy = {
 export const parserZh: ParserCopy = {
   metaTitle: 'DWG Engine — 价格与授权 | MLightCAD',
   metaDescription:
-    '面向闭源产品的商用 DWG Engine：永久授权、避免分发 GPL，可替换 cad-viewer 中的 LibreDWG 默认路径。',
+    '面向闭源产品的商用 DWG Engine：永久授权、避免分发 GPL，可替换 MLightCAD 中的 LibreDWG 默认路径。',
   metaKeywords:
     'DWG Engine, DWG 解析器, 商业 DWG, LibreDWG 替代, 商业 DWG 转换, cad-viewer, 闭源 CAD, 永久授权',
   eyebrow: '商业产品',
@@ -302,22 +267,14 @@ export const parserZh: ParserCopy = {
     '内存占用低于基于 LibreDWG 的 WASM 方案',
     '支持更大 DWG 文件 — 不受 libredwg-web 堆限制约束',
     '面向生产图纸的更高解析准确度',
-    '移除 GPL 依赖后，其余 cad-viewer 栈可保持纯 MIT',
+    '移除 GPL 依赖后，其余 MLightCAD 组件可保持纯 MIT',
   ],
   licenseTitle: '授权说明',
-  receiveTitle: '你将获得',
-  receive: [
+  licensePoints: [
     '预构建 npm 包（已编译 / 打包），不包含源代码。',
-    '在产品与部署中使用该包的永久授权。',
-  ],
-  permittedTitle: '允许的用途',
-  permitted: [
     '嵌入并随闭源应用一起分发（桌面、移动或 Web）',
     '用于 SaaS、本地部署与白标交付',
     '用户 / 租户 / 项目 / 文件数量不限 — 无按席位或按文件收费',
-  ],
-  restrictionsTitle: '限制',
-  restrictions: [
     '不得将解析器作为独立的 DWG 解析库或 SDK 再分发或转售。',
   ],
   pricingTitle: '定价',
@@ -384,24 +341,8 @@ export const parserZh: ParserCopy = {
     { area: '响应时间', detail: '已报告缺陷通常一个工作日内回复' },
   ],
   faqTitle: '常见问题',
-  faqs: [
-    {
-      q: '可以用于白标产品吗？',
-      a: '可以。可嵌入闭源白标商业应用，并向 SaaS 或本地客户交付。',
-    },
-    {
-      q: '是否必须开源我们的应用？',
-      a: '不必。专有解析器授权允许闭源使用；你选用的开源 cad-viewer 组件仍遵循其各自许可证（核心栈为 MIT）。',
-    },
-    {
-      q: '停止年度捐赠会怎样？',
-      a: '你仍永久拥有已获得版本的使用权，只是在续费前不会再收到新的升级包。',
-    },
-    {
-      q: '是否支持三维实体？',
-      a: '部分支持。可提取 3DSOLID 并以尽力而为的线框或包围盒回退；完整 B-rep 细分尚未提供。',
-    },
-  ],
+  faqMoreCta: '查看完整 FAQ（30+ 问题）',
+  licenseFaqCta: '查看完整授权 FAQ',
   relatedTitle: '相关链接',
   related: [
     {
@@ -411,12 +352,12 @@ export const parserZh: ParserCopy = {
     },
     {
       name: 'API 文档',
-      desc: 'cad-viewer、data-model 与转换器集成的 API 参考。',
+      desc: 'MLightCAD、data-model 与转换器集成的 API 参考。',
       href: 'https://mlightcad.com/realdwg-web/',
     },
     {
       name: '安装与使用',
-      desc: '安装并注册专有 DWG 转换器到 cad-viewer 数据模型。',
+      desc: '安装并注册专有 DWG 转换器到 MLightCAD 数据模型。',
       href: 'https://github.com/mlightcad/mlightcad/wiki/Install-and-Use-Proprietary-DWG-Converter',
     },
     {

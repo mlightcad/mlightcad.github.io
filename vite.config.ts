@@ -216,6 +216,7 @@ export default defineConfig({
         refunds: resolve(__dirname, 'refunds.html'),
         licensePortal: resolve(__dirname, 'license-portal.html'),
         dwgEngine: resolve(__dirname, 'dwg-engine.html'),
+        dwgEngineFaq: resolve(__dirname, 'dwg-engine-faq.html'),
         commercial: resolve(__dirname, 'commercial.html'),
         cadSdk: resolve(__dirname, 'cad-sdk.html'),
         aiCad: resolve(__dirname, 'ai-cad.html'),

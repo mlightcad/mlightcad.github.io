@@ -16,7 +16,7 @@ import { useCasesCs } from './useCases'
 const parserCs: ParserCopy = {
   metaTitle: 'DWG Engine — Ceny a licence | MLightCAD',
   metaDescription:
-    'Komerční parser DWG pro produkty s uzavřeným kódem: věčná licence, bez distribuce GPL, přímá náhrada LibreDWG v cad-viewer.',
+    'Komerční parser DWG pro produkty s uzavřeným kódem: věčná licence, bez distribuce GPL, přímá náhrada LibreDWG v MLightCAD.',
   metaKeywords:
     'parser DWG, proprietární DWG, alternativa LibreDWG, komerční převodník DWG, cad-viewer, CAD s uzavřeným kódem, věčná licence',
   eyebrow: 'Komerční produkt',
@@ -38,22 +38,14 @@ const parserCs: ParserCopy = {
     'Nižší spotřeba paměti než WASM stack založený na LibreDWG',
     'Podpora větších souborů DWG — bez omezení heapu libredwg-web',
     'Přesnější parsování pro produkční výkresy',
-    'Zbytek stacku cad-viewer zůstane pouze MIT po odstranění GPL závislostí',
+    'Zbytek stacku MLightCAD zůstane pouze MIT po odstranění GPL závislostí',
   ],
   licenseTitle: 'Licencování',
-  receiveTitle: 'Co obdržíte',
-  receive: [
+  licensePoints: [
     'Předpřipravený npm balíček (zkompilovaný / svázaný). Zdrojový kód není součástí.',
-    'Věčnou licenci k použití balíčku ve vašich produktech a nasazeních.',
-  ],
-  permittedTitle: 'Povolené použití',
-  permitted: [
     'Vložení a redistribuce uvnitř aplikace s uzavřeným kódem (desktop, mobil nebo web)',
     'Nasazení v prostředích SaaS, on-premise a white-label',
     'Neomezený počet uživatelů, tenantů, projektů nebo souborů — bez poplatků za místo nebo soubor',
-  ],
-  restrictionsTitle: 'Omezení',
-  restrictions: [
     'Parser nesmíte redistribuovat ani přeprodávat jako samostatnou knihovnu nebo SDK pro parsování DWG.',
   ],
   pricingTitle: 'Ceny',
@@ -120,24 +112,8 @@ const parserCs: ParserCopy = {
     { area: 'Doba odezvy', detail: 'Obvykle do jednoho pracovního dne u nahlášených chyb' },
   ],
   faqTitle: 'Časté dotazy',
-  faqs: [
-    {
-      q: 'Můžeme to použít v white-label produktu?',
-      a: 'Ano. Vložte do komerční aplikace s uzavřeným kódem a white-label pro zákazníky SaaS nebo on-premise.',
-    },
-    {
-      q: 'Musíme open source naši aplikaci?',
-      a: 'Ne. Licence proprietárního parseru umožňuje použití s uzavřeným kódem. Open source komponenty cad-viewer, které používáte, zůstávají pod svými licencemi (MIT pro jádro stacku).',
-    },
-    {
-      q: 'Co když přestaneme platit roční dar?',
-      a: 'Zachováte si věčná práva k verzím, které už máte. Nové upgrade balíčky nedostanete, dokud neobnovíte.',
-    },
-    {
-      q: 'Podporuje 3D entity?',
-      a: 'Částečně. 3DSOLID lze extrahovat s wireframe best-effort nebo fallbackem ohraničujícího boxu; plná B-rep teselace zatím není k dispozici.',
-    },
-  ],
+  faqMoreCta: 'Zobrazit všechny časté dotazy',
+  licenseFaqCta: 'Dotazy k licencování',
   relatedTitle: 'Související',
   related: [
     {
@@ -147,12 +123,12 @@ const parserCs: ParserCopy = {
     },
     {
       name: 'Dokumentace API',
-      desc: 'Referenční API pro cad-viewer, data-model a integraci převodníku.',
+      desc: 'Referenční API pro MLightCAD, data-model a integraci převodníku.',
       href: 'https://mlightcad.com/realdwg-web/',
     },
     {
       name: 'Instalace a použití',
-      desc: 'Instalace a registrace proprietárního převodníku DWG do data-model cad-viewer.',
+      desc: 'Instalace a registrace proprietárního převodníku DWG do datového modelu MLightCAD.',
       href: 'https://github.com/mlightcad/mlightcad/wiki/Install-and-Use-Proprietary-DWG-Converter',
     },
     {
