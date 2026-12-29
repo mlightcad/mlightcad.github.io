@@ -1,6 +1,7 @@
 import './styles/main.css'
 import { scrambleText, setupPageFX } from './fx'
 import { t } from './i18n'
+import { dwgEngineFaqCopies } from './i18n/dwgEngineFaq'
 import {
   fetchLocalizedPrices,
   isPaddleConfigured,
@@ -27,6 +28,9 @@ import {
 function listHtml(items: string[]): string {
   return `<ul class="doc-list doc-list--split">${items.map((item) => `<li>${item}</li>`).join('')}</ul>`
 }
+
+/** Standalone FAQ page reached from the licensing and FAQ sections. */
+const FAQ_HREF = '/dwg-engine-faq.html'
 
 const INTEGRATION_SNIPPET = [
   "import { AcDbDatabaseConverterManager, AcDbFileType } from '@mlightcad/data-model'",
@@ -169,8 +173,11 @@ function renderParserBody(): void {
    */
   const table = (className: string, rows: string) =>
     `<div class="doc-table-wrap"><table class="doc-table${className ? ` ${className}` : ''}">${rows}</table></div>`
-  const faqs = p.faqs
-    .map((faq) => `<details class="faq"><summary>${faq.q}</summary><p>${faq.a}</p></details>`)
+  const faqTopics = ['basics', 'licensing', 'pricing', 'trial', 'technical', 'compliance']
+    .flatMap((id) => {
+      const group = dwgEngineFaqCopies[locale].groups.find((item) => item.id === id)
+      return group ? [`<a href="${FAQ_HREF}#${group.id}">${group.title}</a>`] : []
+    })
     .join('')
   const related = p.related
     .map(
@@ -216,12 +223,8 @@ function renderParserBody(): void {
       true,
       [
         `<h2>${p.licenseTitle}</h2>`,
-        `<h3>${p.receiveTitle}</h3>`,
-        listHtml(p.receive),
-        `<h3>${p.permittedTitle}</h3>`,
-        listHtml(p.permitted),
-        `<h3>${p.restrictionsTitle}</h3>`,
-        listHtml(p.restrictions),
+        listHtml(p.licensePoints),
+        `<p class="doc-cta"><a class="btn btn--ghost" href="${FAQ_HREF}">${p.licenseFaqCta}</a></p>`,
       ].join('\n'),
     ),
     sectionShell(
@@ -273,7 +276,11 @@ function renderParserBody(): void {
       '/assets/parser/faq.svg',
       p.imageAlts.faq,
       false,
-      [`<h2>${p.faqTitle}</h2>`, `<div class="faq-list">${faqs}</div>`].join('\n'),
+      [
+        `<h2>${p.faqTitle}</h2>`,
+        `<nav class="faq-nav" aria-label="${p.faqTitle}">${faqTopics}</nav>`,
+        `<p class="doc-cta"><a class="btn btn--primary btn--glow" href="${FAQ_HREF}">${p.faqMoreCta}</a></p>`,
+      ].join('\n'),
     ),
     sectionShell(
       'related',

@@ -16,7 +16,7 @@ import { useCasesPt } from './useCases'
 const parserPt: ParserCopy = {
   metaTitle: 'DWG Engine — Preços e licença | MLightCAD',
   metaDescription:
-    'Parser DWG comercial para produtos de código fechado: licença perpétua, sem distribuição GPL, substituição direta do LibreDWG no cad-viewer.',
+    'Parser DWG comercial para produtos de código fechado: licença perpétua, sem distribuição GPL, substituição direta do LibreDWG no MLightCAD.',
   metaKeywords:
     'parser DWG, DWG proprietário, alternativa LibreDWG, conversor DWG comercial, cad-viewer, CAD código fechado, licença perpétua',
   eyebrow: 'Produto comercial',
@@ -38,22 +38,14 @@ const parserPt: ParserCopy = {
     'Menor uso de memória que o stack WASM baseado em LibreDWG',
     'Suporte a arquivos DWG maiores — sem as limitações de heap do libredwg-web',
     'Análise mais precisa para desenhos de produção',
-    'Mantém o restante do stack cad-viewer apenas MIT quando as dependências GPL são removidas',
+    'Mantém o restante do stack MLightCAD apenas MIT quando as dependências GPL são removidas',
   ],
   licenseTitle: 'Licenciamento',
-  receiveTitle: 'O que você recebe',
-  receive: [
+  licensePoints: [
     'Um pacote npm pré-compilado (compilado / empacotado). O código-fonte não está incluído.',
-    'Uma licença perpétua para usar o pacote em seus produtos e implantações.',
-  ],
-  permittedTitle: 'Uso permitido',
-  permitted: [
     'Integrar e redistribuir dentro de sua aplicação de código fechado (desktop, mobile ou web)',
     'Implantar em ambientes SaaS, on-premise e white-label',
     'Usuários, tenants, projetos ou arquivos ilimitados — sem taxas por assento ou por arquivo',
-  ],
-  restrictionsTitle: 'Restrições',
-  restrictions: [
     'Você não pode redistribuir ou revender o parser como biblioteca ou SDK de análise DWG independente.',
   ],
   pricingTitle: 'Preços',
@@ -120,24 +112,8 @@ const parserPt: ParserCopy = {
     { area: 'Tempo de resposta', detail: 'Normalmente em um dia útil para bugs reportados' },
   ],
   faqTitle: 'Perguntas frequentes',
-  faqs: [
-    {
-      q: 'Podemos usar em um produto white-label?',
-      a: 'Sim. Integre em uma aplicação comercial de código fechado e white-label para clientes SaaS ou on-premise.',
-    },
-    {
-      q: 'Precisamos open source da nossa aplicação?',
-      a: 'Não. A licença do parser proprietário permite uso de código fechado. Os componentes open source do cad-viewer que você usa permanecem sob suas próprias licenças (MIT para o stack principal).',
-    },
-    {
-      q: 'E se pararmos a doação anual?',
-      a: 'Você mantém direitos perpétuos sobre as versões já recebidas. Simplesmente não receberá novos pacotes de upgrade até renovar.',
-    },
-    {
-      q: 'Suporta entidades 3D?',
-      a: 'Parcialmente. 3DSOLID pode ser extraído com wireframe de melhor esforço ou fallback de caixa delimitadora; tesselação B-rep completa ainda não está disponível.',
-    },
-  ],
+  faqMoreCta: 'Ver todas as perguntas frequentes',
+  licenseFaqCta: 'Ver perguntas sobre licenciamento',
   relatedTitle: 'Relacionado',
   related: [
     {
@@ -147,12 +123,12 @@ const parserPt: ParserCopy = {
     },
     {
       name: 'Documentação da API',
-      desc: 'Referência da API para cad-viewer, data-model e integração do conversor.',
+      desc: 'Referência da API para MLightCAD, data-model e integração do conversor.',
       href: 'https://mlightcad.com/realdwg-web/',
     },
     {
       name: 'Instalação e uso',
-      desc: 'Instalar e registrar o conversor DWG proprietário com o data-model do cad-viewer.',
+      desc: 'Instalar e registrar o conversor DWG proprietário com o data-model do MLightCAD.',
       href: 'https://github.com/mlightcad/mlightcad/wiki/Install-and-Use-Proprietary-DWG-Converter',
     },
     {

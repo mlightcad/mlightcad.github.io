@@ -16,7 +16,7 @@ import { useCasesKo } from './useCases'
 const parserKo: ParserCopy = {
   metaTitle: 'DWG Engine — 가격 및 라이선스 | MLightCAD',
   metaDescription:
-    '클로즈드소스 제품을 위한 상용 DWG 파서: 영구 라이선스, GPL 배포 불필요, cad-viewer의 LibreDWG를 교체 가능.',
+    '클로즈드소스 제품을 위한 상용 DWG 파서: 영구 라이선스, GPL 배포 불필요, MLightCAD의 LibreDWG를 교체 가능.',
   metaKeywords:
     'DWG 파서, 상용 DWG, LibreDWG 대안, 상용 DWG 변환, cad-viewer, 클로즈드소스 CAD, 영구 라이선스',
   eyebrow: '상용 제품',
@@ -38,22 +38,14 @@ const parserKo: ParserCopy = {
     'LibreDWG 기반 WASM 스택보다 낮은 메모리 사용량',
     '더 큰 DWG 지원 — libredwg-web 힙 제한에 묶이지 않음',
     '실무 도면을 위한 더 정확한 파싱',
-    'GPL 의존성을 제거하면 나머지 cad-viewer 스택을 MIT만으로 유지',
+    'GPL 의존성을 제거하면 나머지 MLightCAD 스택을 MIT만으로 유지',
   ],
   licenseTitle: '라이선스',
-  receiveTitle: '제공 내용',
-  receive: [
+  licensePoints: [
     '사전 빌드 npm 패키지(컴파일/번들). 소스 코드는 포함되지 않습니다.',
-    '제품과 배포에서 패키지를 사용할 수 있는 영구 라이선스.',
-  ],
-  permittedTitle: '허용 사용',
-  permitted: [
     '클로즈드소스 애플리케이션(데스크톱, 모바일, 웹)에 임베드 및 재배포',
     'SaaS, 온프레미스, 화이트라벨 환경에 배포',
     '사용자·테넌트·프로젝트·파일 수 무제한 — 좌석/파일 과금 없음',
-  ],
-  restrictionsTitle: '제한',
-  restrictions: [
     '파서를 독립 DWG 파싱 라이브러리 또는 SDK로 재배포하거나 재판매할 수 없습니다.',
   ],
   pricingTitle: '가격',
@@ -120,24 +112,8 @@ const parserKo: ParserCopy = {
     { area: '응답 시간', detail: '보고된 버그는 보통 영업일 1일 이내' },
   ],
   faqTitle: 'FAQ',
-  faqs: [
-    {
-      q: '화이트라벨 제품에 사용할 수 있나요?',
-      a: '예. 클로즈드소스 화이트라벨 상용 앱에 임베드하여 SaaS 또는 온프레미스 고객에게 제공할 수 있습니다.',
-    },
-    {
-      q: '우리 앱을 오픈소스화해야 하나요?',
-      a: '아니요. 상용 파서 라이선스는 클로즈드소스 사용을 허용합니다. 사용하는 오픈소스 cad-viewer 구성 요소는 각 라이선스(코어는 MIT)를 따릅니다.',
-    },
-    {
-      q: '연간 기부를 중단하면?',
-      a: '이미 받은 버전에 대한 영구 권리는 유지됩니다. 갱신 전까지 새 업그레이드 패키지만 받지 못합니다.',
-    },
-    {
-      q: '3D 엔티티를 지원하나요?',
-      a: '부분적으로 지원합니다. 3DSOLID는 와이어프레임 또는 바운딩 박스 폴백으로 추출할 수 있으며, 완전한 B-rep 테셀레이션은 아직 없습니다.',
-    },
-  ],
+  faqMoreCta: '전체 FAQ 보기',
+  licenseFaqCta: '라이선스 FAQ 보기',
   relatedTitle: '관련',
   related: [
     {
@@ -147,12 +123,12 @@ const parserKo: ParserCopy = {
     },
     {
       name: 'API 문서',
-      desc: 'cad-viewer, data-model, 컨버터 통합 API 레퍼런스.',
+      desc: 'MLightCAD, data-model, 컨버터 통합 API 레퍼런스.',
       href: 'https://mlightcad.com/realdwg-web/',
     },
     {
       name: '설치 및 사용',
-      desc: '상용 DWG 컨버터 설치 및 cad-viewer data-model 등록 안내.',
+      desc: '상용 DWG 컨버터 설치 및 MLightCAD data-model 등록 안내.',
       href: 'https://github.com/mlightcad/mlightcad/wiki/Install-and-Use-Proprietary-DWG-Converter',
     },
     {
